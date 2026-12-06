@@ -2,7 +2,7 @@
 
 [첫 화면](../README.md) · [최신순](latest.md) · [학과별](departments.md) · [영상·PDF·웹 노트](formats.md)
 
-74개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
+76개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -61,6 +61,8 @@
 | 2022 가을 | SNU | 최적화의 수학적 이론 및 계산 | 강의·과제 함께 | [SNU-C059](./snu.md#snu-c059) |
 | 2022 봄 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ012](./sejong.md#sejong-sj012) |
 | 2021 가을 (관련 파일 기준) | KAIST | MAS473 Introduction to AI with Mathematics | 강의·과제 함께 | [KAIST-K040](./kaist.md#kaist-k040) |
+| 2021 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의·과제 함께 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
 | 2021 가을 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ013](./sejong.md#sejong-sj013) |
 | 2021 가을 | SNU | 전산통계 및 실험 | 강의·과제 함께 | [SNU-C067](./snu.md#snu-c067) |
 | 2021 봄 | KAIST | MAS365 Introduction to Numerical Analysis | 강의·과제 함께 | [KAIST-K041](./kaist.md#kaist-k041) |

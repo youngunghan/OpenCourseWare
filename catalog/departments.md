@@ -449,8 +449,8 @@
 | 2023 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ008](./sejong.md#sejong-sj008) |
 | 2023 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ010](./sejong.md#sejong-sj010) |
 | 2022 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ011](./sejong.md#sejong-sj011) |
-| 2021 가을 | SEJONG | 인공지능 | 강의자료만 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
-| 2021 가을 | SEJONG | 창의융합노마드 | 강의자료만 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
+| 2021 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의·과제 함께 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
 | 2021 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ015](./sejong.md#sejong-sj015) |
 | 2020 봄 | SEJONG | 자료구조 및 실습 | 강의·과제 함께 | [SEJONG-SJ017](./sejong.md#sejong-sj017) |
 | 2019 가을 | SEJONG | 고급 C 프로그래밍 및 실습 | 강의·과제 함께 | [SEJONG-SJ018](./sejong.md#sejong-sj018) |

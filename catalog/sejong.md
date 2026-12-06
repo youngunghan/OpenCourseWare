@@ -2,7 +2,7 @@
 
 [첫 화면](../README.md) · [전체 최신순](latest.md) · [자료 형식별](formats.md) · [확인 근거](../reference/sejong-research-2026-12-06.md) · [JSON 정본](../data/sejong.json)
 
-25개 진입점. 강의·과제 함께 15개, 강의자료만 8개, 과제자료만 2개입니다. 학기 미상은 뒤에 배치했습니다.
+25개 진입점. 강의·과제 함께 17개, 강의자료만 6개, 과제자료만 2개입니다. 학기 미상은 뒤에 배치했습니다.
 
 <a id="sejong-sj001"></a>
 
@@ -35,10 +35,10 @@
 [수업·자료 원문](https://github.com/sejongresearch/2026.C)
 
 - 강의·실습 [공개 수업·자료 목록](https://github.com/sejongresearch/2026.C) · [1주차 1강 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/LectueNote/C%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%86%E1%85%B5%E1%86%BC%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8_1%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%2801%E1%84%80%E1%85%A1%E1%86%BC%29.pdf) · [1주차 2강 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/LectueNote/C%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%86%E1%85%B5%E1%86%BC%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8_1%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%2802%E1%84%80%E1%85%A1%E1%86%BC%29.pdf) · [4주차 2강 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/LectueNote/C%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%86%E1%85%B5%E1%86%BC%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8_4%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%2802%E1%84%80%E1%85%A1%E1%86%BC%29.pdf)
-- 과제 [과제 1 조건문 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A61%20%E1%84%8C%E1%85%A9%E1%84%80%E1%85%A5%E1%86%AB%E1%84%86%E1%85%AE%E1%86%AB_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf) · [과제 2 반복문 기초 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A62%20%E1%84%87%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%86%A8%E1%84%86%E1%85%AE%E1%86%AB%20%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf) · [과제 4 배열 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A64_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%A7%E1%86%AF_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf) · [과제 5 함수 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A65_%E1%84%92%E1%85%A1%E1%86%B7%E1%84%89%E1%85%AE_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf)
+- 과제 [과제 1 조건문 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A61%20%E1%84%8C%E1%85%A9%E1%84%80%E1%85%A5%E1%86%AB%E1%84%86%E1%85%AE%E1%86%AB_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf) · [과제 2 반복문 기초 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A62%20%E1%84%87%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%86%A8%E1%84%86%E1%85%AE%E1%86%AB%20%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf) · [과제 3 반복문 고급 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A63%20%E1%84%87%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%86%A8%E1%84%86%E1%85%AE%E1%86%AB%20%E1%84%80%E1%85%A9%E1%84%80%E1%85%B3%E1%86%B8_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf) · [과제 4 배열 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A64_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%A7%E1%86%AF_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf) · [과제 5 함수 PDF](https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A65_%E1%84%92%E1%85%A1%E1%86%B7%E1%84%89%E1%85%AE_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf)
 - 과제 형태 공식 문제·지정 연습
 
-강의·공식 과제 PDF를 구분했다. 별도 수강·채점 서비스는 포함하지 않았다.
+강의 PDF와 공식 문제 PDF 1~5번을 구분했다. 별도 수강·채점 서비스는 포함하지 않았다.
 
 연결한 강의 표본과 과제 표본을 확인했다.
 
@@ -133,10 +133,10 @@ ROS 프로젝트 지침과 강의자료를 분리했다.
 
 [수업·자료 원문](https://github.com/sejongresearch/2023.Mobility.PBL.B)
 
-- 강의·실습 [공개 수업·자료 목록](https://github.com/sejongresearch/2023.Mobility.PBL.B) · [컴퓨터비전 입문 PDF](https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B1%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%20%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%86%E1%85%AE%E1%86%AB%20%282023%29.pdf) · [딥러닝과 신경망 PDF](https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B2%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%AA%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282023%29.pdf) · [합성곱신경망 PDF](https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B3%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%A9%E1%86%B8%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282023%29.pdf) · [컴퓨터비전 입문 공개 영상](https://www.youtube.com/watch?v=y_7ROFzkS7E)
+- 강의·실습 [공개 수업·자료 목록](https://github.com/sejongresearch/2023.Mobility.PBL.B) · [컴퓨터비전 입문 PDF](https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B1%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%20%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%86%E1%85%AE%E1%86%AB%20%282023%29.pdf) · [딥러닝과 신경망 PDF](https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B2%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%AA%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282023%29.pdf) · [합성곱신경망 PDF](https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B3%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%A9%E1%86%B8%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282023%29.pdf) · [컴퓨터비전 입문 — 수업에서 재사용한 공개 영상](https://www.youtube.com/watch?v=y_7ROFzkS7E)
 - 과제 공개 표본 미확인
 
-기존 프로젝트 소개와 강의의 구체적인 PDF 표본을 구분했다.
+공식 수업 일정이 다른 수업명인 ‘딥러닝시스템’으로 게시된 컴퓨터비전 입문 영상을 연결한다. 이 영상의 재사용을 확인했다. 프로젝트 수행 지침 본문은 미확인이다.
 
 연결한 강의 표본을 확인했다.
 
@@ -246,18 +246,19 @@ README는 해당 합반이 딥러닝개론 내용으로 운영됐다고 설명�
 
 ## 2021 가을 · 인공지능
 
-**SEJONG-SJ014 · 강의자료만** · AI로봇학과·지능기전
+**SEJONG-SJ014 · 강의·과제 함께** · AI로봇학과·지능기전
 
 교수·수업 공식 저장소 / 제공자 세종대 AI로봇연구소·최유경 / 확인일 2026-12-06
 
 [수업·자료 원문](https://github.com/sejongresearch/2021.ArtificialIntelligence)
 
 - 강의·실습 [공개 수업·자료 목록](https://github.com/sejongresearch/2021.ArtificialIntelligence) · [인공지능 개론 1부 PDF](https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%201%E1%84%87%E1%85%AE.pdf) · [Teachable Machine PDF](https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8%5D%20%E1%84%82%E1%85%A1%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%B4%20%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2%E1%84%80%E1%85%B5%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5%201%E1%84%87%E1%85%AE.pdf) · [선형회귀 이론 PDF](https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B3%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%89%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%92%E1%85%AC%E1%84%80%E1%85%B1.pdf) · [인공지능 개론 공개 영상](https://www.youtube.com/watch?v=fXXvBmpQ0Aw)
-- 과제 공개 표본 미확인
+- 과제 [텀프로젝트 지침 — 나만의 미니챌린지](https://raw.githubusercontent.com/sejongresearch/2021.ArtificialIntelligence/main/HW/Project.md)
+- 과제 형태 프로젝트 수행 지침
 
-과제 제출 안내와 시험 자료는 이 항목의 과제 확인 근거에서 제외했다.
+2021년 텀프로젝트의 문제 선정·리더보드·베이스라인 조건을 확인했다. 시험과 제출 안내만 있는 항목은 과제 근거에서 제외했다.
 
-연결한 강의 표본을 확인했다.
+연결한 강의 표본과 과제 표본을 확인했다.
 
 익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.
 
@@ -265,18 +266,19 @@ README는 해당 합반이 딥러닝개론 내용으로 운영됐다고 설명�
 
 ## 2021 가을 · 창의융합노마드
 
-**SEJONG-SJ016 · 강의자료만** · AI로봇학과·지능기전
+**SEJONG-SJ016 · 강의·과제 함께** · AI로봇학과·지능기전
 
 교수·수업 공식 저장소 / 제공자 세종대 AI로봇연구소·최유경 / 확인일 2026-12-06
 
 [수업·자료 원문](https://github.com/sejongresearch/2021.Nomad)
 
 - 강의·실습 [공개 수업·자료 목록](https://github.com/sejongresearch/2021.Nomad) · [난생처음인공지능 5강 "데이터분석사례" PDF](https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/LectureNote/%5B%E1%84%8E%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4SW%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%82%E1%85%A9%E1%84%86%E1%85%A1%E1%84%83%E1%85%B3%5D%5B%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AFA%5D%5B5%E1%84%80%E1%85%A1%E1%86%BC%5D%20%E1%84%85%E1%85%B5%E1%84%90%E1%85%A5%E1%84%85%E1%85%A5%E1%84%89%E1%85%B5%E1%84%80%E1%85%AD%E1%84%8B%E1%85%B2%E1%86%A8_%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%89%E1%85%A1%E1%84%85%E1%85%A8.pdf) · [난생처음인공지능 6강 "데이터시각화실습" PDF](https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/LectureNote/%5B%E1%84%8E%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4SW%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%82%E1%85%A9%E1%84%86%E1%85%A1%E1%84%83%E1%85%B3%5D%5B%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AFA%5D%5B6%E1%84%80%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%89%E1%85%B5%E1%84%80%E1%85%A1%E1%86%A8%E1%84%92%E1%85%AA.pdf) · [난생처음인공지능 7강 "데이터분석-이론" PDF](https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/LectureNote/%5B%E1%84%8E%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4SW%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%82%E1%85%A9%E1%84%86%E1%85%A1%E1%84%83%E1%85%B3%5D%5B%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AFA%5D%5B7%E1%84%80%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB.pdf) · [데이터분석 이론 공개 영상](https://www.youtube.com/watch?v=WOufbS6LUoE)
-- 과제 공개 표본 미확인
+- 과제 [데이터 분석·시각화 실습 문제](https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/HW/readme.md)
+- 과제 형태 공식 문제·지정 연습
 
-같은 자료를 재사용하는 ‘난생처음 인공지능 입문’ 모듈은 중복 집계하지 않았다.
+공식 자료에 인공지능 활용 사례 보고서와 데이터 분석·시각화 실습 과제가 있다. 자료를 공유하는 ‘난생처음 인공지능 입문’ 모듈은 같은 항목에서 다뤘다.
 
-연결한 강의 표본을 확인했다.
+연결한 강의 표본과 과제 표본을 확인했다.
 
 익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.
 
@@ -413,7 +415,7 @@ README는 해당 합반이 딥러닝개론 내용으로 운영됐다고 설명�
 - 과제 [About Term Project PDF](https://raw.githubusercontent.com/sejongresearch/2019.Fall.PatternRecognition/master/LectureNote/%ED%8C%A8%ED%84%B4%EC%9D%B8%EC%8B%9D_%EB%B3%B4%EC%B6%A9%EC%9E%90%EB%A3%8C_II.pdf)
 - 과제 형태 프로젝트 수행 지침
 
-학기 표기는 원출처 수업 경로와 학기 수업표를 대조했다.
+강의계획서에서 2019년도 2학기·지능기전공학부·과목명을 확인했다.
 
 연결한 강의 표본과 과제 표본을 확인했다.
 

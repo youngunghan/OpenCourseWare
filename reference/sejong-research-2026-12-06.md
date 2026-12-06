@@ -1,11 +1,11 @@
 # 세종대 공개 자료 조사
 
-2026-12-06에 세종대 **25개 자료 진입점**을 추가했습니다. 강의와 과제가 함께 확인된 항목 15개, 강의자료 8개, 과제자료 2개입니다. 학기까지 확인된 수업은 해당 학기를 기록했고, 자료가 연결된 학기와 원본 파일의 제작 연도가 다른 경우 상세에 표시했습니다. [세종대 자료 목록](../catalog/sejong.md)
+2026-12-06에 세종대 **25개 자료 진입점**을 추가했습니다. 재검토 후 강의와 과제가 함께 확인된 항목은 17개, 강의자료만 6개, 과제자료만 2개입니다. 학기까지 확인된 수업은 해당 학기를 기록했고, 자료가 연결된 학기와 원본 파일의 제작 연도가 다른 경우 상세에 표시했습니다. [세종대 자료 목록](../catalog/sejong.md)
 
 ## 대표 자료
 
 - **2026 가을 인공지능**은 기계학습·신경망·시계열 강의 PDF와 텀프로젝트 설명 PDF의 본문 표본을 확인했습니다. 강의표에 섞인 이전 연도 링크와 eCampus의 녹화는 이 학기의 공개 강의 영상으로 세지 않았습니다. [수업 저장소](https://github.com/sejongresearch/2026.AI)
-- **2026 봄 C프로그래밍 및 실습**은 주차별 강의 PDF와 조건문·반복문·배열·함수 공식 문제 PDF를 확인했습니다. [수업 저장소](https://github.com/sejongresearch/2026.C)
+- **2026 봄 C프로그래밍 및 실습**은 주차별 강의 PDF와 조건문·반복문 기초·반복문 고급·배열·함수 공식 문제 PDF 1~5번을 확인했습니다. [수업 저장소](https://github.com/sejongresearch/2026.C)
 - **2024 봄 딥러닝시스템**은 신경망·CNN 강의 PDF와 ROS 프로젝트 지침을, **2022 봄 컴퓨터비전**은 강의 PDF·공개 영상 링크와 실습과제 본문을 확인했습니다. [딥러닝시스템](https://github.com/sejongresearch/2024.DeepLearningSystem) · [컴퓨터비전](https://github.com/sejongresearch/2022.ComputerVision)
 - **학생 자료**는 공식 수업 저장소와 별도 표시했습니다. 알고리즘 C 코드와 데이터베이스 팀 프로젝트는 과제자료, 데이터 시각화·컴퓨터 네트워크 정리와 2020 가을 기계학습 노트북은 학습자료로 분류했습니다. [학생 알고리즘 코드](https://github.com/jwlfwn/Algorithm) · [학생 기계학습 노트북](https://github.com/skyil7/SejongUniv_ML)
 
@@ -22,3 +22,11 @@
 - KOCW의 선형대수학1·공학전산은 강의 소개와 차시 목록까지 확인했고, 직접 재생 가능한 자료 표본을 확인하지 못해 이번 집계에서 보류했습니다. 운영자는 2026-12-30 24시 종료를 공지했습니다. [선형대수학1](https://kocw.net/home/search/kemView.do?kemId=1154693) · [공학전산](https://www.kocw.net/home/search/kemView.do?kemId=1206134) · [KOCW 종료 공지](https://kocw.net/home/m/notice/noticeList.do?noticeId=12491&nt=1)
 - K-MOOC의 기계학습·머신러닝을 위한 고급 통계는 소개·주차표와 강의 본문을 구분해 이번 집계에서 보류했습니다. [기계학습](https://www.kmooc.kr/view/course/detail/5554) · [머신러닝을 위한 고급 통계](https://www.kmooc.kr/view/course/detail/20147)
 - 2019 봄 자료구조·인공지능의 일부 Dropbox 표본은 PDF 본문을 받지 못했습니다. 2021 난생처음 인공지능 입문 모듈은 창의융합노마드와 같은 파일을 가리켜 별도 집계하지 않았습니다. 수강자 성적·제출 명단, 로그인 LMS 자료, 초대 주소만 있는 과제는 제외했습니다.
+
+## 게시본 재검토
+
+공개 커밋 `98d8842`의 25개 항목에서 링크를 URL과 자료 형식의 조합으로 중복 제거해 **141건**을 다시 확인했습니다. PDF 62건, Markdown·본문 16건, 영상 메타데이터 9건, 코드 4건, 노트북 1건과 수업 목록·개설 근거 49건이 모두 응답했습니다. PDF는 헤더와 앞부분을 검사했고, 영상은 동일 ID와 플레이어 스트리밍 정보까지 확인했습니다.
+
+- **2021 가을 인공지능**의 텀프로젝트 명세와 **창의융합노마드**의 데이터 분석·시각화 실습 지시가 공개되어 있어 두 항목을 ‘강의·과제 함께’로 정정했습니다. [인공지능 텀프로젝트](https://github.com/sejongresearch/2021.ArtificialIntelligence/blob/main/HW/Project.md) · [창의융합노마드 실습](https://github.com/sejongresearch/2021.Nomad/blob/main/HW/readme.md)
+- **2026 봄 C프로그래밍**의 과제 3번을 추가했습니다. **2023 가을 무인이동체 융합프로젝트 B**의 영상은 수업표에 연결된 ‘딥러닝시스템’ 영상의 재사용임을 표기했습니다. **2019 가을 패턴인식**은 공식 강의계획서를 학기 근거에 추가했습니다. [C프로그래밍](../catalog/sejong.md#sejong-sj002) · [무인이동체 융합프로젝트 B](https://github.com/sejongresearch/2023.Mobility.PBL.B) · [패턴인식](../catalog/sejong.md#sejong-sj019)
+- 원본 712개의 SHA-256을 다시 계산했습니다. 세종대 원본 171개의 파일 경로와 Git blob은 고정 원출처 트리와 일치했습니다. [파일 매니페스트](original-files.json)

@@ -2,7 +2,7 @@
 
 [첫 화면](../README.md) · [최신순](latest.md) · [학과별](departments.md) · [영상·PDF·웹 노트](formats.md)
 
-97개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
+95개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -52,8 +52,6 @@
 | 2023 봄 | SNU | 통계계산 | 강의자료만 | [SNU-C057](./snu.md#snu-c057) |
 | 2022 가을 | SNU | 인공신경망 | 강의자료만 | [SNU-C058](./snu.md#snu-c058) |
 | 2021 가을 | KAIST | CS300 Introduction to Algorithms | 강의자료만 | [KAIST-K029](./kaist.md#kaist-k029) |
-| 2021 가을 | SEJONG | 인공지능 | 강의자료만 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
-| 2021 가을 | SEJONG | 창의융합노마드 | 강의자료만 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
 | 2021 가을 | YONSEI | 의료 인공지능 입문 — 초청 강의 녹화 | 강의자료만 | [YONSEI-Y002](./yonsei.md#yonsei-y002) |
 | 2020 가을 | SEJONG | 기계학습 학생 노트북 | 강의자료만 | [SEJONG-SJ023](./sejong.md#sejong-sj023) |
 | 2020 봄 | SNU | 통계이론 1 | 강의자료만 | [SNU-C075](./snu.md#snu-c075) |

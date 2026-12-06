@@ -18,8 +18,8 @@ Scott H. Young의 [MIT Challenge](https://www.scotthyoung.com/blog/myprojects/mi
 | [서강대](catalog/sogang.md) | 0 | 0 | 9 | 0 | 0 | 9 |
 | [성균관대](catalog/skku.md) | 1 | 2 | 7 | 0 | 0 | 10 |
 | [한양대](catalog/hanyang.md) | 1 | 2 | 1 | 0 | 0 | 4 |
-| [세종대](catalog/sejong.md) | 15 | 8 | 2 | 0 | 0 | 25 |
-| 합계 | 74 | 97 | 92 | 7 | 9 | 279 |
+| [세종대](catalog/sejong.md) | 17 | 6 | 2 | 0 | 0 | 25 |
+| 합계 | 76 | 95 | 92 | 7 | 9 | 279 |
 
 ## 실제 원본 파일
 

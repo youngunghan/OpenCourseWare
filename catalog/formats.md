@@ -20,8 +20,8 @@
 | 2023 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ010](./sejong.md#sejong-sj010) |
 | 2022 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ011](./sejong.md#sejong-sj011) |
 | 2022 봄 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ012](./sejong.md#sejong-sj012) |
-| 2021 가을 | SEJONG | 인공지능 | 강의자료만 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
-| 2021 가을 | SEJONG | 창의융합노마드 | 강의자료만 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
+| 2021 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의·과제 함께 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
 | 2021 가을 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ013](./sejong.md#sejong-sj013) |
 | 2021 가을 | YONSEI | 의료 인공지능 입문 — 초청 강의 녹화 | 강의자료만 | [YONSEI-Y002](./yonsei.md#yonsei-y002) |
 | 2021 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ015](./sejong.md#sejong-sj015) |
@@ -102,8 +102,8 @@
 | 2022 가을 | SNU | 최적화의 수학적 이론 및 계산 | 강의·과제 함께 | [SNU-C059](./snu.md#snu-c059) |
 | 2022 봄 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ012](./sejong.md#sejong-sj012) |
 | 2021 가을 | KAIST | CS300 Introduction to Algorithms | 강의자료만 | [KAIST-K029](./kaist.md#kaist-k029) |
-| 2021 가을 | SEJONG | 인공지능 | 강의자료만 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
-| 2021 가을 | SEJONG | 창의융합노마드 | 강의자료만 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
+| 2021 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의·과제 함께 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
 | 2021 가을 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ013](./sejong.md#sejong-sj013) |
 | 2021 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ015](./sejong.md#sejong-sj015) |
 | 2020 가을 (날짜 기반 추정) | KAIST | AI504 Programming for Artificial Intelligence | 강의·과제 함께 | [KAIST-K033](./kaist.md#kaist-k033) |
@@ -299,8 +299,8 @@
 | 2023 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ010](./sejong.md#sejong-sj010) |
 | 2022 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ011](./sejong.md#sejong-sj011) |
 | 2022 봄 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ012](./sejong.md#sejong-sj012) |
-| 2021 가을 | SEJONG | 인공지능 | 강의자료만 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
-| 2021 가을 | SEJONG | 창의융합노마드 | 강의자료만 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
+| 2021 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의·과제 함께 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
 | 2021 가을 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ013](./sejong.md#sejong-sj013) |
 | 2021 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ015](./sejong.md#sejong-sj015) |
 | 2020 가을 | SEJONG | 기계학습 학생 노트북 | 강의자료만 | [SEJONG-SJ023](./sejong.md#sejong-sj023) |
@@ -401,7 +401,7 @@
 
 ## 과제 형식
 
-### 공식 문제·지정 연습 (77)
+### 공식 문제·지정 연습 (78)
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -462,6 +462,7 @@
 | 2022 봄 | SNU | 심층신경망의 수학적 극한 | 과제자료만 | [SNU-C062](./snu.md#snu-c062) |
 | 2022 봄 | SNU | 운영체제의 기초 | 과제자료만 | [SNU-C064](./snu.md#snu-c064) |
 | 2021 가을 (관련 파일 기준) | KAIST | MAS473 Introduction to AI with Mathematics | 강의·과제 함께 | [KAIST-K040](./kaist.md#kaist-k040) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의·과제 함께 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
 | 2021 가을 | SNU | 전산통계 및 실험 | 강의·과제 함께 | [SNU-C067](./snu.md#snu-c067) |
 | 2021 가을 | SNU | 컴파일러의 기초 | 과제자료만 | [SNU-C065](./snu.md#snu-c065) |
 | 2021 가을 | SNU | 컴퓨터조직론 | 과제자료만 | [SNU-C066](./snu.md#snu-c066) |
@@ -611,7 +612,7 @@
 | 2010 가을 | SNU | 함수추정의 응용 및 실습 | 강의·과제 함께 | [SNU-C089](./snu.md#snu-c089) |
 | 학기 미상 (2005 해설 포함) | KAIST | AM250 Probability, Statistics and Applications | 강의·과제 함께 | [KAIST-K028](./kaist.md#kaist-k028) |
 
-### 프로젝트 수행 지침 (21)
+### 프로젝트 수행 지침 (22)
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -631,6 +632,7 @@
 | 2023 가을 | SNU | 고급통계계산 | 강의·과제 함께 | [SNU-C055](./snu.md#snu-c055) |
 | 2022 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ011](./sejong.md#sejong-sj011) |
 | 2021 가을 | KAIST | CS492(A) Machine Learning for Computer Vision | 과제자료만 | [KAIST-K046](./kaist.md#kaist-k046) |
+| 2021 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
 | 2021 가을 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ013](./sejong.md#sejong-sj013) |
 | 2020 가을 (날짜 기반 추정) | KAIST | AI504 Programming for Artificial Intelligence | 강의·과제 함께 | [KAIST-K033](./kaist.md#kaist-k033) |
 | 2019 가을 | SEJONG | 패턴인식 | 강의·과제 함께 | [SEJONG-SJ019](./sejong.md#sejong-sj019) |

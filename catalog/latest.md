@@ -167,8 +167,8 @@
 | 2021 가을 | KAIST | CS492(A) Machine Learning for Computer Vision | 과제자료만 | [KAIST-K046](./kaist.md#kaist-k046) |
 | 2021 가을 (관련 파일 기준) | KAIST | MAS473 Introduction to AI with Mathematics | 강의·과제 함께 | [KAIST-K040](./kaist.md#kaist-k040) |
 | 2021 가을 | POSTECH | CSED101 프로그래밍과 문제해결 | 과제자료만 | [POSTECH-P020](./postech.md#postech-p020) |
-| 2021 가을 | SEJONG | 인공지능 | 강의자료만 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
-| 2021 가을 | SEJONG | 창의융합노마드 | 강의자료만 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
+| 2021 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의·과제 함께 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
 | 2021 가을 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ013](./sejong.md#sejong-sj013) |
 | 2021 가을 | SNU | 전산통계 및 실험 | 강의·과제 함께 | [SNU-C067](./snu.md#snu-c067) |
 | 2021 가을 | SNU | 컴파일러의 기초 | 과제자료만 | [SNU-C065](./snu.md#snu-c065) |

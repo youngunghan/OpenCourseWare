@@ -130,6 +130,11 @@
         "format": "pdf"
       },
       {
+        "label": "과제 3 반복문 고급 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A63%20%E1%84%87%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%86%A8%E1%84%86%E1%85%AE%E1%86%AB%20%E1%84%80%E1%85%A9%E1%84%80%E1%85%B3%E1%86%B8_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "format": "pdf"
+      },
+      {
         "label": "과제 4 배열 PDF",
         "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A64_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%A7%E1%86%AF_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
         "format": "pdf"
@@ -143,7 +148,7 @@
     "assignment_forms": [
       "problem"
     ],
-    "notes": "강의·공식 과제 PDF를 구분했다. 별도 수강·채점 서비스는 포함하지 않았다.",
+    "notes": "강의 PDF와 공식 문제 PDF 1~5번을 구분했다. 별도 수강·채점 서비스는 포함하지 않았다.",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
     "evidence": [
@@ -194,6 +199,12 @@
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A63%20%E1%84%87%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%86%A8%E1%84%86%E1%85%AE%E1%86%AB%20%E1%84%80%E1%85%A9%E1%84%80%E1%85%B3%E1%86%B8_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "kind": "material_sample",
+        "checked_date": "2026-12-06",
+        "result": "익명 GET HTTP 200, PDF 헤더 및 3번 과제 반복문 문제 본문 확인"
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -567,14 +578,14 @@
         "format": "pdf"
       },
       {
-        "label": "컴퓨터비전 입문 공개 영상",
+        "label": "컴퓨터비전 입문 — 수업에서 재사용한 공개 영상",
         "url": "https://www.youtube.com/watch?v=y_7ROFzkS7E",
         "format": "video"
       }
     ],
     "assignment_links": [],
     "assignment_forms": [],
-    "notes": "기존 프로젝트 소개와 강의의 구체적인 PDF 표본을 구분했다.",
+    "notes": "공식 수업 일정이 다른 수업명인 ‘딥러닝시스템’으로 게시된 컴퓨터비전 입문 영상을 연결한다. 이 영상의 재사용을 확인했다. 프로젝트 수행 지침 본문은 미확인이다.",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
     "evidence": [
@@ -1129,9 +1140,17 @@
         "format": "video"
       }
     ],
-    "assignment_links": [],
-    "assignment_forms": [],
-    "notes": "과제 제출 안내와 시험 자료는 이 항목의 과제 확인 근거에서 제외했다.",
+    "assignment_links": [
+      {
+        "label": "텀프로젝트 지침 — 나만의 미니챌린지",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.ArtificialIntelligence/main/HW/Project.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "2021년 텀프로젝트의 문제 선정·리더보드·베이스라인 조건을 확인했다. 시험과 제출 안내만 있는 항목은 과제 근거에서 제외했다.",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
     "evidence": [
@@ -1164,15 +1183,21 @@
         "checked_date": "2026-12-06",
         "kind": "video_metadata",
         "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.ArtificialIntelligence/main/HW/Project.md",
+        "kind": "material_sample",
+        "checked_date": "2026-12-06",
+        "result": "익명 GET HTTP 200, 2021년 과제 명세의 문제 발굴·Kaggle 리더보드·베이스라인 조건 확인"
       }
     ],
     "redistribution": "permission_unconfirmed",
-    "classification": "lecture",
+    "classification": "both",
     "lecture_confirmed": true,
-    "assignment_material_confirmed": false,
-    "classification_label": "강의자료만",
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
     "id": "SEJONG-SJ016",
@@ -1212,9 +1237,17 @@
         "format": "video"
       }
     ],
-    "assignment_links": [],
-    "assignment_forms": [],
-    "notes": "같은 자료를 재사용하는 ‘난생처음 인공지능 입문’ 모듈은 중복 집계하지 않았다.",
+    "assignment_links": [
+      {
+        "label": "데이터 분석·시각화 실습 문제",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/HW/readme.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "problem"
+    ],
+    "notes": "공식 자료에 인공지능 활용 사례 보고서와 데이터 분석·시각화 실습 과제가 있다. 자료를 공유하는 ‘난생처음 인공지능 입문’ 모듈은 같은 항목에서 다뤘다.",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
     "evidence": [
@@ -1247,15 +1280,21 @@
         "checked_date": "2026-12-06",
         "kind": "video_metadata",
         "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/HW/readme.md",
+        "kind": "material_sample",
+        "checked_date": "2026-12-06",
+        "result": "익명 GET HTTP 200, 데이터 분석 보고서·시각화·분류 실습 지시 본문 확인"
       }
     ],
     "redistribution": "permission_unconfirmed",
-    "classification": "lecture",
+    "classification": "both",
     "lecture_confirmed": true,
-    "assignment_material_confirmed": false,
-    "classification_label": "강의자료만",
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
     "id": "SEJONG-SJ013",
@@ -1791,7 +1830,7 @@
     "assignment_forms": [
       "project_brief"
     ],
-    "notes": "학기 표기는 원출처 수업 경로와 학기 수업표를 대조했다.",
+    "notes": "강의계획서에서 2019년도 2학기·지능기전공학부·과목명을 확인했다.",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
     "evidence": [
@@ -1818,6 +1857,12 @@
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.PatternRecognition/master/Syllabus.pdf",
+        "kind": "course_identity",
+        "checked_date": "2026-12-06",
+        "result": "익명 GET HTTP 200, 강의계획서의 2019년도 2학기·지능기전공학부·패턴인식 표기 확인"
       }
     ],
     "redistribution": "permission_unconfirmed",
