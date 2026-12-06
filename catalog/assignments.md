@@ -2,7 +2,7 @@
 
 [첫 화면](../README.md) · [최신순](latest.md) · [학과별](departments.md) · [영상·PDF·웹 노트](formats.md)
 
-90개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
+92개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -63,6 +63,7 @@
 | 2021 가을 | SNU | 컴퓨터조직론 | 과제자료만 | [SNU-C066](./snu.md#snu-c066) |
 | 2021 봄 | KAIST | AI604 Deep Learning for Computer Vision | 과제자료만 | [KAIST-K038](./kaist.md#kaist-k038) |
 | 2021 봄 | SNU | 신호 및 시스템 | 과제자료만 | [SNU-C068](./snu.md#snu-c068) |
+| 2020 가을 | SEJONG | 데이터베이스 프로그래밍 팀 프로젝트 | 과제자료만 | [SEJONG-SJ021](./sejong.md#sejong-sj021) |
 | 2020 가을 | SNU | 디지털 영상처리 | 과제자료만 | [SNU-C070](./snu.md#snu-c070) |
 | 2020 가을 | SNU | 컴퓨터비전 | 과제자료만 | [SNU-C071](./snu.md#snu-c071) |
 | 2020 가을 | SOGANG | CSE3015 디지털회로개론 | 과제자료만 | [SOGANG-SG004](./sogang.md#sogang-sg004) |
@@ -91,6 +92,7 @@
 | 학기 미상 | POSTECH | CSED490F Deep Learning Implementation | 과제자료만 | [POSTECH-P033](./postech.md#postech-p033) |
 | 학기 미상 | POSTECH | CSED515 Machine Learning | 과제자료만 | [POSTECH-P031](./postech.md#postech-p031) |
 | 학기 미상 | POSTECH | EECE454 Machine Learning — Final-term project | 과제자료만 | [POSTECH-P036](./postech.md#postech-p036) |
+| 학기 미상 | SEJONG | 알고리즘 코딩 실습 | 과제자료만 | [SEJONG-SJ020](./sejong.md#sejong-sj020) |
 | 2022 (학기 미확인) | SNU | 그래픽스 프로그래밍 과제 | 과제자료만 | [SNU-C108](./snu.md#snu-c108) |
 | 2017–2020 | SNU | 수업 과제 6과목 모음 | 과제자료만 | [SNU-C093](./snu.md#snu-c093) |
 | 학기 미확인 | SNU | 심층신경망의 수학적 기초 | 과제자료만 | [SNU-C100](./snu.md#snu-c100) |

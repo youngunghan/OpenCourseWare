@@ -17,6 +17,7 @@
 | 2026 가을 | POSTECH | CSED490V Foundations of Continuous Computation | 자료 미확인·안내 | [POSTECH-P017](./postech.md#postech-p017) |
 | 2026 가을 | POSTECH | CSED559 Software Vulnerability Analysis and Exploitation | 자료 미확인·안내 | [POSTECH-P019](./postech.md#postech-p019) |
 | 2026 가을 | POSTECH | IMEN891K / IDSC501 / AXGS-501 Data Engineering | 강의·과제 함께 | [POSTECH-P002](./postech.md#postech-p002) |
+| 2026 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ001](./sejong.md#sejong-sj001) |
 | 2026 가을 | SKKU | ESM5120 Learning from Data | 강의·과제 함께 | [SKKU-SK001](./skku.md#skku-sk001) |
 | 2026 가을 | SNU | 기계학습개론 | 강의자료만 | [SNU-C002](./snu.md#snu-c002) |
 | 2026 가을 | SNU | 소프트웨어 엄밀 검증 | 강의·과제 함께 | [SNU-C003](./snu.md#snu-c003) |
@@ -36,6 +37,7 @@
 | 2026 봄 | POSTECH | CSED321 Programming Languages | 강의자료만 | [POSTECH-P001](./postech.md#postech-p001) |
 | 2026 봄 | POSTECH | CSED415 Computer Security | 강의자료만 | [POSTECH-P005](./postech.md#postech-p005) |
 | 2026 봄 | POSTECH | IMEN574 / IDSC574 Programming for AX | 강의·과제 함께 | [POSTECH-P003](./postech.md#postech-p003) |
+| 2026 봄 | SEJONG | C프로그래밍 및 실습 | 강의·과제 함께 | [SEJONG-SJ002](./sejong.md#sejong-sj002) |
 | 2026 봄 | SNU | 강화학습 실습 | 강의자료만 | [SNU-C015](./snu.md#snu-c015) |
 | 2026 봄 | SNU | 기초회로이론 및 실험 | 과제자료만 | [SNU-C010](./snu.md#snu-c010) |
 | 2026 봄 | SNU | 데이터마이닝 — 스타벅스 입점 예측 | 과제자료만 | [SNU-C090](./snu.md#snu-c090) |
@@ -53,6 +55,7 @@
 | 2025 가을 | KAIST | IS50601/IS561 Binary Code Analysis and Secure Software Systems | 강의자료만 | [KAIST-K017](./kaist.md#kaist-k017) |
 | 2025 가을 | KOREA | COSE212 프로그래밍언어 | 강의·과제 함께 | [KOREA-KU003](./korea.md#korea-ku003) |
 | 2025 가을 | POSTECH | IMEN891K / IDSC501 Data Engineering | 강의·과제 함께 | [POSTECH-P004](./postech.md#postech-p004) |
+| 2025 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ003](./sejong.md#sejong-sj003) |
 | 2025 가을 | SNU | 딥러닝의 통계적 이해 | 강의자료만 | [SNU-C025](./snu.md#snu-c025) |
 | 2025 가을 | SNU | 소프트웨어 엄밀 검증 | 강의·과제 함께 | [SNU-C021](./snu.md#snu-c021) |
 | 2025 가을 | SNU | 수학적 알고리즘 2 — 알고리즘·최적화 설계와 분석 | 강의·과제 함께 | [SNU-C020](./snu.md#snu-c020) |
@@ -65,6 +68,7 @@
 | 2025 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU004](./korea.md#korea-ku004) |
 | 2025 봄 | POSTECH | CSED415 Computer Security | 강의자료만 | [POSTECH-P006](./postech.md#postech-p006) |
 | 2025 봄 | POSTECH | CSED490V Foundations of Continuous Computation | 자료 미확인·안내 | [POSTECH-P018](./postech.md#postech-p018) |
+| 2025 봄 | SEJONG | AI로봇융합심화 PBL — 농업용 로봇 | 강의자료만 | [SEJONG-SJ004](./sejong.md#sejong-sj004) |
 | 2025 봄 | SKKU | 프로그래밍언어 | 과제자료만 | [SKKU-SK005](./skku.md#skku-sk005) |
 | 2025 봄 | SKKU | 확률 및 랜덤프로세스 | 과제자료만 | [SKKU-SK006](./skku.md#skku-sk006) |
 | 2025 봄 | SNU | 3D 컴퓨터비전 | 과제자료만 | [SNU-C028](./snu.md#snu-c028) |
@@ -93,6 +97,8 @@
 | 2024 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU006](./korea.md#korea-ku006) |
 | 2024 봄 | POSTECH | CSED415 Computer Security | 강의자료만 | [POSTECH-P007](./postech.md#postech-p007) |
 | 2024 봄 | POSTECH | EECE372 Microprocessor Architecture and Applications | 과제자료만 | [POSTECH-P035](./postech.md#postech-p035) |
+| 2024 봄 | SEJONG | 딥러닝개론 | 강의·과제 함께 | [SEJONG-SJ006](./sejong.md#sejong-sj006) |
+| 2024 봄 | SEJONG | 딥러닝시스템 | 강의·과제 함께 | [SEJONG-SJ005](./sejong.md#sejong-sj005) |
 | 2024 봄 | SKKU | SWE3004 운영체제 | 과제자료만 | [SKKU-SK007](./skku.md#skku-sk007) |
 | 2024 봄 | SKKU | 시스템프로그래밍실습 | 과제자료만 | [SKKU-SK008](./skku.md#skku-sk008) |
 | 2024 봄 | SNU | 가환대수 | 강의자료만 | [SNU-C038](./snu.md#snu-c038) |
@@ -116,6 +122,9 @@
 | 2023 가을 | POSTECH | CSED538 Deep Learning — Final project | 과제자료만 | [POSTECH-P028](./postech.md#postech-p028) |
 | 2023 가을 | POSTECH | CSED539 / AIGS539 Computer Vision — Final project | 과제자료만 | [POSTECH-P029](./postech.md#postech-p029) |
 | 2023 가을 | POSTECH | IMEN891I Mathematics for Data Science | 강의자료만 | [POSTECH-P008](./postech.md#postech-p008) |
+| 2023 가을 | SEJONG | 무인이동체 융합프로젝트 B (PBL) | 강의자료만 | [SEJONG-SJ009](./sejong.md#sejong-sj009) |
+| 2023 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ008](./sejong.md#sejong-sj008) |
+| 2023 가을 | SEJONG | 컴퓨터비전·딥러닝개론 합반 | 강의·과제 함께 | [SEJONG-SJ007](./sejong.md#sejong-sj007) |
 | 2023 가을 | SKKU | 알고리즘개론 | 과제자료만 | [SKKU-SK009](./skku.md#skku-sk009) |
 | 2023 가을 | SKKU | 자바프로그래밍실습 | 과제자료만 | [SKKU-SK011](./skku.md#skku-sk011) |
 | 2023 가을 | SKKU | 컴퓨터구조개론 | 과제자료만 | [SKKU-SK010](./skku.md#skku-sk010) |
@@ -132,6 +141,7 @@
 | 2023 봄 | POSTECH | CSED311 컴퓨터구조 | 과제자료만 | [POSTECH-P025](./postech.md#postech-p025) |
 | 2023 봄 | POSTECH | CSED342 인공지능 | 과제자료만 | [POSTECH-P026](./postech.md#postech-p026) |
 | 2023 봄 | POSTECH | CSED490F Signal Processing — Graph Signal Reconstruction | 과제자료만 | [POSTECH-P037](./postech.md#postech-p037) |
+| 2023 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ010](./sejong.md#sejong-sj010) |
 | 2023 봄 | SNU | 통계계산 | 강의자료만 | [SNU-C057](./snu.md#snu-c057) |
 | 2023 봄 | SOGANG | COR1010 기초인공지능프로그래밍 | 과제자료만 | [SOGANG-SG002](./sogang.md#sogang-sg002) |
 | 2023 봄 | SOGANG | CSE4050 프로그래밍언어 | 과제자료만 | [SOGANG-SG007](./sogang.md#sogang-sg007) |
@@ -139,6 +149,7 @@
 | 2023 봄 | SOGANG | CSE4186 캡스톤디자인 I | 과제자료만 | [SOGANG-SG009](./sogang.md#sogang-sg009) |
 | 2022 가을 | KAIST | IE539 Convex Optimization | 강의·과제 함께 | [KAIST-K012](./kaist.md#kaist-k012) |
 | 2022 가을 | POSTECH | CSED211 컴퓨터 SW 시스템 개론 | 과제자료만 | [POSTECH-P024](./postech.md#postech-p024) |
+| 2022 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ011](./sejong.md#sejong-sj011) |
 | 2022 가을 | SNU | 데이터통신망의 기초 | 과제자료만 | [SNU-C060](./snu.md#snu-c060) |
 | 2022 가을 | SNU | 시스템프로그래밍 | 과제자료만 | [SNU-C061](./snu.md#snu-c061) |
 | 2022 가을 | SNU | 인공신경망 | 강의자료만 | [SNU-C058](./snu.md#snu-c058) |
@@ -146,6 +157,7 @@
 | 2022 봄 | POSTECH | CSED232 객체지향프로그래밍 | 과제자료만 | [POSTECH-P021](./postech.md#postech-p021) |
 | 2022 봄 | POSTECH | CSED233 자료구조 | 과제자료만 | [POSTECH-P022](./postech.md#postech-p022) |
 | 2022 봄 | POSTECH | CSED273 디지털시스템설계 | 과제자료만 | [POSTECH-P023](./postech.md#postech-p023) |
+| 2022 봄 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ012](./sejong.md#sejong-sj012) |
 | 2022 봄 | SNU | 기계학습 기초 및 전기정보 응용 | 과제자료만 | [SNU-C063](./snu.md#snu-c063) |
 | 2022 봄 | SNU | 심층신경망의 수학적 극한 | 과제자료만 | [SNU-C062](./snu.md#snu-c062) |
 | 2022 봄 | SNU | 운영체제의 기초 | 과제자료만 | [SNU-C064](./snu.md#snu-c064) |
@@ -155,27 +167,36 @@
 | 2021 가을 | KAIST | CS492(A) Machine Learning for Computer Vision | 과제자료만 | [KAIST-K046](./kaist.md#kaist-k046) |
 | 2021 가을 (관련 파일 기준) | KAIST | MAS473 Introduction to AI with Mathematics | 강의·과제 함께 | [KAIST-K040](./kaist.md#kaist-k040) |
 | 2021 가을 | POSTECH | CSED101 프로그래밍과 문제해결 | 과제자료만 | [POSTECH-P020](./postech.md#postech-p020) |
+| 2021 가을 | SEJONG | 인공지능 | 강의자료만 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의자료만 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
+| 2021 가을 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ013](./sejong.md#sejong-sj013) |
 | 2021 가을 | SNU | 전산통계 및 실험 | 강의·과제 함께 | [SNU-C067](./snu.md#snu-c067) |
 | 2021 가을 | SNU | 컴파일러의 기초 | 과제자료만 | [SNU-C065](./snu.md#snu-c065) |
 | 2021 가을 | SNU | 컴퓨터조직론 | 과제자료만 | [SNU-C066](./snu.md#snu-c066) |
 | 2021 가을 | YONSEI | 의료 인공지능 입문 — 초청 강의 녹화 | 강의자료만 | [YONSEI-Y002](./yonsei.md#yonsei-y002) |
 | 2021 봄 | KAIST | AI604 Deep Learning for Computer Vision | 과제자료만 | [KAIST-K038](./kaist.md#kaist-k038) |
 | 2021 봄 | KAIST | MAS365 Introduction to Numerical Analysis | 강의·과제 함께 | [KAIST-K041](./kaist.md#kaist-k041) |
+| 2021 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ015](./sejong.md#sejong-sj015) |
 | 2021 봄 | SNU | 신호 및 시스템 | 과제자료만 | [SNU-C068](./snu.md#snu-c068) |
 | 2021 봄 | SNU | 통계계산 | 강의·과제 함께 | [SNU-C069](./snu.md#snu-c069) |
 | 2020 가을 (날짜 기반 추정) | KAIST | AI504 Programming for Artificial Intelligence | 강의·과제 함께 | [KAIST-K033](./kaist.md#kaist-k033) |
 | 2020 가을 | KAIST | CS204 Discrete Mathematics | 강의·과제 함께 | [KAIST-K042](./kaist.md#kaist-k042) |
+| 2020 가을 | SEJONG | 기계학습 학생 노트북 | 강의자료만 | [SEJONG-SJ023](./sejong.md#sejong-sj023) |
+| 2020 가을 | SEJONG | 데이터베이스 프로그래밍 팀 프로젝트 | 과제자료만 | [SEJONG-SJ021](./sejong.md#sejong-sj021) |
 | 2020 가을 | SNU | 디지털 영상처리 | 과제자료만 | [SNU-C070](./snu.md#snu-c070) |
 | 2020 가을 | SNU | 컴퓨터비전 | 과제자료만 | [SNU-C071](./snu.md#snu-c071) |
 | 2020 가을 | SOGANG | CSE3015 디지털회로개론 | 과제자료만 | [SOGANG-SG004](./sogang.md#sogang-sg004) |
 | 2020 가을 | SOGANG | CSE3016 컴퓨터공학실험 II | 과제자료만 | [SOGANG-SG005](./sogang.md#sogang-sg005) |
 | 2020 가을 | SOGANG | CSE3040 JAVA언어 | 과제자료만 | [SOGANG-SG006](./sogang.md#sogang-sg006) |
+| 2020 봄 | SEJONG | 자료구조 및 실습 | 강의·과제 함께 | [SEJONG-SJ017](./sejong.md#sejong-sj017) |
 | 2020 봄 | SNU | 실험계획 및 실습 | 과제자료만 | [SNU-C073](./snu.md#snu-c073) |
 | 2020 봄 | SNU | 심층강화학습 | 과제자료만 | [SNU-C072](./snu.md#snu-c072) |
 | 2020 봄 | SNU | 통계계산 | 과제자료만 | [SNU-C074](./snu.md#snu-c074) |
 | 2020 봄 | SNU | 통계이론 1 | 강의자료만 | [SNU-C075](./snu.md#snu-c075) |
 | 2020 봄 | SNU | 함수추정 및 실습 | 과제자료만 | [SNU-C076](./snu.md#snu-c076) |
 | 2019 가을 | KAIST | MAS109 Introduction to Linear Algebra | 강의·과제 함께 | [KAIST-K045](./kaist.md#kaist-k045) |
+| 2019 가을 | SEJONG | 고급 C 프로그래밍 및 실습 | 강의·과제 함께 | [SEJONG-SJ018](./sejong.md#sejong-sj018) |
+| 2019 가을 | SEJONG | 패턴인식 | 강의·과제 함께 | [SEJONG-SJ019](./sejong.md#sejong-sj019) |
 | 2019 가을 | SNU | 비모수함수추정론특강 — 비모수구조모형 | 강의자료만 | [SNU-C077](./snu.md#snu-c077) |
 | 2019 가을 | SNU | 전산통계 및 실험 | 과제자료만 | [SNU-C078](./snu.md#snu-c078) |
 | 2019 봄 | SOGANG | CSE2003 기초공학설계 | 과제자료만 | [SOGANG-SG003](./sogang.md#sogang-sg003) |
@@ -224,6 +245,10 @@
 | 학기 미상 | POSTECH | IMEN891F Statistical Methods with Sparsity | 강의자료만 | [POSTECH-P011](./postech.md#postech-p011) |
 | 학기 미상 · 2021년판 | POSTECH | Lecture Notes on Calculus at POSTECH | 강의자료만 | [POSTECH-P014](./postech.md#postech-p014) |
 | 2025 가을–2026 가을 혼합 | POSTECH | Undergraduate AI Study — Foundation Models·LLM·Deep Learning·Physical AI | 여러 학기·과목 혼합 | [POSTECH-P012](./postech.md#postech-p012) |
+| 학기 미상 | SEJONG | 데이터 시각화 학생 노트 | 강의자료만 | [SEJONG-SJ022](./sejong.md#sejong-sj022) |
+| 학기 미상 | SEJONG | 데이터엔지니어링 — K-MOOC 연계 Java 실습 | 강의자료만 | [SEJONG-SJ025](./sejong.md#sejong-sj025) |
+| 학기 미상 | SEJONG | 알고리즘 코딩 실습 | 과제자료만 | [SEJONG-SJ020](./sejong.md#sejong-sj020) |
+| 학기 미상 | SEJONG | 컴퓨터 네트워크 학생 정리 | 강의자료만 | [SEJONG-SJ024](./sejong.md#sejong-sj024) |
 | 학기 미상 | SKKU | ESM3026 응용통계 II | 강의자료만 | [SKKU-SK002](./skku.md#skku-sk002) |
 | 학기 미상 | SKKU | ESM3081 Programming for Data Science | 강의자료만 | [SKKU-SK003](./skku.md#skku-sk003) |
 | 영상 학기 미확인 | SNU | Xpress 최적화 소프트웨어 실습 | 강의자료만 | [SNU-C101](./snu.md#snu-c101) |

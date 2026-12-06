@@ -58,3 +58,6 @@ Apache License, Version 2.0. 라이선스 본문은 위의 Apache 사본을 따�
 
 > Copyright 2018 The TensorFlow Authors. All Rights Reserved.
 
+## 세종대 데이터엔지니어링 실습
+
+[변재욱 교수 저장소의 고정 LICENSE](https://github.com/JaewookByun/data_engineering/blob/6a3fb780a7934808cc4dccf000866ec764b56729/LICENSE)는 Apache-2.0입니다. [LICENSE 원문](../materials/SEJONG/JaewookByun__data_engineering/LICENSE)과 README를 소스와 함께 보관했습니다.

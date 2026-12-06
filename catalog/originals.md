@@ -2,13 +2,13 @@
 
 [첫 화면](../README.md) · [실제 파일 폴더](../materials/README.md) · [원본 매니페스트](../reference/original-files.json) · [권리 조사](../reference/original-rights-audit.json) · [파일별 제외](../reference/original-excluded-files.json)
 
-실제 파일 **541개 · 206.7MB**를 저장했다. PDF 75개(CompSec 강의 PDF 73개 포함), 과제 코드·노트북·학생 보고서·라이선스·README와 교재 원본 압축 배포본을 포함한다. 동일 바이트 503종이며 같은 바이트는 Git 객체에서 공유된다. 교재 압축파일과 읽기용 소스를 함께 두어 파일 수는 고유 강의·문제 수와 다르다.
+실제 파일 **712개 · 206.9MB**를 저장했다. PDF 75개(CompSec 강의 PDF 73개 포함), 과제 코드·노트북·학생 보고서·라이선스·README와 교재 원본 압축 배포본을 포함한다. 동일 바이트 673종이며 같은 바이트는 Git 객체에서 공유된다. 교재 압축파일과 읽기용 소스를 함께 두어 파일 수는 고유 강의·문제 수와 다르다.
 
-전체 254개 카탈로그 중 **13개 항목에 일부 원본**이 있고, 나머지 **241개는 미보관 또는 학기 원본 미확인**이다. 학기 원본 미확인 1개는 KAIST-K004로, 연결한 소스(G001·G002)는 2026 봄판 현재 자료이며 2025 봄 당시 배포본으로 확인되지 않았다. 모든 원본·한 학기 전체를 확보한 상태가 아니다. 기존 공개 원문 분류와 이 저장소의 원본 보관 여부는 다르다.
+전체 279개 카탈로그 중 **14개 항목에 일부 원본**이 있고, 나머지 **265개는 미보관 또는 학기 원본 미확인**이다. 학기 원본 미확인 1개는 KAIST-K004로, 연결한 소스(G001·G002)는 2026 봄판 현재 자료이며 2025 봄 당시 배포본으로 확인되지 않았다. 모든 원본·한 학기 전체를 확보한 상태가 아니다. 기존 공개 원문 분류와 이 저장소의 원본 보관 여부는 다르다.
 
 소스별 실제 파일·원출처·라이선스는 각 폴더의 ORIGINAL-SOURCE.md를 따른다. 원본 README·노트북의 외부 링크·이미지·데이터 의존성은 원형을 보존했으므로 일부는 별도 원출처가 필요하다. 코드를 실행하거나 노트북 결과·보고서 정답을 검증하지 않았다.
 
-Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현재 배포본이다. 2024·2025 학기 강의/숙제 파일과 같은 판본이라고 주장하지 않는다. 원본 .tgz 전체와 읽기용 Coq .v·LICENSE를 함께 보관했다. 일부 원본 13개는 해당 학기의 당시 배포본 확보를 뜻하지 않으며, 같은 저장소가 수업에서 연결됐다는 사실만으로 현재 스냅샷의 학기를 소급하지 않는다. Software Foundations 3개 항목(SNU-C003·C021·C046)은 학기 당시 판본이 아니라 현재 교재 배포본을 일부 원본으로 센다.
+Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현재 배포본이다. 2024·2025 학기 강의/숙제 파일과 같은 판본이라고 주장하지 않는다. 원본 .tgz 전체와 읽기용 Coq .v·LICENSE를 함께 보관했다. 일부 원본 14개는 해당 학기의 당시 배포본 확보를 뜻하지 않으며, 같은 저장소가 수업에서 연결됐다는 사실만으로 현재 스냅샷의 학기를 소급하지 않는다. Software Foundations 3개 항목(SNU-C003·C021·C046)은 학기 당시 판본이 아니라 현재 교재 배포본을 일부 원본으로 센다.
 
 | 학교 | 일부 원본 있는 항목 | 카탈로그 전체 |
 | --- | ---: | ---: |
@@ -20,6 +20,7 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | 서강대 | 0 | 9 |
 | 성균관대 | 0 | 10 |
 | 한양대 | 0 | 4 |
+| 세종대 | 1 | 25 |
 
 ## 전체 항목별 상태
 
@@ -38,6 +39,7 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="postech-p017"></a>[POSTECH-P017](./postech.md#postech-p017) | POSTECH · 2026 가을 | CSED490V Foundations of Continuous Computation | 실제 자료 미확인 | 미보관 |
 | <a id="postech-p019"></a>[POSTECH-P019](./postech.md#postech-p019) | POSTECH · 2026 가을 | CSED559 Software Vulnerability Analysis and Exploitation | 실제 자료 미확인 | 미보관 |
 | <a id="postech-p002"></a>[POSTECH-P002](./postech.md#postech-p002) | POSTECH · 2026 가을 | IMEN891K / IDSC501 / AXGS-501 Data Engineering | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj001"></a>[SEJONG-SJ001](./sejong.md#sejong-sj001) | 세종대 · 2026 가을 | 인공지능 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk001"></a>[SKKU-SK001](./skku.md#skku-sk001) | 성균관대 · 2026 가을 | ESM5120 Learning from Data | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c002"></a>[SNU-C002](./snu.md#snu-c002) | SNU · 2026 가을 | 기계학습개론 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c003"></a>[SNU-C003](./snu.md#snu-c003) | SNU · 2026 가을 | 소프트웨어 엄밀 검증 | 원본 일부 보관 | [B001](../materials/SNU/software-foundations/lf-current/ORIGINAL-SOURCE.md) · [B002](../materials/SNU/software-foundations/plf-current/ORIGINAL-SOURCE.md) |
@@ -57,6 +59,7 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="postech-p001"></a>[POSTECH-P001](./postech.md#postech-p001) | POSTECH · 2026 봄 | CSED321 Programming Languages | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p005"></a>[POSTECH-P005](./postech.md#postech-p005) | POSTECH · 2026 봄 | CSED415 Computer Security | 원본 일부 보관 | [W001](../materials/POSTECH/POSTECH-P005/ORIGINAL-SOURCE.md) |
 | <a id="postech-p003"></a>[POSTECH-P003](./postech.md#postech-p003) | POSTECH · 2026 봄 | IMEN574 / IDSC574 Programming for AX | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj002"></a>[SEJONG-SJ002](./sejong.md#sejong-sj002) | 세종대 · 2026 봄 | C프로그래밍 및 실습 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c015"></a>[SNU-C015](./snu.md#snu-c015) | SNU · 2026 봄 | 강화학습 실습 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c010"></a>[SNU-C010](./snu.md#snu-c010) | SNU · 2026 봄 | 기초회로이론 및 실험 | 라이선스 범위 미확인 | 미보관 |
 | <a id="snu-c090"></a>[SNU-C090](./snu.md#snu-c090) | SNU · 2026 봄 | 데이터마이닝 — 스타벅스 입점 예측 | 재배포 허가 미확인 | 미보관 |
@@ -74,6 +77,7 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="kaist-k017"></a>[KAIST-K017](./kaist.md#kaist-k017) | KAIST · 2025 가을 | IS50601/IS561 Binary Code Analysis and Secure Software Systems | 재배포 허가 미확인 | 미보관 |
 | <a id="korea-ku003"></a>[KOREA-KU003](./korea.md#korea-ku003) | 고려대 · 2025 가을 | COSE212 프로그래밍언어 | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p004"></a>[POSTECH-P004](./postech.md#postech-p004) | POSTECH · 2025 가을 | IMEN891K / IDSC501 Data Engineering | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj003"></a>[SEJONG-SJ003](./sejong.md#sejong-sj003) | 세종대 · 2025 가을 | 인공지능 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c025"></a>[SNU-C025](./snu.md#snu-c025) | SNU · 2025 가을 | 딥러닝의 통계적 이해 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c021"></a>[SNU-C021](./snu.md#snu-c021) | SNU · 2025 가을 | 소프트웨어 엄밀 검증 | 원본 일부 보관 | [B001](../materials/SNU/software-foundations/lf-current/ORIGINAL-SOURCE.md) · [B002](../materials/SNU/software-foundations/plf-current/ORIGINAL-SOURCE.md) |
 | <a id="snu-c020"></a>[SNU-C020](./snu.md#snu-c020) | SNU · 2025 가을 | 수학적 알고리즘 2 — 알고리즘·최적화 설계와 분석 | 재배포 허가 미확인 | 미보관 |
@@ -86,6 +90,7 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="korea-ku004"></a>[KOREA-KU004](./korea.md#korea-ku004) | 고려대 · 2025 봄 | COSE215 계산이론 | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p006"></a>[POSTECH-P006](./postech.md#postech-p006) | POSTECH · 2025 봄 | CSED415 Computer Security | 원본 일부 보관 | [W002](../materials/POSTECH/POSTECH-P006/ORIGINAL-SOURCE.md) |
 | <a id="postech-p018"></a>[POSTECH-P018](./postech.md#postech-p018) | POSTECH · 2025 봄 | CSED490V Foundations of Continuous Computation | 실제 자료 미확인 | 미보관 |
+| <a id="sejong-sj004"></a>[SEJONG-SJ004](./sejong.md#sejong-sj004) | 세종대 · 2025 봄 | AI로봇융합심화 PBL — 농업용 로봇 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk005"></a>[SKKU-SK005](./skku.md#skku-sk005) | 성균관대 · 2025 봄 | 프로그래밍언어 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk006"></a>[SKKU-SK006](./skku.md#skku-sk006) | 성균관대 · 2025 봄 | 확률 및 랜덤프로세스 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c028"></a>[SNU-C028](./snu.md#snu-c028) | SNU · 2025 봄 | 3D 컴퓨터비전 | 라이선스 범위 미확인 | 미보관 |
@@ -114,6 +119,8 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="korea-ku006"></a>[KOREA-KU006](./korea.md#korea-ku006) | 고려대 · 2024 봄 | COSE215 계산이론 | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p007"></a>[POSTECH-P007](./postech.md#postech-p007) | POSTECH · 2024 봄 | CSED415 Computer Security | 원본 일부 보관 | [W003](../materials/POSTECH/POSTECH-P007/ORIGINAL-SOURCE.md) |
 | <a id="postech-p035"></a>[POSTECH-P035](./postech.md#postech-p035) | POSTECH · 2024 봄 | EECE372 Microprocessor Architecture and Applications | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj006"></a>[SEJONG-SJ006](./sejong.md#sejong-sj006) | 세종대 · 2024 봄 | 딥러닝개론 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj005"></a>[SEJONG-SJ005](./sejong.md#sejong-sj005) | 세종대 · 2024 봄 | 딥러닝시스템 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk007"></a>[SKKU-SK007](./skku.md#skku-sk007) | 성균관대 · 2024 봄 | SWE3004 운영체제 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk008"></a>[SKKU-SK008](./skku.md#skku-sk008) | 성균관대 · 2024 봄 | 시스템프로그래밍실습 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c038"></a>[SNU-C038](./snu.md#snu-c038) | SNU · 2024 봄 | 가환대수 | 재배포 허가 미확인 | 미보관 |
@@ -137,6 +144,9 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="postech-p028"></a>[POSTECH-P028](./postech.md#postech-p028) | POSTECH · 2023 가을 | CSED538 Deep Learning — Final project | 원본 일부 보관 | [G010](../materials/POSTECH/choidaedae__POSTECH-CSED538/ORIGINAL-SOURCE.md) |
 | <a id="postech-p029"></a>[POSTECH-P029](./postech.md#postech-p029) | POSTECH · 2023 가을 | CSED539 / AIGS539 Computer Vision — Final project | 원본 일부 보관 | [G011](../materials/POSTECH/choidaedae__POSTECH-CSED539/ORIGINAL-SOURCE.md) |
 | <a id="postech-p008"></a>[POSTECH-P008](./postech.md#postech-p008) | POSTECH · 2023 가을 | IMEN891I Mathematics for Data Science | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj009"></a>[SEJONG-SJ009](./sejong.md#sejong-sj009) | 세종대 · 2023 가을 | 무인이동체 융합프로젝트 B (PBL) | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj008"></a>[SEJONG-SJ008](./sejong.md#sejong-sj008) | 세종대 · 2023 가을 | 인공지능 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj007"></a>[SEJONG-SJ007](./sejong.md#sejong-sj007) | 세종대 · 2023 가을 | 컴퓨터비전·딥러닝개론 합반 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk009"></a>[SKKU-SK009](./skku.md#skku-sk009) | 성균관대 · 2023 가을 | 알고리즘개론 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk011"></a>[SKKU-SK011](./skku.md#skku-sk011) | 성균관대 · 2023 가을 | 자바프로그래밍실습 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk010"></a>[SKKU-SK010](./skku.md#skku-sk010) | 성균관대 · 2023 가을 | 컴퓨터구조개론 | 재배포 허가 미확인 | 미보관 |
@@ -153,6 +163,7 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="postech-p025"></a>[POSTECH-P025](./postech.md#postech-p025) | POSTECH · 2023 봄 | CSED311 컴퓨터구조 | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p026"></a>[POSTECH-P026](./postech.md#postech-p026) | POSTECH · 2023 봄 | CSED342 인공지능 | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p037"></a>[POSTECH-P037](./postech.md#postech-p037) | POSTECH · 2023 봄 | CSED490F Signal Processing — Graph Signal Reconstruction | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj010"></a>[SEJONG-SJ010](./sejong.md#sejong-sj010) | 세종대 · 2023 봄 | 기계학습 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c057"></a>[SNU-C057](./snu.md#snu-c057) | SNU · 2023 봄 | 통계계산 | 재배포 허가 미확인 | 미보관 |
 | <a id="sogang-sg002"></a>[SOGANG-SG002](./sogang.md#sogang-sg002) | 서강대 · 2023 봄 | COR1010 기초인공지능프로그래밍 | 재배포 허가 미확인 | 미보관 |
 | <a id="sogang-sg007"></a>[SOGANG-SG007](./sogang.md#sogang-sg007) | 서강대 · 2023 봄 | CSE4050 프로그래밍언어 | 재배포 허가 미확인 | 미보관 |
@@ -160,6 +171,7 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="sogang-sg009"></a>[SOGANG-SG009](./sogang.md#sogang-sg009) | 서강대 · 2023 봄 | CSE4186 캡스톤디자인 I | 재배포 허가 미확인 | 미보관 |
 | <a id="kaist-k012"></a>[KAIST-K012](./kaist.md#kaist-k012) | KAIST · 2022 가을 | IE539 Convex Optimization | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p024"></a>[POSTECH-P024](./postech.md#postech-p024) | POSTECH · 2022 가을 | CSED211 컴퓨터 SW 시스템 개론 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj011"></a>[SEJONG-SJ011](./sejong.md#sejong-sj011) | 세종대 · 2022 가을 | 인공지능 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c060"></a>[SNU-C060](./snu.md#snu-c060) | SNU · 2022 가을 | 데이터통신망의 기초 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c061"></a>[SNU-C061](./snu.md#snu-c061) | SNU · 2022 가을 | 시스템프로그래밍 | 라이선스 범위 미확인 | 미보관 |
 | <a id="snu-c058"></a>[SNU-C058](./snu.md#snu-c058) | SNU · 2022 가을 | 인공신경망 | 라이선스 범위 미확인 | 미보관 |
@@ -167,6 +179,7 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="postech-p021"></a>[POSTECH-P021](./postech.md#postech-p021) | POSTECH · 2022 봄 | CSED232 객체지향프로그래밍 | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p022"></a>[POSTECH-P022](./postech.md#postech-p022) | POSTECH · 2022 봄 | CSED233 자료구조 | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p023"></a>[POSTECH-P023](./postech.md#postech-p023) | POSTECH · 2022 봄 | CSED273 디지털시스템설계 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj012"></a>[SEJONG-SJ012](./sejong.md#sejong-sj012) | 세종대 · 2022 봄 | 컴퓨터비전 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c063"></a>[SNU-C063](./snu.md#snu-c063) | SNU · 2022 봄 | 기계학습 기초 및 전기정보 응용 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c062"></a>[SNU-C062](./snu.md#snu-c062) | SNU · 2022 봄 | 심층신경망의 수학적 극한 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c064"></a>[SNU-C064](./snu.md#snu-c064) | SNU · 2022 봄 | 운영체제의 기초 | 재배포 허가 미확인 | 미보관 |
@@ -176,27 +189,36 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="kaist-k046"></a>[KAIST-K046](./kaist.md#kaist-k046) | KAIST · 2021 가을 | CS492(A) Machine Learning for Computer Vision | 재배포 허가 미확인 | 미보관 |
 | <a id="kaist-k040"></a>[KAIST-K040](./kaist.md#kaist-k040) | KAIST · 2021 가을 (관련 파일 기준) | MAS473 Introduction to AI with Mathematics | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p020"></a>[POSTECH-P020](./postech.md#postech-p020) | POSTECH · 2021 가을 | CSED101 프로그래밍과 문제해결 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj014"></a>[SEJONG-SJ014](./sejong.md#sejong-sj014) | 세종대 · 2021 가을 | 인공지능 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj016"></a>[SEJONG-SJ016](./sejong.md#sejong-sj016) | 세종대 · 2021 가을 | 창의융합노마드 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj013"></a>[SEJONG-SJ013](./sejong.md#sejong-sj013) | 세종대 · 2021 가을 | 컴퓨터비전 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c067"></a>[SNU-C067](./snu.md#snu-c067) | SNU · 2021 가을 | 전산통계 및 실험 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c065"></a>[SNU-C065](./snu.md#snu-c065) | SNU · 2021 가을 | 컴파일러의 기초 | 라이선스 범위 미확인 | 미보관 |
 | <a id="snu-c066"></a>[SNU-C066](./snu.md#snu-c066) | SNU · 2021 가을 | 컴퓨터조직론 | 라이선스 범위 미확인 | 미보관 |
 | <a id="yonsei-y002"></a>[YONSEI-Y002](./yonsei.md#yonsei-y002) | 연세대 · 2021 가을 | 의료 인공지능 입문 — 초청 강의 녹화 | 재배포 허가 미확인 | 미보관 |
 | <a id="kaist-k038"></a>[KAIST-K038](./kaist.md#kaist-k038) | KAIST · 2021 봄 | AI604 Deep Learning for Computer Vision | 재배포 허가 미확인 | 미보관 |
 | <a id="kaist-k041"></a>[KAIST-K041](./kaist.md#kaist-k041) | KAIST · 2021 봄 | MAS365 Introduction to Numerical Analysis | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj015"></a>[SEJONG-SJ015](./sejong.md#sejong-sj015) | 세종대 · 2021 봄 | 기계학습 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c068"></a>[SNU-C068](./snu.md#snu-c068) | SNU · 2021 봄 | 신호 및 시스템 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c069"></a>[SNU-C069](./snu.md#snu-c069) | SNU · 2021 봄 | 통계계산 | 재배포 허가 미확인 | 미보관 |
 | <a id="kaist-k033"></a>[KAIST-K033](./kaist.md#kaist-k033) | KAIST · 2020 가을 (날짜 기반 추정) | AI504 Programming for Artificial Intelligence | 재배포 허가 미확인 | 미보관 |
 | <a id="kaist-k042"></a>[KAIST-K042](./kaist.md#kaist-k042) | KAIST · 2020 가을 | CS204 Discrete Mathematics | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj023"></a>[SEJONG-SJ023](./sejong.md#sejong-sj023) | 세종대 · 2020 가을 | 기계학습 학생 노트북 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj021"></a>[SEJONG-SJ021](./sejong.md#sejong-sj021) | 세종대 · 2020 가을 | 데이터베이스 프로그래밍 팀 프로젝트 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c070"></a>[SNU-C070](./snu.md#snu-c070) | SNU · 2020 가을 | 디지털 영상처리 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c071"></a>[SNU-C071](./snu.md#snu-c071) | SNU · 2020 가을 | 컴퓨터비전 | 재배포 허가 미확인 | 미보관 |
 | <a id="sogang-sg004"></a>[SOGANG-SG004](./sogang.md#sogang-sg004) | 서강대 · 2020 가을 | CSE3015 디지털회로개론 | 재배포 허가 미확인 | 미보관 |
 | <a id="sogang-sg005"></a>[SOGANG-SG005](./sogang.md#sogang-sg005) | 서강대 · 2020 가을 | CSE3016 컴퓨터공학실험 II | 재배포 허가 미확인 | 미보관 |
 | <a id="sogang-sg006"></a>[SOGANG-SG006](./sogang.md#sogang-sg006) | 서강대 · 2020 가을 | CSE3040 JAVA언어 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj017"></a>[SEJONG-SJ017](./sejong.md#sejong-sj017) | 세종대 · 2020 봄 | 자료구조 및 실습 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c073"></a>[SNU-C073](./snu.md#snu-c073) | SNU · 2020 봄 | 실험계획 및 실습 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c072"></a>[SNU-C072](./snu.md#snu-c072) | SNU · 2020 봄 | 심층강화학습 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c074"></a>[SNU-C074](./snu.md#snu-c074) | SNU · 2020 봄 | 통계계산 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c075"></a>[SNU-C075](./snu.md#snu-c075) | SNU · 2020 봄 | 통계이론 1 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c076"></a>[SNU-C076](./snu.md#snu-c076) | SNU · 2020 봄 | 함수추정 및 실습 | 재배포 허가 미확인 | 미보관 |
 | <a id="kaist-k045"></a>[KAIST-K045](./kaist.md#kaist-k045) | KAIST · 2019 가을 | MAS109 Introduction to Linear Algebra | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj018"></a>[SEJONG-SJ018](./sejong.md#sejong-sj018) | 세종대 · 2019 가을 | 고급 C 프로그래밍 및 실습 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj019"></a>[SEJONG-SJ019](./sejong.md#sejong-sj019) | 세종대 · 2019 가을 | 패턴인식 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c077"></a>[SNU-C077](./snu.md#snu-c077) | SNU · 2019 가을 | 비모수함수추정론특강 — 비모수구조모형 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c078"></a>[SNU-C078](./snu.md#snu-c078) | SNU · 2019 가을 | 전산통계 및 실험 | 재배포 허가 미확인 | 미보관 |
 | <a id="sogang-sg003"></a>[SOGANG-SG003](./sogang.md#sogang-sg003) | 서강대 · 2019 봄 | CSE2003 기초공학설계 | 재배포 허가 미확인 | 미보관 |
@@ -245,6 +267,10 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="postech-p011"></a>[POSTECH-P011](./postech.md#postech-p011) | POSTECH · 학기 미상 | IMEN891F Statistical Methods with Sparsity | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p014"></a>[POSTECH-P014](./postech.md#postech-p014) | POSTECH · 학기 미상 · 2021년판 | Lecture Notes on Calculus at POSTECH | 이용 범위 제한 | 미보관 |
 | <a id="postech-p012"></a>[POSTECH-P012](./postech.md#postech-p012) | POSTECH · 2025 가을–2026 가을 혼합 | Undergraduate AI Study — Foundation Models·LLM·Deep Learning·Physical AI | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj022"></a>[SEJONG-SJ022](./sejong.md#sejong-sj022) | 세종대 · 학기 미상 | 데이터 시각화 학생 노트 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj025"></a>[SEJONG-SJ025](./sejong.md#sejong-sj025) | 세종대 · 학기 미상 | 데이터엔지니어링 — K-MOOC 연계 Java 실습 | 일부 원본 보관 | [Java 실습 원본](../materials/SEJONG/JaewookByun__data_engineering/ORIGINAL-SOURCE.md) |
+| <a id="sejong-sj020"></a>[SEJONG-SJ020](./sejong.md#sejong-sj020) | 세종대 · 학기 미상 | 알고리즘 코딩 실습 | 재배포 허가 미확인 | 미보관 |
+| <a id="sejong-sj024"></a>[SEJONG-SJ024](./sejong.md#sejong-sj024) | 세종대 · 학기 미상 | 컴퓨터 네트워크 학생 정리 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk002"></a>[SKKU-SK002](./skku.md#skku-sk002) | 성균관대 · 학기 미상 | ESM3026 응용통계 II | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk003"></a>[SKKU-SK003](./skku.md#skku-sk003) | 성균관대 · 학기 미상 | ESM3081 Programming for Data Science | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c101"></a>[SNU-C101](./snu.md#snu-c101) | SNU · 영상 학기 미확인 | Xpress 최적화 소프트웨어 실습 | 재배포 허가 미확인 | 미보관 |

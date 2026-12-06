@@ -2,7 +2,7 @@
 
 [첫 화면](../README.md) · [최신순](latest.md) · [학과별](departments.md) · [영상·PDF·웹 노트](formats.md)
 
-89개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
+97개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | 2025 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의자료만 | [HANYANG-H002](./hanyang.md#hanyang-h002) |
 | 2025 봄 | KAIST | CS20200/CS220 Programming Principles | 강의자료만 | [KAIST-K020](./kaist.md#kaist-k020) |
 | 2025 봄 | POSTECH | CSED415 Computer Security | 강의자료만 | [POSTECH-P006](./postech.md#postech-p006) |
+| 2025 봄 | SEJONG | AI로봇융합심화 PBL — 농업용 로봇 | 강의자료만 | [SEJONG-SJ004](./sejong.md#sejong-sj004) |
 | 2025 봄 | SNU | 대수학 3 | 강의자료만 | [SNU-C026](./snu.md#snu-c026) |
 | 2025 봄 | SNU | 통계적 기계학습 | 강의자료만 | [SNU-C032](./snu.md#snu-c032) |
 | 2025 봄 | SNU | 프로그램합성 입문 | 강의자료만 | [SNU-C031](./snu.md#snu-c031) |
@@ -43,6 +44,7 @@
 | 2024 봄 | SNU | 통계적 기계학습 | 강의자료만 | [SNU-C050](./snu.md#snu-c050) |
 | 2024 봄 | SNU | 회귀분석 및 실습 | 강의자료만 | [SNU-C051](./snu.md#snu-c051) |
 | 2023 가을 | POSTECH | IMEN891I Mathematics for Data Science | 강의자료만 | [POSTECH-P008](./postech.md#postech-p008) |
+| 2023 가을 | SEJONG | 무인이동체 융합프로젝트 B (PBL) | 강의자료만 | [SEJONG-SJ009](./sejong.md#sejong-sj009) |
 | 2023 가을 | SNU | 인공지능을 위한 이론과 모델링 | 강의자료만 | [SNU-C052](./snu.md#snu-c052) |
 | 2023 가을 | SNU | 통계이론세미나 — 위상구조의 통계적 추정 | 강의자료만 | [SNU-C056](./snu.md#snu-c056) |
 | 2023 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의자료만 | [HANYANG-H003](./hanyang.md#hanyang-h003) |
@@ -50,7 +52,10 @@
 | 2023 봄 | SNU | 통계계산 | 강의자료만 | [SNU-C057](./snu.md#snu-c057) |
 | 2022 가을 | SNU | 인공신경망 | 강의자료만 | [SNU-C058](./snu.md#snu-c058) |
 | 2021 가을 | KAIST | CS300 Introduction to Algorithms | 강의자료만 | [KAIST-K029](./kaist.md#kaist-k029) |
+| 2021 가을 | SEJONG | 인공지능 | 강의자료만 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의자료만 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
 | 2021 가을 | YONSEI | 의료 인공지능 입문 — 초청 강의 녹화 | 강의자료만 | [YONSEI-Y002](./yonsei.md#yonsei-y002) |
+| 2020 가을 | SEJONG | 기계학습 학생 노트북 | 강의자료만 | [SEJONG-SJ023](./sejong.md#sejong-sj023) |
 | 2020 봄 | SNU | 통계이론 1 | 강의자료만 | [SNU-C075](./snu.md#snu-c075) |
 | 2019 가을 | SNU | 비모수함수추정론특강 — 비모수구조모형 | 강의자료만 | [SNU-C077](./snu.md#snu-c077) |
 | 2015 가을 | SNU | 다변수복소함수론 | 강의자료만 | [SNU-C086](./snu.md#snu-c086) |
@@ -70,6 +75,9 @@
 | 학기 미상 | POSTECH | IMEN891E Bayesian Statistics for Data Analysis | 강의자료만 | [POSTECH-P009](./postech.md#postech-p009) |
 | 학기 미상 | POSTECH | IMEN891F Statistical Methods with Sparsity | 강의자료만 | [POSTECH-P011](./postech.md#postech-p011) |
 | 학기 미상 · 2021년판 | POSTECH | Lecture Notes on Calculus at POSTECH | 강의자료만 | [POSTECH-P014](./postech.md#postech-p014) |
+| 학기 미상 | SEJONG | 데이터 시각화 학생 노트 | 강의자료만 | [SEJONG-SJ022](./sejong.md#sejong-sj022) |
+| 학기 미상 | SEJONG | 데이터엔지니어링 — K-MOOC 연계 Java 실습 | 강의자료만 | [SEJONG-SJ025](./sejong.md#sejong-sj025) |
+| 학기 미상 | SEJONG | 컴퓨터 네트워크 학생 정리 | 강의자료만 | [SEJONG-SJ024](./sejong.md#sejong-sj024) |
 | 학기 미상 | SKKU | ESM3026 응용통계 II | 강의자료만 | [SKKU-SK002](./skku.md#skku-sk002) |
 | 학기 미상 | SKKU | ESM3081 Programming for Data Science | 강의자료만 | [SKKU-SK003](./skku.md#skku-sk003) |
 | 영상 학기 미확인 | SNU | Xpress 최적화 소프트웨어 실습 | 강의자료만 | [SNU-C101](./snu.md#snu-c101) |

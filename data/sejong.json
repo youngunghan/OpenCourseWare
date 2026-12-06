@@ -1,0 +1,2045 @@
+[
+  {
+    "id": "SEJONG-SJ001",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "인공지능",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2026,
+    "semester": 2,
+    "term": "2026 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2026.AI",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2026.AI",
+        "format": "index"
+      },
+      {
+        "label": "기계학습과 인식 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B3%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8%20%282026%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "신경망 기초 (4.1-4.6) PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B4%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9%20%282026%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "시계열데이터 8.1-8.2 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B8%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%89%E1%85%B5%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A7%E1%86%AF%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%8B%E1%85%B4%20%E1%84%8B%E1%85%B5%E1%84%92%E1%85%A2%20%282026%29.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "텀프로젝트 설명서 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%8C%E1%85%A6%E1%86%A8%E1%84%90%E1%85%B3%282026%29.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "강의표 일부는 이전 연도 날짜 및 실습 링크를 재사용한다. 2026 표기가 있는 PDF와 프로젝트 문서만 직접 연결했다. eCampus 녹화는 제외했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.AI/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2026 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B3%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8%20%282026%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B4%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9%20%282026%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B8%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%89%E1%85%B5%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A7%E1%86%AF%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%8B%E1%85%B4%20%E1%84%8B%E1%85%B5%E1%84%92%E1%85%A2%20%282026%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%8C%E1%85%A6%E1%86%A8%E1%84%90%E1%85%B3%282026%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ002",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "C프로그래밍 및 실습",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2026,
+    "semester": 1,
+    "term": "2026 봄",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2026.C",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2026.C",
+        "format": "index"
+      },
+      {
+        "label": "1주차 1강 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/LectueNote/C%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%86%E1%85%B5%E1%86%BC%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8_1%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%2801%E1%84%80%E1%85%A1%E1%86%BC%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "1주차 2강 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/LectueNote/C%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%86%E1%85%B5%E1%86%BC%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8_1%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%2802%E1%84%80%E1%85%A1%E1%86%BC%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "4주차 2강 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/LectueNote/C%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%86%E1%85%B5%E1%86%BC%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8_4%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%2802%E1%84%80%E1%85%A1%E1%86%BC%29.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "과제 1 조건문 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A61%20%E1%84%8C%E1%85%A9%E1%84%80%E1%85%A5%E1%86%AB%E1%84%86%E1%85%AE%E1%86%AB_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "과제 2 반복문 기초 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A62%20%E1%84%87%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%86%A8%E1%84%86%E1%85%AE%E1%86%AB%20%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "과제 4 배열 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A64_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%A7%E1%86%AF_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "과제 5 함수 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A65_%E1%84%92%E1%85%A1%E1%86%B7%E1%84%89%E1%85%AE_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_forms": [
+      "problem"
+    ],
+    "notes": "강의·공식 과제 PDF를 구분했다. 별도 수강·채점 서비스는 포함하지 않았다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2026 봄 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/LectueNote/C%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%86%E1%85%B5%E1%86%BC%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8_1%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%2801%E1%84%80%E1%85%A1%E1%86%BC%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/LectueNote/C%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%86%E1%85%B5%E1%86%BC%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8_1%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%2802%E1%84%80%E1%85%A1%E1%86%BC%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/LectueNote/C%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%86%E1%85%B5%E1%86%BC%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8_4%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%2802%E1%84%80%E1%85%A1%E1%86%BC%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A61%20%E1%84%8C%E1%85%A9%E1%84%80%E1%85%A5%E1%86%AB%E1%84%86%E1%85%AE%E1%86%AB_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A62%20%E1%84%87%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%86%A8%E1%84%86%E1%85%AE%E1%86%AB%20%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A64_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%A7%E1%86%AF_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2026.C/main/Practice/%E1%84%80%E1%85%AA%E1%84%8C%E1%85%A65_%E1%84%92%E1%85%A1%E1%86%B7%E1%84%89%E1%85%AE_%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A6.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ003",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "인공지능",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2025,
+    "semester": 2,
+    "term": "2025 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2025.AI",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2025.AI",
+        "format": "index"
+      },
+      {
+        "label": "기계학습과 인식 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B3%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8%20%282025%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "신경망 기초 (4.1-4.5) PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B4%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9%20%282025%29.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "2025 프로젝트 설명 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B15%E1%84%8C%E1%85%AE%5D%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%8C%E1%85%A6%E1%86%A8%E1%84%90%E1%85%B3%282025%29.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "수업표의 프로젝트 PDF 링크는 404였고 같은 저장소의 실제 2025 프로젝트 자료 경로를 별도로 확인했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AI/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2025 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B3%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8%20%282025%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B4%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9%20%282025%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B15%E1%84%8C%E1%85%AE%5D%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%8C%E1%85%A6%E1%86%A8%E1%84%90%E1%85%B3%282025%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ004",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "AI로봇융합심화 PBL — 농업용 로봇",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2025,
+    "semester": 1,
+    "term": "2025 봄",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2025.AIRobot.PBL",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2025.AIRobot.PBL",
+        "format": "index"
+      },
+      {
+        "label": "로봇비전 개요 1 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AIRobot.PBL/main/LectureNote/%5BAI%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%B5%E1%86%B7%E1%84%92%E1%85%AA%28PBL%29-%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AF%5D%5B9%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%8B%E1%85%AD%E1%86%BC%20%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%20%282025%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "컴퓨터비전 개요 1 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AIRobot.PBL/main/LectureNote/%5BAI%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%B5%E1%86%B7%E1%84%92%E1%85%AA%28PBL%29-%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AF%5D%5B10%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%8B%E1%85%AD%E1%86%BC%20%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%20%282025%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "제로샷 학습 1 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AIRobot.PBL/main/LectureNote/%5BAI%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%B5%E1%86%B7%E1%84%92%E1%85%AA%28PBL%29-%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AF%5D%5B12%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%8B%E1%85%AD%E1%86%BC%20%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%20%282025%29.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "공개 일정에서 로봇비전과 제로샷 학습 강의 자료를 표본 확인했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AIRobot.PBL/main/readme.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2025 봄 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AIRobot.PBL/main/LectureNote/%5BAI%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%B5%E1%86%B7%E1%84%92%E1%85%AA%28PBL%29-%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AF%5D%5B9%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%8B%E1%85%AD%E1%86%BC%20%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%20%282025%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AIRobot.PBL/main/LectureNote/%5BAI%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%B5%E1%86%B7%E1%84%92%E1%85%AA%28PBL%29-%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AF%5D%5B10%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%8B%E1%85%AD%E1%86%BC%20%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%20%282025%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2025.AIRobot.PBL/main/LectureNote/%5BAI%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%B5%E1%86%B7%E1%84%92%E1%85%AA%28PBL%29-%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AF%5D%5B12%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%82%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%B8%E1%84%8B%E1%85%AD%E1%86%BC%20%E1%84%85%E1%85%A9%E1%84%87%E1%85%A9%E1%86%BA%20%282025%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "lecture",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification_label": "강의자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ006",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "딥러닝개론",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024 봄",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2024.DeepLearning",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2024.DeepLearning",
+        "format": "index"
+      },
+      {
+        "label": "인공지능 입문 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearning/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%5D%5Bch3%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%86%E1%85%AE%E1%86%AB%20%282024%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "기계학습과 인식 (3.1-3.2) PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearning/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%5D%5Bch4%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8%20%282024%29-0314.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "신경망기초 (실습) PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearning/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%5D%5Bch5%5D%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9%20%282024%29-0404.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "프로젝트설명 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearning/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%5D%5Bch10%5D%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%8C%E1%85%A6%E1%86%A8%E1%84%90%E1%85%B3.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "프로젝트 설명 PDF와 수업 슬라이드의 역할을 분리했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearning/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2024 봄 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearning/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%5D%5Bch3%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%86%E1%85%AE%E1%86%AB%20%282024%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearning/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%5D%5Bch4%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8%20%282024%29-0314.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearning/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%5D%5Bch5%5D%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9%20%282024%29-0404.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearning/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%5D%5Bch10%5D%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%8C%E1%85%A6%E1%86%A8%E1%84%90%E1%85%B3.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ005",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "딥러닝시스템",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024 봄",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2024.DeepLearningSystem",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2024.DeepLearningSystem",
+        "format": "index"
+      },
+      {
+        "label": "딥러닝과 신경망 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%89%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%86%B7%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%AA%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282024%29-0318.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "합성곱신경망 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%89%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%86%B7%5D%5B3%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%A9%E1%86%B8%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282024%29-0325.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "하이퍼파라미터 튜닝 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%89%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%86%B7%5D%5B4%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%8C%E1%85%A6%E1%86%A8%E1%84%90%E1%85%B3%20%E1%84%89%E1%85%B5%E1%84%83%E1%85%A9%E1%86%BC%20%E1%84%80%E1%85%A5%E1%86%AF%E1%84%80%E1%85%B5%E1%84%8B%E1%85%AA%20%E1%84%92%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%91%E1%85%A5%E1%84%91%E1%85%A1%E1%84%85%E1%85%A1%E1%84%86%E1%85%B5%E1%84%90%E1%85%A5%20%E1%84%90%E1%85%B2%E1%84%82%E1%85%B5%E1%86%BC%20%282024%29-0403.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "프로젝트설명서 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/LectureNotes/ROS%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EA%B0%9C%EB%A1%A0.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "프로젝트설명서",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/TermProject.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "ROS 프로젝트 지침과 강의자료를 분리했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2024 봄 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%89%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%86%B7%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%AA%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282024%29-0318.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%89%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%86%B7%5D%5B3%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%A9%E1%86%B8%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282024%29-0325.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/LectureNotes/%5B%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%89%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%86%B7%5D%5B4%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%8C%E1%85%A6%E1%86%A8%E1%84%90%E1%85%B3%20%E1%84%89%E1%85%B5%E1%84%83%E1%85%A9%E1%86%BC%20%E1%84%80%E1%85%A5%E1%86%AF%E1%84%80%E1%85%B5%E1%84%8B%E1%85%AA%20%E1%84%92%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%91%E1%85%A5%E1%84%91%E1%85%A1%E1%84%85%E1%85%A1%E1%84%86%E1%85%B5%E1%84%90%E1%85%A5%20%E1%84%90%E1%85%B2%E1%84%82%E1%85%B5%E1%86%BC%20%282024%29-0403.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/LectureNotes/ROS%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EA%B0%9C%EB%A1%A0.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2024.DeepLearningSystem/main/TermProject.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ009",
+    "school": "SEJONG",
+    "department": "일반대학원·ICT혁신인재양성",
+    "course": "무인이동체 융합프로젝트 B (PBL)",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2023,
+    "semester": 2,
+    "term": "2023 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2023.Mobility.PBL.B",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2023.Mobility.PBL.B",
+        "format": "index"
+      },
+      {
+        "label": "컴퓨터비전 입문 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B1%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%20%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%86%E1%85%AE%E1%86%AB%20%282023%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "딥러닝과 신경망 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B2%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%AA%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282023%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "합성곱신경망 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B3%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%A9%E1%86%B8%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282023%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "컴퓨터비전 입문 공개 영상",
+        "url": "https://www.youtube.com/watch?v=y_7ROFzkS7E",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "기존 프로젝트 소개와 강의의 구체적인 PDF 표본을 구분했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2023 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B1%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%20%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%86%E1%85%AE%E1%86%AB%20%282023%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B2%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%E1%84%80%E1%85%AA%20%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282023%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.Mobility.PBL.B/main/LectureNotes/%5B3%E1%84%8C%E1%85%A1%E1%86%BC%5D%20%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%A9%E1%86%B8%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%282023%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=y_7ROFzkS7E",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "lecture",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification_label": "강의자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ008",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "인공지능",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2023,
+    "semester": 2,
+    "term": "2023 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2023.AI",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2023.AI",
+        "format": "index"
+      },
+      {
+        "label": "인공지능 입문 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.AI/main/LectureNotes/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B1%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%89%E1%85%B5%E1%84%8C%E1%85%A1%E1%86%A8%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5%282023%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "기계학습과 인식 (3.1-3.3) PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.AI/main/LectureNotes/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "기계학습과 인식 (3.6-3.7)",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.AI/main/HW/w2am1.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "problem"
+    ],
+    "notes": "저장소 소개의 1학기 표기와 달리 README 본문과 9~12월 실제 일정은 2학기를 표시한다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.AI/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2023 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.AI/main/LectureNotes/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B1%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%89%E1%85%B5%E1%84%8C%E1%85%A1%E1%86%A8%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5%282023%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.AI/main/LectureNotes/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.AI/main/HW/w2am1.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ007",
+    "school": "SEJONG",
+    "department": "일반대학원",
+    "course": "컴퓨터비전·딥러닝개론 합반",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2023,
+    "semester": 2,
+    "term": "2023 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2023.ComputerVision",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2023.ComputerVision",
+        "format": "index"
+      },
+      {
+        "label": "인공지능 입문 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.ComputerVision/main/LectureNotes/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5Bch3%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%86%E1%85%AE%E1%86%AB%20%282023%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "기계학습과 인식 (3.1-3.2) PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.ComputerVision/main/LectureNotes/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5Bch4%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8%20%282023%29.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "기계학습과 인식 (3.6-3.7)",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.ComputerVision/main/HW/w2a1.md",
+        "format": "html"
+      },
+      {
+        "label": "컨볼루션 신경망 (6.5-6.6)",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.ComputerVision/main/HW/w13a1.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "problem"
+    ],
+    "notes": "README는 해당 합반이 딥러닝개론 내용으로 운영됐다고 설명한다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.ComputerVision/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2023 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.ComputerVision/main/LectureNotes/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5Bch3%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%86%E1%85%AE%E1%86%AB%20%282023%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.ComputerVision/main/LectureNotes/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5Bch4%5D%20%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8%20%282023%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.ComputerVision/main/HW/w2a1.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.ComputerVision/main/HW/w13a1.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ010",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "기계학습",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2023,
+    "semester": 1,
+    "term": "2023 봄",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2023.MachineLearning",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2023.MachineLearning",
+        "format": "index"
+      },
+      {
+        "label": "데이터 이해 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.MachineLearning/main/LectureNote/%5B%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%8B%E1%85%B5%E1%84%92%E1%85%A2.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "KNN 분류 이론과 실습 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.MachineLearning/main/LectureNote/%5B%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5%5D%5B4%EC%A3%BC%EC%B0%A8%5D%20KNN%20%EB%B6%84%EB%A5%98%20%EC%9D%B4%EB%A1%A0%20%EB%B0%8F%20%EC%8B%A4%EC%8A%B5.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "다중선형회귀 이론 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.MachineLearning/main/LectureNote/%5B%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5%5D%5B5%EC%A3%BC%EC%B0%A8%5D%20%EB%8B%A4%EC%A4%91%EC%84%A0%ED%98%95%ED%9A%8C%EA%B7%80%20%EC%9D%B4%EB%A1%A0.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "KNN 분류 이론과 실습 공개 영상",
+        "url": "https://www.youtube.com/watch?v=rNg_qtaMFyQ",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "실습 수업*",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.MachineLearning/main/HW/5%EC%A3%BC%EC%B0%A8/Readme.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "problem"
+    ],
+    "notes": "실습과제 원문과 기계학습 강의 PDF 표본을 별도로 연결했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.MachineLearning/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2023 봄 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.MachineLearning/main/LectureNote/%5B%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%8B%E1%85%B5%E1%84%92%E1%85%A2.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.MachineLearning/main/LectureNote/%5B%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5%5D%5B4%EC%A3%BC%EC%B0%A8%5D%20KNN%20%EB%B6%84%EB%A5%98%20%EC%9D%B4%EB%A1%A0%20%EB%B0%8F%20%EC%8B%A4%EC%8A%B5.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.MachineLearning/main/LectureNote/%5B%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5%5D%5B5%EC%A3%BC%EC%B0%A8%5D%20%EB%8B%A4%EC%A4%91%EC%84%A0%ED%98%95%ED%9A%8C%EA%B7%80%20%EC%9D%B4%EB%A1%A0.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2023.MachineLearning/main/HW/5%EC%A3%BC%EC%B0%A8/Readme.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rNg_qtaMFyQ",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ011",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "인공지능",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2022,
+    "semester": 2,
+    "term": "2022 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2022.AI",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2022.AI",
+        "format": "index"
+      },
+      {
+        "label": "인공지능 개론 1부 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%201%E1%84%87%E1%85%AE%20%282022%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "선형회귀 이론 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B3%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%89%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%92%E1%85%AC%E1%84%80%E1%85%B1.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "선형분류 이론 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B4%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%89%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "선형회귀 이론 공개 영상",
+        "url": "https://www.youtube.com/watch?v=j6ALcv08DuE",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "Teachable Machine",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.AI/main/HW/Project_mini.md",
+        "format": "html"
+      },
+      {
+        "label": "텀프로젝트 1단계",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.AI/main/HW/Term_Project.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "강의표가 연결한 PDF와 프로젝트 과제 본문을 확인했다. Kaggle 초대 링크만 있는 과제는 세지 않았다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.AI/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2022 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%201%E1%84%87%E1%85%AE%20%282022%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B3%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%89%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%92%E1%85%AC%E1%84%80%E1%85%B1.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.AI/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B4%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%89%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.AI/main/HW/Project_mini.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.AI/main/HW/Term_Project.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=j6ALcv08DuE",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ012",
+    "school": "SEJONG",
+    "department": "일반대학원·지능기전공학과·인공지능학과",
+    "course": "컴퓨터비전",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2022,
+    "semester": 1,
+    "term": "2022 봄",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2022.ComputerVision",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2022.ComputerVision",
+        "format": "index"
+      },
+      {
+        "label": "합성곱신경망 구조 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B6%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%A9%E1%86%B8%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9%20%282022%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "딥러닝 HW/SW PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B7%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%20HW:SW%20%282022%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "합성곱신경망 구조 공개 영상",
+        "url": "https://www.youtube.com/watch?v=89J4xj5wMfY",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "실습과제1",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/Labs/w3p1.md",
+        "format": "html"
+      },
+      {
+        "label": "실습과제2",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/Labs/w4p1.md",
+        "format": "html"
+      },
+      {
+        "label": "실습과제3",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/Labs/w5p2.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "problem"
+    ],
+    "notes": "강의 PDF와 실습과제 설명서를 연결했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2022 봄 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B6%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%92%E1%85%A1%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%A9%E1%86%B8%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%E1%84%86%E1%85%A1%E1%86%BC%20%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9%20%282022%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B7%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A5%E1%84%82%E1%85%B5%E1%86%BC%20HW:SW%20%282022%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/Labs/w3p1.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/Labs/w4p1.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2022.ComputerVision/main/Labs/w5p2.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=89J4xj5wMfY",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ014",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "인공지능",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2021.ArtificialIntelligence",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2021.ArtificialIntelligence",
+        "format": "index"
+      },
+      {
+        "label": "인공지능 개론 1부 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%201%E1%84%87%E1%85%AE.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "Teachable Machine PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8%5D%20%E1%84%82%E1%85%A1%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%B4%20%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2%E1%84%80%E1%85%B5%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5%201%E1%84%87%E1%85%AE.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "선형회귀 이론 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B3%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%89%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%92%E1%85%AC%E1%84%80%E1%85%B1.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "인공지능 개론 공개 영상",
+        "url": "https://www.youtube.com/watch?v=fXXvBmpQ0Aw",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "과제 제출 안내와 시험 자료는 이 항목의 과제 확인 근거에서 제외했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.ArtificialIntelligence/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2021 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20%E1%84%80%E1%85%A2%E1%84%85%E1%85%A9%E1%86%AB%201%E1%84%87%E1%85%AE.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8%5D%20%E1%84%82%E1%85%A1%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%B4%20%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2%E1%84%80%E1%85%B5%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5%201%E1%84%87%E1%85%AE.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/ArtificialIntelligence/main/LectureNote/%5B%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%5D%5B3%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%5B%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB%5D%20%E1%84%89%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%92%E1%85%AC%E1%84%80%E1%85%B1.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=fXXvBmpQ0Aw",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "lecture",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification_label": "강의자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ016",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "창의융합노마드",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2021.Nomad",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2021.Nomad",
+        "format": "index"
+      },
+      {
+        "label": "난생처음인공지능 5강 \"데이터분석사례\" PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/LectureNote/%5B%E1%84%8E%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4SW%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%82%E1%85%A9%E1%84%86%E1%85%A1%E1%84%83%E1%85%B3%5D%5B%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AFA%5D%5B5%E1%84%80%E1%85%A1%E1%86%BC%5D%20%E1%84%85%E1%85%B5%E1%84%90%E1%85%A5%E1%84%85%E1%85%A5%E1%84%89%E1%85%B5%E1%84%80%E1%85%AD%E1%84%8B%E1%85%B2%E1%86%A8_%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%89%E1%85%A1%E1%84%85%E1%85%A8.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "난생처음인공지능 6강 \"데이터시각화실습\" PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/LectureNote/%5B%E1%84%8E%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4SW%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%82%E1%85%A9%E1%84%86%E1%85%A1%E1%84%83%E1%85%B3%5D%5B%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AFA%5D%5B6%E1%84%80%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%89%E1%85%B5%E1%84%80%E1%85%A1%E1%86%A8%E1%84%92%E1%85%AA.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "난생처음인공지능 7강 \"데이터분석-이론\" PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/LectureNote/%5B%E1%84%8E%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4SW%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%82%E1%85%A9%E1%84%86%E1%85%A1%E1%84%83%E1%85%B3%5D%5B%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AFA%5D%5B7%E1%84%80%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "데이터분석 이론 공개 영상",
+        "url": "https://www.youtube.com/watch?v=WOufbS6LUoE",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "같은 자료를 재사용하는 ‘난생처음 인공지능 입문’ 모듈은 중복 집계하지 않았다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2021 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/LectureNote/%5B%E1%84%8E%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4SW%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%82%E1%85%A9%E1%84%86%E1%85%A1%E1%84%83%E1%85%B3%5D%5B%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AFA%5D%5B5%E1%84%80%E1%85%A1%E1%86%BC%5D%20%E1%84%85%E1%85%B5%E1%84%90%E1%85%A5%E1%84%85%E1%85%A5%E1%84%89%E1%85%B5%E1%84%80%E1%85%AD%E1%84%8B%E1%85%B2%E1%86%A8_%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%89%E1%85%A1%E1%84%85%E1%85%A8.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/LectureNote/%5B%E1%84%8E%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4SW%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%82%E1%85%A9%E1%84%86%E1%85%A1%E1%84%83%E1%85%B3%5D%5B%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AFA%5D%5B6%E1%84%80%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%89%E1%85%B5%E1%84%80%E1%85%A1%E1%86%A8%E1%84%92%E1%85%AA.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.Nomad/main/LectureNote/%5B%E1%84%8E%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4SW%E1%84%8B%E1%85%B2%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%82%E1%85%A9%E1%84%86%E1%85%A1%E1%84%83%E1%85%B3%5D%5B%E1%84%86%E1%85%A9%E1%84%83%E1%85%B2%E1%86%AFA%5D%5B7%E1%84%80%E1%85%A1%E1%86%BC%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=WOufbS6LUoE",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "lecture",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification_label": "강의자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ013",
+    "school": "SEJONG",
+    "department": "일반대학원·지능기전공학과·인공지능학과",
+    "course": "컴퓨터비전",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2021.ComputerVision",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2021.ComputerVision",
+        "format": "index"
+      },
+      {
+        "label": "영상분류_이론 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%89%E1%85%A1%E1%86%BC%20%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2%20%282021%29-%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "영상분류_실습 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%89%E1%85%A1%E1%86%BC%20%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2%20%282021%29-%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "선형분류_이론 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B3%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%89%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2%E1%84%80%E1%85%B5%20%282021%29-%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "영상분류 이론 공개 영상",
+        "url": "https://www.youtube.com/watch?v=Q44g-lZwjzU",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "텀프로젝트 1단계",
+        "url": "https://raw.githubusercontent.com/sejongresearch/ComputerVision/main/LectureNote/Project.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "저장소의 일부 링크는 이름 변경 전 경로를 가리킨다. 실제 응답이 확인된 파일만 직접 연결했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.ComputerVision/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2021 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%89%E1%85%A1%E1%86%BC%20%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2%20%282021%29-%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%89%E1%85%A1%E1%86%BC%20%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2%20%282021%29-%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/ComputerVision/main/LectureNote/%5B%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%B2%E1%84%90%E1%85%A5%E1%84%87%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%5D%5B3%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%89%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB%E1%84%85%E1%85%B2%E1%84%80%E1%85%B5%20%282021%29-%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/ComputerVision/main/LectureNote/Project.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Q44g-lZwjzU",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ015",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "기계학습",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2021,
+    "semester": 1,
+    "term": "2021 봄",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2021.MachineLearning",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2021.MachineLearning",
+        "format": "index"
+      },
+      {
+        "label": "데이터 이해와 데이터 시각화 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.MachineLearning/main/LectureNote/%5B%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%20%E1%84%8B%E1%85%B5%E1%84%92%E1%85%A2%E1%84%8B%E1%85%AA%20%E1%84%89%E1%85%B5%E1%84%80%E1%85%A1%E1%86%A8%E1%84%92%E1%85%AA_%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "데이터 이해와 데이터 시각화 공개 영상",
+        "url": "https://www.youtube.com/watch?v=jgLW_MVMD24",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "KNN_회귀 (이론+실습)",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.MachineLearning/main/Labs/5%EC%A3%BC%EC%B0%A8/%EA%B3%BC%EC%A0%9C.md",
+        "format": "html"
+      },
+      {
+        "label": "로지스틱 회귀 (이론+실습)",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.MachineLearning/main/Labs/6%EC%A3%BC%EC%B0%A8/%EA%B3%BC%EC%A0%9C.md",
+        "format": "html"
+      },
+      {
+        "label": "판별 분석 (실습)",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.MachineLearning/main/Labs/7%EC%A3%BC%EC%B0%A8/%EA%B3%BC%EC%A0%9C.md",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "problem"
+    ],
+    "notes": "실습 파일의 문제 설명을 확인했다. 일부 문서에는 해설도 포함된다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.MachineLearning/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2021 봄 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.MachineLearning/main/LectureNote/%5B%E1%84%80%E1%85%B5%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%B3%E1%86%B8%5D%5B2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%5D%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%20%E1%84%8B%E1%85%B5%E1%84%92%E1%85%A2%E1%84%8B%E1%85%AA%20%E1%84%89%E1%85%B5%E1%84%80%E1%85%A1%E1%86%A8%E1%84%92%E1%85%AA_%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A9%E1%86%AB.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.MachineLearning/main/Labs/5%EC%A3%BC%EC%B0%A8/%EA%B3%BC%EC%A0%9C.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.MachineLearning/main/Labs/6%EC%A3%BC%EC%B0%A8/%EA%B3%BC%EC%A0%9C.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2021.MachineLearning/main/Labs/7%EC%A3%BC%EC%B0%A8/%EA%B3%BC%EC%A0%9C.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jgLW_MVMD24",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ023",
+    "school": "SEJONG",
+    "department": "관련 전공·개설 학과 미확인",
+    "course": "기계학습 학생 노트북",
+    "provider": "학생 공개 자료",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020 가을",
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/skyil7/SejongUniv_ML",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/skyil7/SejongUniv_ML",
+        "format": "index"
+      },
+      {
+        "label": "KNN 학생 노트북",
+        "url": "https://raw.githubusercontent.com/skyil7/SejongUniv_ML/master/2.KNN.ipynb",
+        "format": "notebook"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "학생이 공개한 수업 자료다. 공식 과제 원문·정답으로 분류하지 않았다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/skyil7/SejongUniv_ML/master/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 세종대학교·과목 표기 및 2020년 2학기 표기 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/skyil7/SejongUniv_ML/master/2.KNN.ipynb",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 실행 없이 노트북 셀 내용 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "lecture",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification_label": "강의자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ021",
+    "school": "SEJONG",
+    "department": "관련 전공·개설 학과 미확인",
+    "course": "데이터베이스 프로그래밍 팀 프로젝트",
+    "provider": "학생 공개 자료",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020 가을",
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/ruby-kim/DatabaseProgramming",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "학생 과제 구현 코드",
+        "url": "https://raw.githubusercontent.com/ruby-kim/DatabaseProgramming/main/team4/src/main/java/kr/ar/sejong/dbp/team4/group/Team4Graph.java",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "학생이 공개한 수업 자료다. 공식 과제 원문·정답으로 분류하지 않았다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/ruby-kim/DatabaseProgramming/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 세종대학교·과목 표기 및 2020년 2학기 표기 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ruby-kim/DatabaseProgramming/main/team4/src/main/java/kr/ar/sejong/dbp/team4/group/Team4Graph.java",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 소스 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "assignment",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification_label": "과제자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ017",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "자료구조 및 실습",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2020,
+    "semester": 1,
+    "term": "2020 봄",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2020.Spring.DataStructure",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2020.Spring.DataStructure",
+        "format": "index"
+      },
+      {
+        "label": "기초 데이터 구조 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/LectureNote/%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B403-%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "리스트(1) PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/LectureNote/%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B404-%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%B3.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "리스트 공개 영상",
+        "url": "https://www.youtube.com/watch?v=M7KTlDgHUHI",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "기초 데이터 구조 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/HW/%E1%84%8C%E1%85%A1%E1%84%85%E1%85%AD%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8-4%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%A7%E1%86%AF-20170313.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "리스트(1) PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/HW/%E1%84%8C%E1%85%A1%E1%84%85%E1%85%AD%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8-5%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1_%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%B3%281%29-20190313.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "리스트(2) PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/HW/%E1%84%8C%E1%85%A1%E1%84%85%E1%85%AD%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8-6%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1_%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%B3%282%29-20170321.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_forms": [
+      "problem"
+    ],
+    "notes": "2020년 일정에 연결된 과제 PDF 일부는 2017·2019년 이름의 재사용 자료다. OJ 계정용 문제는 집계에서 제외했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2020 봄 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/LectureNote/%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B403-%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/LectureNote/%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B404-%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%B3.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/HW/%E1%84%8C%E1%85%A1%E1%84%85%E1%85%AD%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8-4%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%A7%E1%86%AF-20170313.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/HW/%E1%84%8C%E1%85%A1%E1%84%85%E1%85%AD%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8-5%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1_%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%B3%281%29-20190313.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2020.Spring.DataStructure/master/HW/%E1%84%8C%E1%85%A1%E1%84%85%E1%85%AD%E1%84%80%E1%85%AE%E1%84%8C%E1%85%A9%E1%84%89%E1%85%B5%E1%86%AF%E1%84%89%E1%85%B3%E1%86%B8-6%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1_%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%B3%282%29-20170321.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M7KTlDgHUHI",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ018",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "고급 C 프로그래밍 및 실습",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2019,
+    "semester": 2,
+    "term": "2019 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2019.Fall.AdvancedC",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2019.Fall.AdvancedC",
+        "format": "index"
+      },
+      {
+        "label": "9장 1-4절 포인터 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/Lecture/9%EC%9E%A5%20%ED%8F%AC%EC%9D%B8%ED%84%B0.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "10장 1-3절 문자열 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/Lecture/10%EC%9E%A5%EB%AC%B8%EC%9E%90%EC%97%B4%28%EC%B5%9C%EC%9C%A0%EA%B2%BD%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "11장 1-4절 구조체 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/Lecture/11%EC%9E%A5%20%EA%B5%AC%EC%A1%B0%EC%B2%B4.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "포인터 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/HW/09%EC%9E%A5%20%ED%8F%AC%EC%9D%B8%ED%84%B0-%EA%B3%BC%EC%A0%9C1%2819%EB%85%84%29%2019-9-16%20%20%28%EC%88%98%EC%A0%954%29.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "문자열 PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/HW/10%EC%9E%A5%20%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B3%BC%EC%A0%9C2%2819%EB%85%84%29-%EB%AC%B8%EC%A0%9C1%EC%88%98%EC%A0%95.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_forms": [
+      "problem"
+    ],
+    "notes": "과제지에는 해당 연도 표기가 있다. 같은 페이지가 소개하는 1학기 복습 자료는 별도다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2019 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/Lecture/9%EC%9E%A5%20%ED%8F%AC%EC%9D%B8%ED%84%B0.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/Lecture/10%EC%9E%A5%EB%AC%B8%EC%9E%90%EC%97%B4%28%EC%B5%9C%EC%9C%A0%EA%B2%BD%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/Lecture/11%EC%9E%A5%20%EA%B5%AC%EC%A1%B0%EC%B2%B4.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/HW/09%EC%9E%A5%20%ED%8F%AC%EC%9D%B8%ED%84%B0-%EA%B3%BC%EC%A0%9C1%2819%EB%85%84%29%2019-9-16%20%20%28%EC%88%98%EC%A0%954%29.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.AdvancedC/master/HW/10%EC%9E%A5%20%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B3%BC%EC%A0%9C2%2819%EB%85%84%29-%EB%AC%B8%EC%A0%9C1%EC%88%98%EC%A0%95.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ019",
+    "school": "SEJONG",
+    "department": "AI로봇학과·지능기전",
+    "course": "패턴인식",
+    "provider": "세종대 AI로봇연구소·최유경",
+    "year": 2019,
+    "semester": 2,
+    "term": "2019 가을",
+    "source_kind": "교수·수업 공식 저장소",
+    "url": "https://github.com/sejongresearch/2019.Fall.PatternRecognition",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/sejongresearch/2019.Fall.PatternRecognition",
+        "format": "index"
+      },
+      {
+        "label": "Pattern Recognition PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.PatternRecognition/master/LectureNote/%ED%8C%A8%ED%84%B4%EC%9D%B8%EC%8B%9D_%EA%B0%9C%EB%85%90%EC%86%8C%EA%B0%9C.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "Advanced Clustering PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.PatternRecognition/master/LectureNote/AdvancedClustering.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "About Term Project PDF",
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.PatternRecognition/master/LectureNote/%ED%8C%A8%ED%84%B4%EC%9D%B8%EC%8B%9D_%EB%B3%B4%EC%B6%A9%EC%9E%90%EB%A3%8C_II.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "학기 표기는 원출처 수업 경로와 학기 수업표를 대조했다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.PatternRecognition/master/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 수업명·2019 가을 수업 일정(학기 표기 또는 해당 월) 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.PatternRecognition/master/LectureNote/%ED%8C%A8%ED%84%B4%EC%9D%B8%EC%8B%9D_%EA%B0%9C%EB%85%90%EC%86%8C%EA%B0%9C.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.PatternRecognition/master/LectureNote/AdvancedClustering.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sejongresearch/2019.Fall.PatternRecognition/master/LectureNote/%ED%8C%A8%ED%84%B4%EC%9D%B8%EC%8B%9D_%EB%B3%B4%EC%B6%A9%EC%9E%90%EB%A3%8C_II.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "both",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification_label": "강의·과제 함께",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ022",
+    "school": "SEJONG",
+    "department": "관련 전공·개설 학과 미확인",
+    "course": "데이터 시각화 학생 노트",
+    "provider": "학생 공개 자료",
+    "year": null,
+    "semester": null,
+    "term": "학기 미상",
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/rldnjs3258/SJU-Data_Visualization",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/rldnjs3258/SJU-Data_Visualization",
+        "format": "index"
+      },
+      {
+        "label": "학생 정리 노트",
+        "url": "https://raw.githubusercontent.com/rldnjs3258/SJU-Data_Visualization/master/2.%20Data%20analysis%20basic.md",
+        "format": "html"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "학생이 공개한 수업 자료다. 공식 과제 원문·정답으로 분류하지 않았다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/rldnjs3258/SJU-Data_Visualization/master/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 세종대학교·과목 표기 확인, 학기 미상"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/rldnjs3258/SJU-Data_Visualization/master/2.%20Data%20analysis%20basic.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "lecture",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification_label": "강의자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ025",
+    "school": "SEJONG",
+    "department": "소프트웨어학과",
+    "course": "데이터엔지니어링 — K-MOOC 연계 Java 실습",
+    "provider": "변재욱",
+    "year": null,
+    "semester": null,
+    "term": "학기 미상",
+    "source_kind": "교수 공개 실습 저장소",
+    "url": "https://github.com/JaewookByun/data_engineering",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/JaewookByun/data_engineering",
+        "format": "index"
+      },
+      {
+        "label": "ArrayList 실습 Java 예제",
+        "url": "https://raw.githubusercontent.com/JaewookByun/data_engineering/6a3fb780a7934808cc4dccf000866ec764b56729/data-engineering/src/main/java/kr/ac/sejong/kmooc/data_engineering/arraylist/ArrayListExample1.java",
+        "format": "code"
+      },
+      {
+        "label": "HashMap 실습 Java 예제",
+        "url": "https://raw.githubusercontent.com/JaewookByun/data_engineering/6a3fb780a7934808cc4dccf000866ec764b56729/data-engineering/src/main/java/kr/ac/sejong/kmooc/data_engineering/hashmap/HashMapExample1.java",
+        "format": "code"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "K-MOOC 강좌와 동일한 Java Collection Framework 실습 주제를 다룬다. 수업 학기·공식 과제 본문은 확인하지 않았다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/JaewookByun/data_engineering/6a3fb780a7934808cc4dccf000866ec764b56729/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README에서 세종대 소프트웨어학과 교수 제공, Java Collection Framework 실습 범위 확인"
+      },
+      {
+        "url": "https://www.kmooc.kr/view/course/detail/9932",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "K-MOOC 강좌의 세종대·변재욱·Java Collection Framework 실습 주제 대조"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/JaewookByun/data_engineering/6a3fb780a7934808cc4dccf000866ec764b56729/data-engineering/src/main/java/kr/ac/sejong/kmooc/data_engineering/arraylist/ArrayListExample1.java",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 소스 본문 표본 확인"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/JaewookByun/data_engineering/6a3fb780a7934808cc4dccf000866ec764b56729/data-engineering/src/main/java/kr/ac/sejong/kmooc/data_engineering/hashmap/HashMapExample1.java",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 소스 본문 표본 확인"
+      }
+    ],
+    "redistribution": "stored_partial",
+    "classification": "lecture",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification_label": "강의자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ020",
+    "school": "SEJONG",
+    "department": "관련 전공·개설 학과 미확인",
+    "course": "알고리즘 코딩 실습",
+    "provider": "학생 공개 자료",
+    "year": null,
+    "semester": null,
+    "term": "학기 미상",
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/jwlfwn/Algorithm",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "학생 과제 구현 코드",
+        "url": "https://raw.githubusercontent.com/jwlfwn/Algorithm/main/%EC%95%8C%EA%B3%A0_10%EC%A3%BC%EC%B0%A8_1%EB%B2%88/%EB%AC%B4%EB%B0%A9%ED%96%A5%EA%B7%B8%EB%9E%98%ED%94%84_%EC%9D%B8%EC%A0%91%EB%A6%AC%EC%8A%A4%ED%8A%B8.c",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "학생이 공개한 수업 자료다. 공식 과제 원문·정답으로 분류하지 않았다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/jwlfwn/Algorithm/main/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 세종대학교·과목 표기 확인, 학기 미상"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jwlfwn/Algorithm/main/%EC%95%8C%EA%B3%A0_10%EC%A3%BC%EC%B0%A8_1%EB%B2%88/%EB%AC%B4%EB%B0%A9%ED%96%A5%EA%B7%B8%EB%9E%98%ED%94%84_%EC%9D%B8%EC%A0%91%EB%A6%AC%EC%8A%A4%ED%8A%B8.c",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 소스 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "assignment",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification_label": "과제자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 과제 표본을 확인했다."
+  },
+  {
+    "id": "SEJONG-SJ024",
+    "school": "SEJONG",
+    "department": "관련 전공·개설 학과 미확인",
+    "course": "컴퓨터 네트워크 학생 정리",
+    "provider": "학생 공개 자료",
+    "year": null,
+    "semester": null,
+    "term": "학기 미상",
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/antaehyeon/computerNetworkConcept",
+    "lecture_links": [
+      {
+        "label": "공개 수업·자료 목록",
+        "url": "https://github.com/antaehyeon/computerNetworkConcept",
+        "format": "index"
+      },
+      {
+        "label": "학생 정리 노트",
+        "url": "https://raw.githubusercontent.com/antaehyeon/computerNetworkConcept/master/README.md",
+        "format": "html"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "학생이 공개한 수업 자료다. 공식 과제 원문·정답으로 분류하지 않았다.",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "evidence": [
+      {
+        "url": "https://raw.githubusercontent.com/antaehyeon/computerNetworkConcept/master/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 README의 세종대학교·과목 표기 확인, 학기 미상"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/antaehyeon/computerNetworkConcept/master/README.md",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "익명 GET HTTP 200, 설명 본문 표본 확인"
+      }
+    ],
+    "redistribution": "permission_unconfirmed",
+    "classification": "lecture",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification_label": "강의자료만",
+    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "classification_reason": "연결한 강의 표본을 확인했다."
+  }
+]

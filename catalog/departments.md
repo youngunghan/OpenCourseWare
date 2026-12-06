@@ -435,3 +435,58 @@
 | 2025 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의자료만 | [HANYANG-H002](./hanyang.md#hanyang-h002) |
 | 2023 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의자료만 | [HANYANG-H003](./hanyang.md#hanyang-h003) |
 | 2023 봄 | HANYANG | CSE4020 컴퓨터그래픽스 학생 프로젝트 | 과제자료만 | [HANYANG-H009](./hanyang.md#hanyang-h009) |
+
+## SEJONG · AI로봇학과·지능기전 (15)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2026 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ001](./sejong.md#sejong-sj001) |
+| 2026 봄 | SEJONG | C프로그래밍 및 실습 | 강의·과제 함께 | [SEJONG-SJ002](./sejong.md#sejong-sj002) |
+| 2025 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ003](./sejong.md#sejong-sj003) |
+| 2025 봄 | SEJONG | AI로봇융합심화 PBL — 농업용 로봇 | 강의자료만 | [SEJONG-SJ004](./sejong.md#sejong-sj004) |
+| 2024 봄 | SEJONG | 딥러닝개론 | 강의·과제 함께 | [SEJONG-SJ006](./sejong.md#sejong-sj006) |
+| 2024 봄 | SEJONG | 딥러닝시스템 | 강의·과제 함께 | [SEJONG-SJ005](./sejong.md#sejong-sj005) |
+| 2023 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ008](./sejong.md#sejong-sj008) |
+| 2023 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ010](./sejong.md#sejong-sj010) |
+| 2022 가을 | SEJONG | 인공지능 | 강의·과제 함께 | [SEJONG-SJ011](./sejong.md#sejong-sj011) |
+| 2021 가을 | SEJONG | 인공지능 | 강의자료만 | [SEJONG-SJ014](./sejong.md#sejong-sj014) |
+| 2021 가을 | SEJONG | 창의융합노마드 | 강의자료만 | [SEJONG-SJ016](./sejong.md#sejong-sj016) |
+| 2021 봄 | SEJONG | 기계학습 | 강의·과제 함께 | [SEJONG-SJ015](./sejong.md#sejong-sj015) |
+| 2020 봄 | SEJONG | 자료구조 및 실습 | 강의·과제 함께 | [SEJONG-SJ017](./sejong.md#sejong-sj017) |
+| 2019 가을 | SEJONG | 고급 C 프로그래밍 및 실습 | 강의·과제 함께 | [SEJONG-SJ018](./sejong.md#sejong-sj018) |
+| 2019 가을 | SEJONG | 패턴인식 | 강의·과제 함께 | [SEJONG-SJ019](./sejong.md#sejong-sj019) |
+
+## SEJONG · 관련 전공·개설 학과 미확인 (5)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2020 가을 | SEJONG | 기계학습 학생 노트북 | 강의자료만 | [SEJONG-SJ023](./sejong.md#sejong-sj023) |
+| 2020 가을 | SEJONG | 데이터베이스 프로그래밍 팀 프로젝트 | 과제자료만 | [SEJONG-SJ021](./sejong.md#sejong-sj021) |
+| 학기 미상 | SEJONG | 데이터 시각화 학생 노트 | 강의자료만 | [SEJONG-SJ022](./sejong.md#sejong-sj022) |
+| 학기 미상 | SEJONG | 알고리즘 코딩 실습 | 과제자료만 | [SEJONG-SJ020](./sejong.md#sejong-sj020) |
+| 학기 미상 | SEJONG | 컴퓨터 네트워크 학생 정리 | 강의자료만 | [SEJONG-SJ024](./sejong.md#sejong-sj024) |
+
+## SEJONG · 소프트웨어학과 (1)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 학기 미상 | SEJONG | 데이터엔지니어링 — K-MOOC 연계 Java 실습 | 강의자료만 | [SEJONG-SJ025](./sejong.md#sejong-sj025) |
+
+## SEJONG · 일반대학원 (1)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2023 가을 | SEJONG | 컴퓨터비전·딥러닝개론 합반 | 강의·과제 함께 | [SEJONG-SJ007](./sejong.md#sejong-sj007) |
+
+## SEJONG · 일반대학원·ICT혁신인재양성 (1)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2023 가을 | SEJONG | 무인이동체 융합프로젝트 B (PBL) | 강의자료만 | [SEJONG-SJ009](./sejong.md#sejong-sj009) |
+
+## SEJONG · 일반대학원·지능기전공학과·인공지능학과 (2)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2022 봄 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ012](./sejong.md#sejong-sj012) |
+| 2021 가을 | SEJONG | 컴퓨터비전 | 강의·과제 함께 | [SEJONG-SJ013](./sejong.md#sejong-sj013) |
