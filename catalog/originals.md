@@ -268,7 +268,7 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="postech-p014"></a>[POSTECH-P014](./postech.md#postech-p014) | POSTECH · 학기 미상 · 2021년판 | Lecture Notes on Calculus at POSTECH | 이용 범위 제한 | 미보관 |
 | <a id="postech-p012"></a>[POSTECH-P012](./postech.md#postech-p012) | POSTECH · 2025 가을–2026 가을 혼합 | Undergraduate AI Study — Foundation Models·LLM·Deep Learning·Physical AI | 재배포 허가 미확인 | 미보관 |
 | <a id="sejong-sj022"></a>[SEJONG-SJ022](./sejong.md#sejong-sj022) | 세종대 · 학기 미상 | 데이터 시각화 학생 노트 | 재배포 허가 미확인 | 미보관 |
-| <a id="sejong-sj025"></a>[SEJONG-SJ025](./sejong.md#sejong-sj025) | 세종대 · 학기 미상 | 데이터엔지니어링 — K-MOOC 연계 Java 실습 | 일부 원본 보관 | [Java 실습 원본](../materials/SEJONG/JaewookByun__data_engineering/ORIGINAL-SOURCE.md) |
+| <a id="sejong-sj025"></a>[SEJONG-SJ025](./sejong.md#sejong-sj025) | 세종대 · 학기 미상 | 데이터엔지니어링 — K-MOOC 연계 Java 실습 | 원본 일부 보관 | [Java 실습 원본](../materials/SEJONG/JaewookByun__data_engineering/ORIGINAL-SOURCE.md) |
 | <a id="sejong-sj020"></a>[SEJONG-SJ020](./sejong.md#sejong-sj020) | 세종대 · 학기 미상 | 알고리즘 코딩 실습 | 재배포 허가 미확인 | 미보관 |
 | <a id="sejong-sj024"></a>[SEJONG-SJ024](./sejong.md#sejong-sj024) | 세종대 · 학기 미상 | 컴퓨터 네트워크 학생 정리 | 재배포 허가 미확인 | 미보관 |
 | <a id="skku-sk002"></a>[SKKU-SK002](./skku.md#skku-sk002) | 성균관대 · 학기 미상 | ESM3026 응용통계 II | 재배포 허가 미확인 | 미보관 |

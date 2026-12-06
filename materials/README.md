@@ -6,7 +6,7 @@
 
 KAIST-K004(2025 봄)와의 연결은 2026-11-25부터 관련 현재 자료로만 표시한다. 보관한 G001/G002 스냅샷은 2025 봄 당시 배포본으로 확인되지 않았고 원본 파일은 바꾸지 않았다.
 
-38 audited source scopes:34 have originals;4 are metadata-only withheld scopes with0 originals. GitHub13 stored scopes out of17 audited scopes. Exclusion reason codes are defined in the exclusion JSON.
+조사한 38개 소스 범위 중 34개에서 원본을 보관했고 4개는 원본 없이 조사 기록만 남겼다. GitHub 소스 18개 중 원본을 보관한 소스는 14개다. 제외 사유 코드는 제외 목록 JSON에 정의했다.
 
 | 소스 | 연결 항목 | 파일 수 | 적용 조건·종류 |
 | --- | --- | ---: | --- |
