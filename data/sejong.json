@@ -82,7 +82,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -201,7 +201,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -276,7 +276,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -348,7 +348,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본을 확인했다."
   },
   {
@@ -434,7 +434,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -531,7 +531,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -614,7 +614,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본을 확인했다."
   },
   {
@@ -689,7 +689,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -775,7 +775,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -872,7 +872,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -980,7 +980,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1088,7 +1088,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1171,7 +1171,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본을 확인했다."
   },
   {
@@ -1254,7 +1254,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본을 확인했다."
   },
   {
@@ -1351,7 +1351,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1448,7 +1448,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1498,7 +1498,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본을 확인했다."
   },
   {
@@ -1545,7 +1545,7 @@
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification_label": "과제자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 과제 표본을 확인했다."
   },
   {
@@ -1653,7 +1653,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1750,7 +1750,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1825,7 +1825,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1875,7 +1875,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본을 확인했다."
   },
   {
@@ -1942,7 +1942,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본을 확인했다."
   },
   {
@@ -1989,7 +1989,7 @@
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification_label": "과제자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 과제 표본을 확인했다."
   },
   {
@@ -2039,7 +2039,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
-    "access_state": "익명 공개 접근으로 목록 및 연결한 자료의 본문 표본을 확인했다. 전체 파일·영상 재생·코드 실행·학기 전체 완비는 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본을 확인했다."
   }
 ]
