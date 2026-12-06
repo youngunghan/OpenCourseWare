@@ -164,7 +164,6 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="snu-c061"></a>[SNU-C061](./snu.md#snu-c061) | SNU · 2022 가을 | 시스템프로그래밍 | 라이선스 범위 미확인 | 미보관 |
 | <a id="snu-c058"></a>[SNU-C058](./snu.md#snu-c058) | SNU · 2022 가을 | 인공신경망 | 라이선스 범위 미확인 | 미보관 |
 | <a id="snu-c059"></a>[SNU-C059](./snu.md#snu-c059) | SNU · 2022 가을 | 최적화의 수학적 이론 및 계산 | 재배포 허가 미확인 | 미보관 |
-| <a id="yonsei-y003"></a>[YONSEI-Y003](./yonsei.md#yonsei-y003) | 연세대 · 2022 가을 | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 공유 제한 | 미보관 |
 | <a id="postech-p021"></a>[POSTECH-P021](./postech.md#postech-p021) | POSTECH · 2022 봄 | CSED232 객체지향프로그래밍 | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p022"></a>[POSTECH-P022](./postech.md#postech-p022) | POSTECH · 2022 봄 | CSED233 자료구조 | 재배포 허가 미확인 | 미보관 |
 | <a id="postech-p023"></a>[POSTECH-P023](./postech.md#postech-p023) | POSTECH · 2022 봄 | CSED273 디지털시스템설계 | 재배포 허가 미확인 | 미보관 |
@@ -280,4 +279,5 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="snu-c092"></a>[SNU-C092](./snu.md#snu-c092) | SNU · 여러 학기 | 학부 과제 종합 모음 | 라이선스 범위 미확인 | 미보관 |
 | <a id="snu-c107"></a>[SNU-C107](./snu.md#snu-c107) | SNU · 학기 미확인 | 현대 계산대수 — 계산 예제 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c096"></a>[SNU-C096](./snu.md#snu-c096) | SNU · 2021 등 | 확률론·수리통계 정리 | 라이선스 범위 미확인 | 미보관 |
+| <a id="yonsei-y003"></a>[YONSEI-Y003](./yonsei.md#yonsei-y003) | 연세대 · 학기 미상 | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 공유 제한 | 미보관 |
 | <a id="yonsei-y001"></a>[YONSEI-Y001](./yonsei.md#yonsei-y001) | 연세대 · 학기 미상 | MEU5053 Machine Learning and Programming | 재배포 허가 미확인 | 미보관 |

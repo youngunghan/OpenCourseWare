@@ -49,7 +49,6 @@
 | 2023 봄 | KAIST | IE631 Integer Programming | 강의자료만 | [KAIST-K013](./kaist.md#kaist-k013) |
 | 2023 봄 | SNU | 통계계산 | 강의자료만 | [SNU-C057](./snu.md#snu-c057) |
 | 2022 가을 | SNU | 인공신경망 | 강의자료만 | [SNU-C058](./snu.md#snu-c058) |
-| 2022 가을 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |
 | 2021 가을 | KAIST | CS300 Introduction to Algorithms | 강의자료만 | [KAIST-K029](./kaist.md#kaist-k029) |
 | 2021 가을 | YONSEI | 의료 인공지능 입문 — 초청 강의 녹화 | 강의자료만 | [YONSEI-Y002](./yonsei.md#yonsei-y002) |
 | 2020 봄 | SNU | 통계이론 1 | 강의자료만 | [SNU-C075](./snu.md#snu-c075) |
@@ -95,3 +94,4 @@
 | 학기 미확인 | SNU | 통계학특강 | 강의자료만 | [SNU-C121](./snu.md#snu-c121) |
 | 학기 미확인 | SNU | 현대 계산대수 — 계산 예제 | 강의자료만 | [SNU-C107](./snu.md#snu-c107) |
 | 2021 등 | SNU | 확률론·수리통계 정리 | 강의자료만 | [SNU-C096](./snu.md#snu-c096) |
+| 학기 미상 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |

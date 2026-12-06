@@ -370,7 +370,7 @@
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
-| 2022 가을 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |
+| 학기 미상 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |
 
 ## KOREA · 컴퓨터학과 (11)
 

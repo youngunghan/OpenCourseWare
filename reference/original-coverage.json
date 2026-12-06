@@ -149,7 +149,6 @@
     {"id":"SNU-C061","status":"license_scope_unconfirmed","source_ids":[],"reason":"관련 저장소의 라이선스 적용 범위가 미확인·충돌하거나 테마/외부 프로그램 조건이다. 권리 조사 기록 참조."},
     {"id":"SNU-C058","status":"license_scope_unconfirmed","source_ids":[],"reason":"관련 저장소의 라이선스 적용 범위가 미확인·충돌하거나 테마/외부 프로그램 조건이다. 권리 조사 기록 참조."},
     {"id":"SNU-C059","status":"permission_unconfirmed","source_ids":[],"reason":"공개 접근이나 원출처 링크는 있으나 해당 원본의 재배포 허용 범위를 확인하지 못해 미보관. 자료 부재·재배포 금지 확정을 뜻하지 않음."},
-    {"id":"YONSEI-Y003","status":"restricted_terms","source_ids":[],"reason":"강의 소개 PDF에 수업 목적 외 이용·타인 공유 제한을 확인했다."},
     {"id":"POSTECH-P021","status":"permission_unconfirmed","source_ids":[],"reason":"공개 접근이나 원출처 링크는 있으나 해당 원본의 재배포 허용 범위를 확인하지 못해 미보관. 자료 부재·재배포 금지 확정을 뜻하지 않음."},
     {"id":"POSTECH-P022","status":"permission_unconfirmed","source_ids":[],"reason":"공개 접근이나 원출처 링크는 있으나 해당 원본의 재배포 허용 범위를 확인하지 못해 미보관. 자료 부재·재배포 금지 확정을 뜻하지 않음."},
     {"id":"POSTECH-P023","status":"permission_unconfirmed","source_ids":[],"reason":"공개 접근이나 원출처 링크는 있으나 해당 원본의 재배포 허용 범위를 확인하지 못해 미보관. 자료 부재·재배포 금지 확정을 뜻하지 않음."},
@@ -265,6 +264,7 @@
     {"id":"SNU-C092","status":"license_scope_unconfirmed","source_ids":[],"reason":"관련 저장소의 라이선스 적용 범위가 미확인·충돌하거나 테마/외부 프로그램 조건이다. 권리 조사 기록 참조."},
     {"id":"SNU-C107","status":"permission_unconfirmed","source_ids":[],"reason":"공개 접근이나 원출처 링크는 있으나 해당 원본의 재배포 허용 범위를 확인하지 못해 미보관. 자료 부재·재배포 금지 확정을 뜻하지 않음."},
     {"id":"SNU-C096","status":"license_scope_unconfirmed","source_ids":[],"reason":"관련 저장소의 라이선스 적용 범위가 미확인·충돌하거나 테마/외부 프로그램 조건이다. 권리 조사 기록 참조."},
+    {"id":"YONSEI-Y003","status":"restricted_terms","source_ids":[],"reason":"강의 소개 PDF에 수업 목적 외 이용·타인 공유 제한을 확인했다."},
     {"id":"YONSEI-Y001","status":"permission_unconfirmed","source_ids":[],"reason":"공개 자료 일부를 확인했으며 파일별 재배포 허용 범위는 추가 확인이 필요하다."}
   ]
 }

@@ -143,7 +143,6 @@
 | 2022 가을 | SNU | 시스템프로그래밍 | 과제자료만 | [SNU-C061](./snu.md#snu-c061) |
 | 2022 가을 | SNU | 인공신경망 | 강의자료만 | [SNU-C058](./snu.md#snu-c058) |
 | 2022 가을 | SNU | 최적화의 수학적 이론 및 계산 | 강의·과제 함께 | [SNU-C059](./snu.md#snu-c059) |
-| 2022 가을 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |
 | 2022 봄 | POSTECH | CSED232 객체지향프로그래밍 | 과제자료만 | [POSTECH-P021](./postech.md#postech-p021) |
 | 2022 봄 | POSTECH | CSED233 자료구조 | 과제자료만 | [POSTECH-P022](./postech.md#postech-p022) |
 | 2022 봄 | POSTECH | CSED273 디지털시스템설계 | 과제자료만 | [POSTECH-P023](./postech.md#postech-p023) |
@@ -259,4 +258,5 @@
 | 여러 학기 | SNU | 학부 과제 종합 모음 | 과제자료만 | [SNU-C092](./snu.md#snu-c092) |
 | 학기 미확인 | SNU | 현대 계산대수 — 계산 예제 | 강의자료만 | [SNU-C107](./snu.md#snu-c107) |
 | 2021 등 | SNU | 확률론·수리통계 정리 | 강의자료만 | [SNU-C096](./snu.md#snu-c096) |
+| 학기 미상 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |
 | 학기 미상 | YONSEI | MEU5053 Machine Learning and Programming | 강의·과제 함께 | [YONSEI-Y001](./yonsei.md#yonsei-y001) |

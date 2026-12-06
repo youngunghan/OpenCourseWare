@@ -80,7 +80,6 @@
 | 2023 봄 | KAIST | IE631 Integer Programming | 강의자료만 | [KAIST-K013](./kaist.md#kaist-k013) |
 | 2022 가을 | KAIST | IE539 Convex Optimization | 강의·과제 함께 | [KAIST-K012](./kaist.md#kaist-k012) |
 | 2022 가을 | SNU | 최적화의 수학적 이론 및 계산 | 강의·과제 함께 | [SNU-C059](./snu.md#snu-c059) |
-| 2022 가을 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |
 | 2021 가을 | KAIST | CS300 Introduction to Algorithms | 강의자료만 | [KAIST-K029](./kaist.md#kaist-k029) |
 | 2020 가을 (날짜 기반 추정) | KAIST | AI504 Programming for Artificial Intelligence | 강의·과제 함께 | [KAIST-K033](./kaist.md#kaist-k033) |
 | 2015 가을 | SNU | 다변수복소함수론 | 강의자료만 | [SNU-C086](./snu.md#snu-c086) |
@@ -106,6 +105,7 @@
 | 학기 미상 | SKKU | ESM3081 Programming for Data Science | 강의자료만 | [SKKU-SK003](./skku.md#skku-sk003) |
 | 2019·2021·2023 수업 이력 | SNU | 다변량분석 및 실습 | 강의자료만 | [SNU-C094](./snu.md#snu-c094) |
 | 2013 | SNU | 집합·논리 관련 강의 | 강의·과제 함께 | [SNU-C099](./snu.md#snu-c099) |
+| 학기 미상 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |
 
 ## 슬라이드 (1)
 

@@ -18,12 +18,12 @@
       },
       {
         "label": "2 - Rendering Basics",
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/2 - Rendering Basics.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/2%20-%20Rendering%20Basics.pdf",
         "format": "pdf"
       },
       {
         "label": "3 - Transformations",
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/3 - Transformations.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/3%20-%20Transformations.pdf",
         "format": "pdf"
       }
     ],
@@ -52,13 +52,13 @@
     "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/2 - Rendering Basics.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/2%20-%20Rendering%20Basics.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "HTTP 200, PDF 헤더 확인"
       },
       {
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/3 - Transformations.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/3%20-%20Transformations.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "HTTP 200, PDF 헤더 확인"
@@ -98,12 +98,12 @@
       },
       {
         "label": "2 - Rendering Basics",
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/2 - Rendering Basics.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/2%20-%20Rendering%20Basics.pdf",
         "format": "pdf"
       },
       {
         "label": "3 - Transformations",
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/3 - Transformations.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/3%20-%20Transformations.pdf",
         "format": "pdf"
       }
     ],
@@ -119,13 +119,13 @@
     "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/2 - Rendering Basics.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/2%20-%20Rendering%20Basics.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "HTTP 200, PDF 헤더 확인"
       },
       {
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/3 - Transformations.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/3%20-%20Transformations.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "HTTP 200, PDF 헤더 확인"
@@ -153,12 +153,12 @@
       },
       {
         "label": "2 - Rendering Basics",
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/2 - Rendering Basics.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/2%20-%20Rendering%20Basics.pdf",
         "format": "pdf"
       },
       {
         "label": "3 - Transformations",
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/3 - Transformations.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/3%20-%20Transformations.pdf",
         "format": "pdf"
       }
     ],
@@ -174,13 +174,13 @@
     "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/2 - Rendering Basics.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/2%20-%20Rendering%20Basics.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "HTTP 200, PDF 헤더 확인"
       },
       {
-        "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/3 - Transformations.pdf",
+        "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/3%20-%20Transformations.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "HTTP 200, PDF 헤더 확인"
