@@ -42,38 +42,38 @@
     "assignment_forms": [
       "project_brief"
     ],
-    "notes": "Schedule의 강의 PDF와 Projects의 프로젝트 수행 지침 PDF를 확인했다. 학생 시연 영상은 별도로 제공된다.",
-    "classification_reason": "교수 연구실의 해당 학기 강의 PDF와 프로젝트 수행 지침 PDF를 표본 확인했다.",
+    "notes": "Schedule과 Projects에 연결된 강의 슬라이드와 프로젝트 수행 지침이다. 학생 시연 영상은 별도로 제공된다.",
+    "classification_reason": "교수 연구실이 강의와 프로젝트 지침으로 연결한 파일의 PDF 헤더를 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification": "both",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/2 - Rendering Basics.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       },
       {
         "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/3 - Transformations.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       },
       {
         "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/projects/Project1-2026.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       },
       {
         "url": "https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/projects/Project2-2026.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       }
     ],
     "classification_label": "강의·과제 함께",
@@ -109,26 +109,26 @@
     ],
     "assignment_links": [],
     "assignment_forms": [],
-    "notes": "Schedule의 해당 학기 강의 PDF를 표본 확인했다. 공개 과제 지침 표본은 확인하지 못했다.",
-    "classification_reason": "교수 연구실에서 연결한 해당 학기 강의 PDF를 확인했다.",
+    "notes": "Schedule에서 강의 자료를 볼 수 있다. 접근 가능한 과제 지침 표본은 확인하지 못했다.",
+    "classification_reason": "교수 연구실이 해당 학기 강의로 연결한 파일의 PDF 헤더를 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification": "lecture",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/2 - Rendering Basics.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       },
       {
         "url": "https://gitcgr.hanyang.ac.kr/courses/2025-spring-cg/lecture-slides/3 - Transformations.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       }
     ],
     "classification_label": "강의자료만",
@@ -164,26 +164,26 @@
     ],
     "assignment_links": [],
     "assignment_forms": [],
-    "notes": "Schedule의 해당 학기 강의 PDF를 표본 확인했다. 공개 과제 지침 표본은 확인하지 못했다.",
-    "classification_reason": "교수 연구실에서 연결한 해당 학기 강의 PDF를 확인했다.",
+    "notes": "Schedule에서 강의 자료를 볼 수 있다. 접근 가능한 과제 지침 표본은 확인하지 못했다.",
+    "classification_reason": "교수 연구실이 해당 학기 강의로 연결한 파일의 PDF 헤더를 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification": "lecture",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/2 - Rendering Basics.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       },
       {
         "url": "https://gitcgr.hanyang.ac.kr/courses/2023-spring-cg/lecture-slides/3 - Transformations.pdf",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       }
     ],
     "classification_label": "강의자료만",
@@ -203,7 +203,7 @@
     "lecture_links": [],
     "assignment_links": [
       {
-        "label": "학생 구현 저장소",
+        "label": "과목별 과제 저장소·파일 목록",
         "url": "https://github.com/twkang43/2023-HYU-CSE4020",
         "format": "code"
       }
@@ -212,19 +212,25 @@
       "student"
     ],
     "notes": "같은 과목의 공식 수업 페이지와 별도로 제공되는 학생 구현이다.",
-    "classification_reason": "저장소가 과목·학기를 명시하고 프로젝트 소스를 제공한다.",
+    "classification_reason": "학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.",
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification": "assignment",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://github.com/twkang43/2023-HYU-CSE4020",
         "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "GitHub API: 실제 항목 9개"
+        "kind": "repository_listing",
+        "result": "익명 GitHub API에서 관련 경로의 파일·폴더 목록 확인 (9개 표시 항목)"
+      },
+      {
+        "url": "https://github.com/twkang43/2023-HYU-CSE4020",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 GitHub 저장소 설명의 과목명과 2023 봄 표기 확인"
       }
     ],
     "classification_label": "과제자료만",

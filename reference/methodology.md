@@ -51,4 +51,4 @@ reference/original-coverage.json의 status 값은 stored_partial(허용 범위�
 
 ## 강의 자료의 형식
 
-[형식별 보기](../catalog/formats.md)에서 영상·PDF·슬라이드·웹 노트·노트북·실습 코드·자료 목록·형식 미확인을 구분한다. 신규 링크의 선택적 `format` 값은 `video`, `pdf`, `slides`, `html`, `notebook`, `code`, `index`다. 기존 링크는 URL 또는 표시명에 드러나는 형식으로 분류한다. 형식을 식별할 수 없는 경우는 형식 미확인에 둔다. 실습·코드에는 과제 코드도 포함한다. 과제의 역할은 `assignment_forms`로 표시한다. 신규 항목의 `redistribution`에는 공개 보관 여부를 판단하는 근거를 기록한다.
+[형식별 보기](../catalog/formats.md)에서 영상·PDF·슬라이드·웹 노트·노트북·실습 코드·자료 목록·형식 미확인을 구분한다. 신규 링크의 선택적 `format` 값은 `video`, `pdf`, `slides`, `html`, `notebook`, `code`, `index`다. 기존 링크는 URL·표시명 또는 기존 조사에서 확인한 영상 목록·재생목록에 근거해 분류한다. 형식을 식별할 수 없는 경우는 형식 미확인에 둔다. 실습·코드에는 과제 코드도 포함한다. 과제의 역할은 `assignment_forms`로 표시한다. 신규 항목의 `redistribution`에는 공개 보관 여부를 판단하는 근거를 기록한다.

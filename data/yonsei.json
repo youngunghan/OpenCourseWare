@@ -26,7 +26,7 @@
     "classification": "lecture",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://coding.yonsei.ac.kr/contents/src/EELA-00%20introduction%20to%20EELA.pdf",
@@ -65,7 +65,7 @@
     "classification": "lecture",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 YouTube oEmbed 요청으로 영상 메타데이터를 확인했다. 재생은 미검증이다.",
     "evidence": [
       {
         "url": "https://www.youtube.com/watch?v=JkgV9EsKaUY",
@@ -117,7 +117,7 @@
     "classification": "both",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html",

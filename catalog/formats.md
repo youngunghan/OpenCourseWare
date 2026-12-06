@@ -2,9 +2,9 @@
 
 [첫 화면](../README.md) · [최신순](latest.md) · [학과별](departments.md) · [영상·PDF·웹 노트](formats.md)
 
-영상부터 자료 목록까지는 강의·실습 링크 기준입니다. 실습·코드에는 과제로 제공된 코드 링크도 포함합니다. 한 항목에 여러 형식이 있을 수 있습니다. 기존 자료의 형식은 URL과 링크명에 근거하며, 실제 재생 여부는 별도입니다. 신규 표본의 확인 범위는 상세 항목에 있습니다.
+영상부터 자료 목록까지는 강의·실습 링크 기준입니다. 실습·코드에는 과제로 제공된 코드 링크도 포함합니다. 한 항목에 여러 형식이 있을 수 있습니다. 기존 자료는 URL·링크명과 기존 조사에서 확인한 영상 목록·재생목록을 근거로 표시합니다. 재생 여부는 미검증입니다. 신규 표본의 확인 범위는 상세 항목에 있습니다.
 
-## 영상 (11)
+## 영상 (18)
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -15,9 +15,16 @@
 | 2024 가을 | KAIST | CS492(D) Diffusion Models and Their Applications | 강의·과제 함께 | [KAIST-K005](./kaist.md#kaist-k005) |
 | 2024 봄 | KAIST | CS580 Computer Graphics | 강의·과제 함께 | [KAIST-K006](./kaist.md#kaist-k006) |
 | 2023 가을 | KAIST | CS479 Machine Learning for 3D Data | 강의·과제 함께 | [KAIST-K007](./kaist.md#kaist-k007) |
+| 2023 가을 | POSTECH | IMEN891I Mathematics for Data Science | 강의자료만 | [POSTECH-P008](./postech.md#postech-p008) |
 | 2021 가을 | YONSEI | 의료 인공지능 입문 — 초청 강의 녹화 | 강의자료만 | [YONSEI-Y002](./yonsei.md#yonsei-y002) |
+| 학기 미상 | POSTECH | IMEN472 Statistical Data Mining | 강의자료만 | [POSTECH-P010](./postech.md#postech-p010) |
+| 학기 미상 | POSTECH | IMEN891E Bayesian Statistics for Data Analysis | 강의자료만 | [POSTECH-P009](./postech.md#postech-p009) |
+| 학기 미상 | POSTECH | IMEN891F Statistical Methods with Sparsity | 강의자료만 | [POSTECH-P011](./postech.md#postech-p011) |
+| 영상 학기 미확인 | SNU | Xpress 최적화 소프트웨어 실습 | 강의자료만 | [SNU-C101](./snu.md#snu-c101) |
 | 영상 학기 미확인 | SNU | 강화학습 입문 | 강의자료만 | [SNU-C103](./snu.md#snu-c103) |
+| 여러 시기(학기 미확인) | SNU | 기초통계·확률·회귀·베이즈·기계학습·그래프모형 자료 모음 | 강의자료만 | [SNU-C112](./snu.md#snu-c112) |
 | 2019·2021·2023 수업 이력 | SNU | 다변량분석 및 실습 | 강의자료만 | [SNU-C094](./snu.md#snu-c094) |
+| 영상 학기 미확인 | SNU | 딥러닝의 기초 | 강의자료만 | [SNU-C102](./snu.md#snu-c102) |
 | 영상 학기 미확인 | SNU | 정보이론 | 강의자료만 | [SNU-C104](./snu.md#snu-c104) |
 
 ## PDF (75)
@@ -156,7 +163,7 @@
 | 학기 미상 | KOREA | COSE341 운영체제 | 과제자료만 | [KOREA-KU010](./korea.md#korea-ku010) |
 | 학기 미상 | KOREA | COSE474 딥러닝 | 과제자료만 | [KOREA-KU011](./korea.md#korea-ku011) |
 
-## 자료 목록 (13)
+## 자료 목록 (17)
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -170,11 +177,15 @@
 | 2025 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU004](./korea.md#korea-ku004) |
 | 2024 가을 | KOREA | COSE212 프로그래밍언어 | 강의·과제 함께 | [KOREA-KU005](./korea.md#korea-ku005) |
 | 2024 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU006](./korea.md#korea-ku006) |
+| 2023 가을 | POSTECH | IMEN891I Mathematics for Data Science | 강의자료만 | [POSTECH-P008](./postech.md#postech-p008) |
 | 2023 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의자료만 | [HANYANG-H003](./hanyang.md#hanyang-h003) |
+| 학기 미상 | POSTECH | IMEN472 Statistical Data Mining | 강의자료만 | [POSTECH-P010](./postech.md#postech-p010) |
+| 학기 미상 | POSTECH | IMEN891E Bayesian Statistics for Data Analysis | 강의자료만 | [POSTECH-P009](./postech.md#postech-p009) |
+| 학기 미상 | POSTECH | IMEN891F Statistical Methods with Sparsity | 강의자료만 | [POSTECH-P011](./postech.md#postech-p011) |
 | 학기 미상 | SKKU | ESM3026 응용통계 II | 강의자료만 | [SKKU-SK002](./skku.md#skku-sk002) |
 | 학기 미상 | SKKU | ESM3081 Programming for Data Science | 강의자료만 | [SKKU-SK003](./skku.md#skku-sk003) |
 
-## 형식 미확인 (82)
+## 형식 미확인 (78)
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -210,7 +221,6 @@
 | 2024 봄 | SNU | 수학적 기계학습이론 | 강의·과제 함께 | [SNU-C041](./snu.md#snu-c041) |
 | 2024 봄 | SNU | 통계적 기계학습 | 강의자료만 | [SNU-C050](./snu.md#snu-c050) |
 | 2024 봄 | SNU | 회귀분석 및 실습 | 강의자료만 | [SNU-C051](./snu.md#snu-c051) |
-| 2023 가을 | POSTECH | IMEN891I Mathematics for Data Science | 강의자료만 | [POSTECH-P008](./postech.md#postech-p008) |
 | 2023 가을 | SNU | 고급통계계산 | 강의·과제 함께 | [SNU-C055](./snu.md#snu-c055) |
 | 2023 가을 | SNU | 인공지능을 위한 이론과 모델링 | 강의자료만 | [SNU-C052](./snu.md#snu-c052) |
 | 2023 가을 | SNU | 통계이론세미나 — 위상구조의 통계적 추정 | 강의자료만 | [SNU-C056](./snu.md#snu-c056) |
@@ -233,9 +243,6 @@
 | 학기 미상 | POSTECH | CSED105 Introduction to AI — Interactive Labs | 강의자료만 | [POSTECH-P013](./postech.md#postech-p013) |
 | 이전 학기 미상 · 2026 봄 안내 페이지 | POSTECH | CSED233 Data Structure — Previous-semester slides | 강의자료만 | [POSTECH-P016](./postech.md#postech-p016) |
 | 학기 미상 · 여러 판본 안내 | POSTECH | EECE233 Signals and Systems | 강의자료만 | [POSTECH-P015](./postech.md#postech-p015) |
-| 학기 미상 | POSTECH | IMEN472 Statistical Data Mining | 강의자료만 | [POSTECH-P010](./postech.md#postech-p010) |
-| 학기 미상 | POSTECH | IMEN891E Bayesian Statistics for Data Analysis | 강의자료만 | [POSTECH-P009](./postech.md#postech-p009) |
-| 학기 미상 | POSTECH | IMEN891F Statistical Methods with Sparsity | 강의자료만 | [POSTECH-P011](./postech.md#postech-p011) |
 | 학기 미상 · 2021년판 | POSTECH | Lecture Notes on Calculus at POSTECH | 강의자료만 | [POSTECH-P014](./postech.md#postech-p014) |
 | 2025 가을–2026 가을 혼합 | POSTECH | Undergraduate AI Study — Foundation Models·LLM·Deep Learning·Physical AI | 여러 학기·과목 혼합 | [POSTECH-P012](./postech.md#postech-p012) |
 | 영상 학기 미확인 | SNU | Xpress 최적화 소프트웨어 실습 | 강의자료만 | [SNU-C101](./snu.md#snu-c101) |

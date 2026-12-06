@@ -33,13 +33,13 @@
       "project_brief"
     ],
     "notes": "경진대회 목록은 수업에서 별도 배포한다. 공개 지침에는 팀 구성, 모델 조건, 보고서 항목이 있다.",
-    "classification_reason": "강의 PDF 표본과 구체적인 텀프로젝트 수행 지침을 확인했다.",
+    "classification_reason": "강의 파일의 PDF 헤더와 텀프로젝트 수행 지침 HTML을 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification": "both",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://www.dropbox.com/s/kbxzl7b0kfqk57k/1.%20Machine%20Learning%20Basics.pdf?dl=1",
@@ -71,7 +71,7 @@
     "lecture_links": [],
     "assignment_links": [
       {
-        "label": "과제 구현 저장소",
+        "label": "과목별 과제 저장소·파일 목록",
         "url": "https://github.com/skku-vault/skku-pl",
         "format": "code"
       }
@@ -80,19 +80,25 @@
       "student"
     ],
     "notes": "학교와 학기는 학생 저장소 모음·설명 기준이다.",
-    "classification_reason": "성균관대 과제 보관본에서 과목별 구현 파일을 확인했다.",
+    "classification_reason": "학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.",
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification": "assignment",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://github.com/skku-vault/skku-pl",
         "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "GitHub API: 실제 항목 8개"
+        "kind": "repository_listing",
+        "result": "익명 GitHub API에서 관련 경로의 파일·폴더 목록 확인 (7개 표시 항목)"
+      },
+      {
+        "url": "https://github.com/skku-vault/skku-pl",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 GitHub 저장소 설명의 과목명과 2025 봄 표기 확인"
       }
     ],
     "classification_label": "과제자료만",
@@ -112,7 +118,7 @@
     "lecture_links": [],
     "assignment_links": [
       {
-        "label": "과제 구현 저장소",
+        "label": "과목별 과제 저장소·파일 목록",
         "url": "https://github.com/skku-vault/skku-prp",
         "format": "code"
       }
@@ -121,19 +127,25 @@
       "student"
     ],
     "notes": "학교와 학기는 학생 저장소 모음·설명 기준이다.",
-    "classification_reason": "성균관대 과제 보관본에서 과목별 구현 파일을 확인했다.",
+    "classification_reason": "학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.",
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification": "assignment",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://github.com/skku-vault/skku-prp",
         "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "GitHub API: 실제 항목 5개"
+        "kind": "repository_listing",
+        "result": "익명 GitHub API에서 관련 경로의 파일·폴더 목록 확인 (5개 표시 항목)"
+      },
+      {
+        "url": "https://github.com/skku-vault/skku-prp",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 GitHub 저장소 설명의 과목명과 2025 봄 표기 확인"
       }
     ],
     "classification_label": "과제자료만",
@@ -153,7 +165,7 @@
     "lecture_links": [],
     "assignment_links": [
       {
-        "label": "과제 구현 저장소",
+        "label": "과목별 과제 저장소·파일 목록",
         "url": "https://github.com/skku-vault/skku-os",
         "format": "code"
       }
@@ -162,19 +174,25 @@
       "student"
     ],
     "notes": "학교와 학기는 학생 저장소 모음·설명 기준이다.",
-    "classification_reason": "성균관대 과제 보관본에서 과목별 구현 파일을 확인했다.",
+    "classification_reason": "학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.",
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification": "assignment",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://github.com/skku-vault/skku-os",
         "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "GitHub API: 실제 항목 7개"
+        "kind": "repository_listing",
+        "result": "익명 GitHub API에서 관련 경로의 파일·폴더 목록 확인 (7개 표시 항목)"
+      },
+      {
+        "url": "https://github.com/skku-vault/skku-os",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 GitHub 저장소 설명의 과목명과 2024 봄 표기 확인"
       }
     ],
     "classification_label": "과제자료만",
@@ -194,7 +212,7 @@
     "lecture_links": [],
     "assignment_links": [
       {
-        "label": "과제 구현 저장소",
+        "label": "과목별 과제 저장소·파일 목록",
         "url": "https://github.com/skku-vault/skku-spl",
         "format": "code"
       }
@@ -203,19 +221,25 @@
       "student"
     ],
     "notes": "학교와 학기는 학생 저장소 모음·설명 기준이다.",
-    "classification_reason": "성균관대 과제 보관본에서 과목별 구현 파일을 확인했다.",
+    "classification_reason": "학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.",
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification": "assignment",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://github.com/skku-vault/skku-spl",
         "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "GitHub API: 실제 항목 6개"
+        "kind": "repository_listing",
+        "result": "익명 GitHub API에서 관련 경로의 파일·폴더 목록 확인 (5개 표시 항목)"
+      },
+      {
+        "url": "https://github.com/skku-vault/skku-spl",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 GitHub 저장소 설명의 과목명과 2024 봄 표기 확인"
       }
     ],
     "classification_label": "과제자료만",
@@ -235,7 +259,7 @@
     "lecture_links": [],
     "assignment_links": [
       {
-        "label": "과제 구현 저장소",
+        "label": "과목별 과제 저장소·파일 목록",
         "url": "https://github.com/skku-vault/skku-algorithm",
         "format": "code"
       }
@@ -244,19 +268,25 @@
       "student"
     ],
     "notes": "학교와 학기는 학생 저장소 모음·설명 기준이다.",
-    "classification_reason": "성균관대 과제 보관본에서 과목별 구현 파일을 확인했다.",
+    "classification_reason": "학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.",
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification": "assignment",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://github.com/skku-vault/skku-algorithm",
         "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "GitHub API: 실제 항목 4개"
+        "kind": "repository_listing",
+        "result": "익명 GitHub API에서 관련 경로의 파일·폴더 목록 확인 (4개 표시 항목)"
+      },
+      {
+        "url": "https://github.com/skku-vault/skku-algorithm",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 GitHub 저장소 설명의 과목명과 2023 가을 표기 확인"
       }
     ],
     "classification_label": "과제자료만",
@@ -276,7 +306,7 @@
     "lecture_links": [],
     "assignment_links": [
       {
-        "label": "과제 구현 저장소",
+        "label": "과목별 과제 저장소·파일 목록",
         "url": "https://github.com/skku-vault/skku-jpl",
         "format": "code"
       }
@@ -285,19 +315,25 @@
       "student"
     ],
     "notes": "학교와 학기는 학생 저장소 모음·설명 기준이다.",
-    "classification_reason": "성균관대 과제 보관본에서 과목별 구현 파일을 확인했다.",
+    "classification_reason": "학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.",
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification": "assignment",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://github.com/skku-vault/skku-jpl",
         "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "GitHub API: 실제 항목 8개"
+        "kind": "repository_listing",
+        "result": "익명 GitHub API에서 관련 경로의 파일·폴더 목록 확인 (7개 표시 항목)"
+      },
+      {
+        "url": "https://github.com/skku-vault/skku-jpl",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 GitHub 저장소 설명의 과목명과 2023 가을 표기 확인"
       }
     ],
     "classification_label": "과제자료만",
@@ -317,7 +353,7 @@
     "lecture_links": [],
     "assignment_links": [
       {
-        "label": "과제 구현 저장소",
+        "label": "과목별 과제 저장소·파일 목록",
         "url": "https://github.com/skku-vault/skku-ca",
         "format": "code"
       }
@@ -326,19 +362,25 @@
       "student"
     ],
     "notes": "학교와 학기는 학생 저장소 모음·설명 기준이다.",
-    "classification_reason": "성균관대 과제 보관본에서 과목별 구현 파일을 확인했다.",
+    "classification_reason": "학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.",
     "lecture_confirmed": false,
     "assignment_material_confirmed": true,
     "classification": "assignment",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://github.com/skku-vault/skku-ca",
         "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "GitHub API: 실제 항목 4개"
+        "kind": "repository_listing",
+        "result": "익명 GitHub API에서 관련 경로의 파일·폴더 목록 확인 (4개 표시 항목)"
+      },
+      {
+        "url": "https://github.com/skku-vault/skku-ca",
+        "checked_date": "2026-12-06",
+        "kind": "course_identity",
+        "result": "익명 GitHub 저장소 설명의 과목명과 2023 가을 표기 확인"
       }
     ],
     "classification_label": "과제자료만",
@@ -370,13 +412,13 @@
     "assignment_links": [],
     "assignment_forms": [],
     "notes": "공용 강의노트 페이지에서 배포하는 판본이다. 특정 수업 학기와 파일의 동일성은 미확인이다.",
-    "classification_reason": "과목명 아래 실제 강의노트 PDF를 확인했다.",
+    "classification_reason": "과목별 강의노트 목록에서 PDF 헤더를 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification": "lecture",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://www.dropbox.com/s/dcw5uwo3ilgnje4/1.%20Estimation%20-%20Part%201.pdf?dl=1",
@@ -414,13 +456,13 @@
     "assignment_links": [],
     "assignment_forms": [],
     "notes": "공용 강의노트 페이지에서 배포하는 판본이다. 특정 수업 학기와 파일의 동일성은 미확인이다.",
-    "classification_reason": "과목명 아래 실제 강의노트 PDF를 확인했다.",
+    "classification_reason": "과목별 강의노트 목록에서 PDF 헤더를 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification": "lecture",
     "checked_date": "2026-12-06",
     "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "access_state": "익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.",
     "evidence": [
       {
         "url": "https://www.dropbox.com/s/0deudblpwezedai/1.%20Supervised_Learning_1_Basics.pdf?dl=1",

@@ -12,17 +12,17 @@
 
 학생 공개 보관본 / 제공자 학생 공개 보관본 / 확인일 2026-12-06
 
-[수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/main/CSE4188)
+[수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/cse4188/CSE4188)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 과제 파일](https://github.com/RangHo/sogang-courses/tree/main/CSE4188)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/RangHo/sogang-courses/tree/cse4188/CSE4188)
 - 과제 형태 학생 과제 관련 자료
 
-학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="sogang-sg002"></a>
 
@@ -35,14 +35,14 @@
 [수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/main/COR1010)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 과제 파일](https://github.com/RangHo/sogang-courses/tree/main/COR1010)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/RangHo/sogang-courses/tree/main/COR1010)
 - 과제 형태 학생 과제 관련 자료
 
-학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="sogang-sg007"></a>
 
@@ -55,14 +55,14 @@
 [수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/main/CSE4050)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 과제 파일](https://github.com/RangHo/sogang-courses/tree/main/CSE4050)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/RangHo/sogang-courses/tree/main/CSE4050)
 - 과제 형태 학생 과제 관련 자료
 
-학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="sogang-sg008"></a>
 
@@ -75,14 +75,14 @@
 [수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/main/CSE4100)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 과제 파일](https://github.com/RangHo/sogang-courses/tree/main/CSE4100)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/RangHo/sogang-courses/tree/main/CSE4100)
 - 과제 형태 학생 과제 관련 자료
 
-학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="sogang-sg009"></a>
 
@@ -95,14 +95,14 @@
 [수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/main/CSE4186)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 과제 파일](https://github.com/RangHo/sogang-courses/tree/main/CSE4186)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/RangHo/sogang-courses/tree/main/CSE4186)
 - 과제 형태 학생 과제 관련 자료
 
-학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="sogang-sg004"></a>
 
@@ -115,14 +115,14 @@
 [수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/main/CSE3015)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 과제 파일](https://github.com/RangHo/sogang-courses/tree/main/CSE3015)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/RangHo/sogang-courses/tree/main/CSE3015)
 - 과제 형태 학생 과제 관련 자료
 
-학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="sogang-sg005"></a>
 
@@ -135,14 +135,14 @@
 [수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/main/CSE3016)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 과제 파일](https://github.com/RangHo/sogang-courses/tree/main/CSE3016)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/RangHo/sogang-courses/tree/main/CSE3016)
 - 과제 형태 학생 과제 관련 자료
 
-학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="sogang-sg006"></a>
 
@@ -155,14 +155,14 @@
 [수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/main/CSE3040)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 과제 파일](https://github.com/RangHo/sogang-courses/tree/main/CSE3040)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/RangHo/sogang-courses/tree/main/CSE3040)
 - 과제 형태 학생 과제 관련 자료
 
-학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="sogang-sg003"></a>
 
@@ -175,11 +175,11 @@
 [수업·자료 원문](https://github.com/RangHo/sogang-courses/tree/main/CSE2003)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 과제 파일](https://github.com/RangHo/sogang-courses/tree/main/CSE2003)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/RangHo/sogang-courses/tree/main/CSE2003)
 - 과제 형태 학생 과제 관련 자료
 
-학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.

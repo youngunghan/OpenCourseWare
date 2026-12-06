@@ -18,11 +18,11 @@
 - 과제 [수업 일정에 연결된 과제 명세](https://github.com/ku-plrg-classroom/docs/blob/main/cose212/mini-fsharp/README.md)
 - 과제 형태 프로젝트 수행 지침
 
-해당 학기 슬라이드 PDF와 수업 페이지에서 연결한 과제 명세를 확인했다.
+해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.
 
 학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.
 
 <a id="korea-ku002"></a>
 
@@ -38,11 +38,11 @@
 - 과제 [수업 일정에 연결된 과제 명세](https://github.com/ku-plrg-classroom/docs/blob/main/cose215/fa-examples/README.md)
 - 과제 형태 공식 문제·지정 연습
 
-해당 학기 슬라이드 PDF와 수업 페이지에서 연결한 과제 명세를 확인했다.
+해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.
 
 학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.
 
 <a id="korea-ku003"></a>
 
@@ -58,11 +58,11 @@
 - 과제 [수업 일정에 연결된 과제 명세](https://github.com/ku-plrg-classroom/docs/blob/main/scala/scala-tutorial/README.md)
 - 과제 형태 공식 문제·지정 연습
 
-해당 학기 슬라이드 PDF와 수업 페이지에서 연결한 과제 명세를 확인했다.
+해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.
 
 학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.
 
 <a id="korea-ku004"></a>
 
@@ -78,11 +78,11 @@
 - 과제 [수업 일정에 연결된 과제 명세](https://github.com/ku-plrg-classroom/docs/blob/main/scala/scala-tutorial/README.md)
 - 과제 형태 공식 문제·지정 연습
 
-해당 학기 슬라이드 PDF와 수업 페이지에서 연결한 과제 명세를 확인했다.
+해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.
 
 학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.
 
 <a id="korea-ku005"></a>
 
@@ -98,11 +98,11 @@
 - 과제 [수업 일정에 연결된 과제 명세](https://github.com/ku-plrg-classroom/docs/blob/main/scala/scala-tutorial/README.md)
 - 과제 형태 공식 문제·지정 연습
 
-해당 학기 슬라이드 PDF와 수업 페이지에서 연결한 과제 명세를 확인했다.
+해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.
 
 학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.
 
 <a id="korea-ku006"></a>
 
@@ -118,11 +118,11 @@
 - 과제 [수업 일정에 연결된 과제 명세](https://github.com/ku-plrg-classroom/docs/blob/main/scala/scala-tutorial/README.md)
 - 과제 형태 공식 문제·지정 연습
 
-해당 학기 슬라이드 PDF와 수업 페이지에서 연결한 과제 명세를 확인했다.
+해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.
 
 학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 표본을 확인했다. 연결된 전체 자료와 학기 전체 완비는 미검증이다.
 
 <a id="korea-ku007"></a>
 
@@ -135,14 +135,14 @@
 [수업·자료 원문](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE213_%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 구현 파일](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE213_%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE213_%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0)
 - 과제 형태 학생 과제 관련 자료
 
-저장소가 고려대 전공 과제로 식별하며 과목 폴더에서 과제 구현을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 보관본의 과목 코드로 분리했다. 학기와 공식 문제지의 공개 여부는 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="korea-ku008"></a>
 
@@ -155,14 +155,14 @@
 [수업·자료 원문](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE214_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 구현 파일](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE214_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE214_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 - 과제 형태 학생 과제 관련 자료
 
-저장소가 고려대 전공 과제로 식별하며 과목 폴더에서 과제 구현을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 보관본의 과목 코드로 분리했다. 학기와 공식 문제지의 공개 여부는 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="korea-ku009"></a>
 
@@ -175,14 +175,14 @@
 [수업·자료 원문](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE222_%EC%BB%B4%ED%93%A8%ED%84%B0%EA%B5%AC%EC%A1%B0)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 구현 파일](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE222_%EC%BB%B4%ED%93%A8%ED%84%B0%EA%B5%AC%EC%A1%B0)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE222_%EC%BB%B4%ED%93%A8%ED%84%B0%EA%B5%AC%EC%A1%B0)
 - 과제 형태 학생 과제 관련 자료
 
-저장소가 고려대 전공 과제로 식별하며 과목 폴더에서 과제 구현을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 보관본의 과목 코드로 분리했다. 학기와 공식 문제지의 공개 여부는 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="korea-ku010"></a>
 
@@ -195,14 +195,14 @@
 [수업·자료 원문](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE341_%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 구현 파일](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE341_%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE341_%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C)
 - 과제 형태 학생 과제 관련 자료
 
-저장소가 고려대 전공 과제로 식별하며 과목 폴더에서 과제 구현을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 보관본의 과목 코드로 분리했다. 학기와 공식 문제지의 공개 여부는 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
 
 <a id="korea-ku011"></a>
 
@@ -215,11 +215,11 @@
 [수업·자료 원문](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE474_%EB%94%A5%EB%9F%AC%EB%8B%9D)
 
 - 강의·실습 (미확인) 확인된 링크 없음
-- 과제 [과목별 구현 파일](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE474_%EB%94%A5%EB%9F%AC%EB%8B%9D)
+- 과제 [과목별 과제 저장소·파일 목록](https://github.com/woog2roid/Korea-University-COSE-Assignments/tree/main/COSE474_%EB%94%A5%EB%9F%AC%EB%8B%9D)
 - 과제 형태 학생 과제 관련 자료
 
-저장소가 고려대 전공 과제로 식별하며 과목 폴더에서 과제 구현을 제공한다.
+학생 공개 보관본의 과목 표기와 해당 과제 파일·하위 폴더 목록을 확인했다.
 
 보관본의 과목 코드로 분리했다. 학기와 공식 문제지의 공개 여부는 미확인이다.
 
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+익명 공개 접근으로 GitHub의 파일·하위 폴더 목록을 확인했다. 전체 파일 본문·코드 실행·완비는 미검증이다.
