@@ -32,7 +32,7 @@
     "assignment_forms": [
       "project_brief"
     ],
-    "notes": "학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.",
+    "notes": "확인일에 학기별 Schedule의 PDF와 과제 명세 링크를 대조했다. 여러 학기에서 같은 저장소 경로를 연결하며 각 학기의 고정 판본은 미확인이다.",
     "classification_reason": "해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
@@ -90,7 +90,7 @@
     "assignment_forms": [
       "problem"
     ],
-    "notes": "학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.",
+    "notes": "확인일에 학기별 Schedule의 PDF와 과제 명세 링크를 대조했다. 여러 학기에서 같은 저장소 경로를 연결하며 각 학기의 고정 판본은 미확인이다.",
     "classification_reason": "해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
@@ -148,7 +148,7 @@
     "assignment_forms": [
       "problem"
     ],
-    "notes": "학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.",
+    "notes": "확인일에 학기별 Schedule의 PDF와 과제 명세 링크를 대조했다. 여러 학기에서 같은 저장소 경로를 연결하며 각 학기의 고정 판본은 미확인이다.",
     "classification_reason": "해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
@@ -206,7 +206,7 @@
     "assignment_forms": [
       "problem"
     ],
-    "notes": "학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.",
+    "notes": "확인일에 학기별 Schedule의 PDF와 과제 명세 링크를 대조했다. 여러 학기에서 같은 저장소 경로를 연결하며 각 학기의 고정 판본은 미확인이다.",
     "classification_reason": "해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
@@ -264,7 +264,7 @@
     "assignment_forms": [
       "problem"
     ],
-    "notes": "학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.",
+    "notes": "확인일에 학기별 Schedule의 PDF와 과제 명세 링크를 대조했다. 여러 학기에서 같은 저장소 경로를 연결하며 각 학기의 고정 판본은 미확인이다.",
     "classification_reason": "해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
@@ -322,7 +322,7 @@
     "assignment_forms": [
       "problem"
     ],
-    "notes": "학기별 Schedule에서 PDF와 과제를 찾을 수 있다. 과제 명세 GitHub 경로는 여러 학기에서 재사용되며 해당 학기의 고정 버전은 미확인이다.",
+    "notes": "확인일에 학기별 Schedule의 PDF와 과제 명세 링크를 대조했다. 여러 학기에서 같은 저장소 경로를 연결하며 각 학기의 고정 판본은 미확인이다.",
     "classification_reason": "해당 학기 강의 PDF의 헤더와 수업 일정이 연결한 과제 명세 README 본문을 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
