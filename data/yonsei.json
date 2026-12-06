@@ -1,0 +1,144 @@
+[
+  {
+    "id": "YONSEI-Y001",
+    "school": "YONSEI",
+    "department": "기계공학부·AI 관련",
+    "course": "MEU5053 Machine Learning and Programming",
+    "provider": "최종은",
+    "term": "2025 봄",
+    "year": 2025,
+    "semester": 1,
+    "source_kind": "교수·수업 공식 페이지",
+    "url": "https://mlcs.yonsei.ac.kr/MLP/",
+    "lecture_links": [
+      {
+        "label": "4주차 SVM 웹 노트",
+        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html",
+        "format": "html"
+      },
+      {
+        "label": "5주차 Gaussian Process 웹 노트",
+        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/nngp.html",
+        "format": "html"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "Project-X 주제 선택·제안 지침",
+        "url": "https://mlcs.yonsei.ac.kr/MLP/#projects",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "수업 페이지가 웹 노트를 PDF에서 AI로 생성한 예시라고 명시한다. 프로젝트의 날짜표는 2025년 봄이다.",
+    "classification_reason": "웹 강의노트 본문과 팀 프로젝트 선택·제안 지침이 공개되어 있다.",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification": "both",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "HTTP 200, HTML 본문 확인"
+      },
+      {
+        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/nngp.html",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "HTTP 200, HTML 본문 확인"
+      },
+      {
+        "url": "https://mlcs.yonsei.ac.kr/MLP/#projects",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "HTTP 200, HTML 본문 확인"
+      }
+    ],
+    "classification_label": "강의·과제 함께",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "YONSEI-Y003",
+    "school": "YONSEI",
+    "department": "전기전자공학부",
+    "course": "Linear Algebra for Electrical and Electronic Systems — 강의 소개",
+    "provider": "송홍엽",
+    "term": "2022 가을",
+    "year": 2022,
+    "semester": 2,
+    "source_kind": "교수·수업 공식 페이지",
+    "url": "https://coding.yonsei.ac.kr/contents/course.html",
+    "lecture_links": [
+      {
+        "label": "EELA 과목 소개·선형대수 개요 PDF",
+        "url": "https://coding.yonsei.ac.kr/contents/src/EELA-00%20introduction%20to%20EELA.pdf",
+        "format": "pdf"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "교수 개설 목록과 2022 가을 소개 자료를 연결했다. 이 PDF에는 연세대 수업 목적 외 사용·타인 공유 제한이 있다. 과목 전체 강의노트나 숙제 본문은 확인하지 않았다.",
+    "classification_reason": "교수의 과목 개설 기록과 선형대수 개요가 포함된 강의 소개 PDF를 확인했다.",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification": "lecture",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://coding.yonsei.ac.kr/contents/src/EELA-00%20introduction%20to%20EELA.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 30쪽 및 첫 페이지 이용 제한 확인"
+      }
+    ],
+    "classification_label": "강의자료만",
+    "redistribution": "restricted_terms"
+  },
+  {
+    "id": "YONSEI-Y002",
+    "school": "YONSEI",
+    "department": "의과대학·AI 응용",
+    "course": "의료 인공지능 입문 — 초청 강의 녹화",
+    "provider": "최윤섭 (영상 게시자)",
+    "term": "2021 가을",
+    "year": 2021,
+    "semester": 2,
+    "source_kind": "강연자 공개 영상",
+    "url": "https://www.youtube.com/watch?v=JkgV9EsKaUY",
+    "lecture_links": [
+      {
+        "label": "의료 AI 개요 강의 영상",
+        "url": "https://www.youtube.com/watch?v=JkgV9EsKaUY",
+        "format": "video"
+      }
+    ],
+    "assignment_links": [],
+    "assignment_forms": [],
+    "notes": "강연자 설명에 따르면 2021년 2학기 연세대 의과대학 대학원 수업의 개요 강의 한 편이다. 재생 전체는 확인하지 않았다.",
+    "classification_reason": "게시자의 수업 설명과 공개 영상 oEmbed를 확인했다.",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": false,
+    "classification": "lecture",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=JkgV9EsKaUY",
+        "checked_date": "2026-12-06",
+        "kind": "video_metadata",
+        "result": "YouTube oEmbed HTTP 200 및 동일 영상 ID 확인"
+      }
+    ],
+    "classification_label": "강의자료만",
+    "redistribution": "permission_unconfirmed"
+  }
+]

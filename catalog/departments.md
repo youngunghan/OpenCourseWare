@@ -1,8 +1,6 @@
 # 학교·학과별
 
-[첫 화면](../README.md) · [최신순 전체](latest.md)
-
-자료의 실제 개설 학과·코드를 우선한다. 관련·다학과 표기는 임의로 단일 학과에 귀속시키지 않았다. 각 묶음 안은 실제 학기 내림차순이다.
+[첫 화면](../README.md) · [최신순](latest.md) · [학과별](departments.md) · [영상·PDF·웹 노트](formats.md)
 
 ## SNU · AI 관련 (1)
 
@@ -355,3 +353,85 @@
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
 | 2023 가을 | POSTECH | CSED539 / AIGS539 Computer Vision — Final project | 과제자료만 | [POSTECH-P029](./postech.md#postech-p029) |
+
+## YONSEI · 기계공학부·AI 관련 (1)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2025 봄 | YONSEI | MEU5053 Machine Learning and Programming | 강의·과제 함께 | [YONSEI-Y001](./yonsei.md#yonsei-y001) |
+
+## YONSEI · 의과대학·AI 응용 (1)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2021 가을 | YONSEI | 의료 인공지능 입문 — 초청 강의 녹화 | 강의자료만 | [YONSEI-Y002](./yonsei.md#yonsei-y002) |
+
+## YONSEI · 전기전자공학부 (1)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2022 가을 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |
+
+## KOREA · 컴퓨터학과 (11)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2026 가을 | KOREA | COSE212 프로그래밍언어 | 강의·과제 함께 | [KOREA-KU001](./korea.md#korea-ku001) |
+| 2026 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU002](./korea.md#korea-ku002) |
+| 2025 가을 | KOREA | COSE212 프로그래밍언어 | 강의·과제 함께 | [KOREA-KU003](./korea.md#korea-ku003) |
+| 2025 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU004](./korea.md#korea-ku004) |
+| 2024 가을 | KOREA | COSE212 프로그래밍언어 | 강의·과제 함께 | [KOREA-KU005](./korea.md#korea-ku005) |
+| 2024 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU006](./korea.md#korea-ku006) |
+| 학기 미상 | KOREA | COSE213 자료구조 | 과제자료만 | [KOREA-KU007](./korea.md#korea-ku007) |
+| 학기 미상 | KOREA | COSE214 알고리즘 | 과제자료만 | [KOREA-KU008](./korea.md#korea-ku008) |
+| 학기 미상 | KOREA | COSE222 컴퓨터구조 | 과제자료만 | [KOREA-KU009](./korea.md#korea-ku009) |
+| 학기 미상 | KOREA | COSE341 운영체제 | 과제자료만 | [KOREA-KU010](./korea.md#korea-ku010) |
+| 학기 미상 | KOREA | COSE474 딥러닝 | 과제자료만 | [KOREA-KU011](./korea.md#korea-ku011) |
+
+## SOGANG · 컴퓨터공학과·관련 교과 (9)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2024 봄 | SOGANG | CSE4188 암호학기초 | 과제자료만 | [SOGANG-SG010](./sogang.md#sogang-sg010) |
+| 2023 봄 | SOGANG | COR1010 기초인공지능프로그래밍 | 과제자료만 | [SOGANG-SG002](./sogang.md#sogang-sg002) |
+| 2023 봄 | SOGANG | CSE4050 프로그래밍언어 | 과제자료만 | [SOGANG-SG007](./sogang.md#sogang-sg007) |
+| 2023 봄 | SOGANG | CSE4100 멀티코어프로그래밍 | 과제자료만 | [SOGANG-SG008](./sogang.md#sogang-sg008) |
+| 2023 봄 | SOGANG | CSE4186 캡스톤디자인 I | 과제자료만 | [SOGANG-SG009](./sogang.md#sogang-sg009) |
+| 2020 가을 | SOGANG | CSE3015 디지털회로개론 | 과제자료만 | [SOGANG-SG004](./sogang.md#sogang-sg004) |
+| 2020 가을 | SOGANG | CSE3016 컴퓨터공학실험 II | 과제자료만 | [SOGANG-SG005](./sogang.md#sogang-sg005) |
+| 2020 가을 | SOGANG | CSE3040 JAVA언어 | 과제자료만 | [SOGANG-SG006](./sogang.md#sogang-sg006) |
+| 2019 봄 | SOGANG | CSE2003 기초공학설계 | 과제자료만 | [SOGANG-SG003](./sogang.md#sogang-sg003) |
+
+## SKKU · 소프트웨어학과·관련 교과 (6)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2025 봄 | SKKU | 프로그래밍언어 | 과제자료만 | [SKKU-SK005](./skku.md#skku-sk005) |
+| 2024 봄 | SKKU | SWE3004 운영체제 | 과제자료만 | [SKKU-SK007](./skku.md#skku-sk007) |
+| 2024 봄 | SKKU | 시스템프로그래밍실습 | 과제자료만 | [SKKU-SK008](./skku.md#skku-sk008) |
+| 2023 가을 | SKKU | 알고리즘개론 | 과제자료만 | [SKKU-SK009](./skku.md#skku-sk009) |
+| 2023 가을 | SKKU | 자바프로그래밍실습 | 과제자료만 | [SKKU-SK011](./skku.md#skku-sk011) |
+| 2023 가을 | SKKU | 컴퓨터구조개론 | 과제자료만 | [SKKU-SK010](./skku.md#skku-sk010) |
+
+## SKKU · 시스템경영공학과 (3)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2026 가을 | SKKU | ESM5120 Learning from Data | 강의·과제 함께 | [SKKU-SK001](./skku.md#skku-sk001) |
+| 학기 미상 | SKKU | ESM3026 응용통계 II | 강의자료만 | [SKKU-SK002](./skku.md#skku-sk002) |
+| 학기 미상 | SKKU | ESM3081 Programming for Data Science | 강의자료만 | [SKKU-SK003](./skku.md#skku-sk003) |
+
+## SKKU · 전기전자·확률 관련 (1)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2025 봄 | SKKU | 확률 및 랜덤프로세스 | 과제자료만 | [SKKU-SK006](./skku.md#skku-sk006) |
+
+## HANYANG · 컴퓨터소프트웨어학부 (4)
+
+| 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
+| --- | --- | --- | --- | --- |
+| 2026 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의·과제 함께 | [HANYANG-H001](./hanyang.md#hanyang-h001) |
+| 2025 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의자료만 | [HANYANG-H002](./hanyang.md#hanyang-h002) |
+| 2023 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의자료만 | [HANYANG-H003](./hanyang.md#hanyang-h003) |
+| 2023 봄 | HANYANG | CSE4020 컴퓨터그래픽스 학생 프로젝트 | 과제자료만 | [HANYANG-H009](./hanyang.md#hanyang-h009) |

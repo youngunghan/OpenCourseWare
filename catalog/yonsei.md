@@ -1,0 +1,65 @@
+# 연세대 공개 강의자료·과제
+
+[첫 화면](../README.md) · [최신순](latest.md) · [영상·PDF·웹 노트](formats.md) · [JSON 정본](../data/yonsei.json)
+
+3개 진입점. 강의·과제 함께 1, 강의자료만 2. 해당 과목의 공개 원출처로 이동합니다. 연도가 확인된 학기부터 내림차순으로 정렬합니다.
+
+<a id="yonsei-y001"></a>
+
+## 2025 봄 · MEU5053 Machine Learning and Programming
+
+**YONSEI-Y001 · 강의·과제 함께** · 기계공학부·AI 관련
+
+교수·수업 공식 페이지 / 제공자 최종은 / 확인일 2026-12-06
+
+[수업·자료 원문](https://mlcs.yonsei.ac.kr/MLP/)
+
+- 강의·실습 (웹 노트) [4주차 SVM 웹 노트](https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html) · [5주차 Gaussian Process 웹 노트](https://mlcs.yonsei.ac.kr/MLP/lectures_web/nngp.html)
+- 과제 [Project-X 주제 선택·제안 지침](https://mlcs.yonsei.ac.kr/MLP/#projects)
+- 과제 형태 프로젝트 수행 지침
+
+웹 강의노트 본문과 팀 프로젝트 선택·제안 지침이 공개되어 있다.
+
+수업 페이지가 웹 노트를 PDF에서 AI로 생성한 예시라고 명시한다. 프로젝트의 날짜표는 2025년 봄이다.
+
+공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+
+<a id="yonsei-y003"></a>
+
+## 2022 가을 · Linear Algebra for Electrical and Electronic Systems — 강의 소개
+
+**YONSEI-Y003 · 강의자료만** · 전기전자공학부
+
+교수·수업 공식 페이지 / 제공자 송홍엽 / 확인일 2026-12-06
+
+[수업·자료 원문](https://coding.yonsei.ac.kr/contents/course.html)
+
+- 강의·실습 (PDF) [EELA 과목 소개·선형대수 개요 PDF](https://coding.yonsei.ac.kr/contents/src/EELA-00%20introduction%20to%20EELA.pdf)
+- 과제 확인된 링크 없음
+- 과제 형태 미확인
+
+교수의 과목 개설 기록과 선형대수 개요가 포함된 강의 소개 PDF를 확인했다.
+
+교수 개설 목록과 2022 가을 소개 자료를 연결했다. 이 PDF에는 연세대 수업 목적 외 사용·타인 공유 제한이 있다. 과목 전체 강의노트나 숙제 본문은 확인하지 않았다.
+
+공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+
+<a id="yonsei-y002"></a>
+
+## 2021 가을 · 의료 인공지능 입문 — 초청 강의 녹화
+
+**YONSEI-Y002 · 강의자료만** · 의과대학·AI 응용
+
+강연자 공개 영상 / 제공자 최윤섭 (영상 게시자) / 확인일 2026-12-06
+
+[수업·자료 원문](https://www.youtube.com/watch?v=JkgV9EsKaUY)
+
+- 강의·실습 (영상) [의료 AI 개요 강의 영상](https://www.youtube.com/watch?v=JkgV9EsKaUY)
+- 과제 확인된 링크 없음
+- 과제 형태 미확인
+
+게시자의 수업 설명과 공개 영상 oEmbed를 확인했다.
+
+강연자 설명에 따르면 2021년 2학기 연세대 의과대학 대학원 수업의 개요 강의 한 편이다. 재생 전체는 확인하지 않았다.
+
+공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.

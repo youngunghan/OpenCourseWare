@@ -1,0 +1,371 @@
+[
+  {
+    "id": "SOGANG-SG010",
+    "school": "SOGANG",
+    "department": "컴퓨터공학과·관련 교과",
+    "course": "CSE4188 암호학기초",
+    "provider": "학생 공개 보관본",
+    "term": "2024 봄",
+    "year": 2024,
+    "semester": 1,
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4188",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "과목별 과제 파일",
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4188",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.",
+    "classification_reason": "학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification": "assignment",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4188",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "GitHub API: 실제 항목 6개"
+      }
+    ],
+    "classification_label": "과제자료만",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "SOGANG-SG002",
+    "school": "SOGANG",
+    "department": "컴퓨터공학과·관련 교과",
+    "course": "COR1010 기초인공지능프로그래밍",
+    "provider": "학생 공개 보관본",
+    "term": "2023 봄",
+    "year": 2023,
+    "semester": 1,
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/RangHo/sogang-courses/tree/main/COR1010",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "과목별 과제 파일",
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/COR1010",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.",
+    "classification_reason": "학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification": "assignment",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/COR1010",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "GitHub API: 실제 항목 60개"
+      }
+    ],
+    "classification_label": "과제자료만",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "SOGANG-SG007",
+    "school": "SOGANG",
+    "department": "컴퓨터공학과·관련 교과",
+    "course": "CSE4050 프로그래밍언어",
+    "provider": "학생 공개 보관본",
+    "term": "2023 봄",
+    "year": 2023,
+    "semester": 1,
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4050",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "과목별 과제 파일",
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4050",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.",
+    "classification_reason": "학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification": "assignment",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4050",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "GitHub API: 실제 항목 6개"
+      }
+    ],
+    "classification_label": "과제자료만",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "SOGANG-SG008",
+    "school": "SOGANG",
+    "department": "컴퓨터공학과·관련 교과",
+    "course": "CSE4100 멀티코어프로그래밍",
+    "provider": "학생 공개 보관본",
+    "term": "2023 봄",
+    "year": 2023,
+    "semester": 1,
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4100",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "과목별 과제 파일",
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4100",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.",
+    "classification_reason": "학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification": "assignment",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4100",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "GitHub API: 실제 항목 4개"
+      }
+    ],
+    "classification_label": "과제자료만",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "SOGANG-SG009",
+    "school": "SOGANG",
+    "department": "컴퓨터공학과·관련 교과",
+    "course": "CSE4186 캡스톤디자인 I",
+    "provider": "학생 공개 보관본",
+    "term": "2023 봄",
+    "year": 2023,
+    "semester": 1,
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4186",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "과목별 과제 파일",
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4186",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.",
+    "classification_reason": "학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification": "assignment",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE4186",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "GitHub API: 실제 항목 5개"
+      }
+    ],
+    "classification_label": "과제자료만",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "SOGANG-SG004",
+    "school": "SOGANG",
+    "department": "컴퓨터공학과·관련 교과",
+    "course": "CSE3015 디지털회로개론",
+    "provider": "학생 공개 보관본",
+    "term": "2020 가을",
+    "year": 2020,
+    "semester": 2,
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE3015",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "과목별 과제 파일",
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE3015",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.",
+    "classification_reason": "학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification": "assignment",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE3015",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "GitHub API: 실제 항목 11개"
+      }
+    ],
+    "classification_label": "과제자료만",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "SOGANG-SG005",
+    "school": "SOGANG",
+    "department": "컴퓨터공학과·관련 교과",
+    "course": "CSE3016 컴퓨터공학실험 II",
+    "provider": "학생 공개 보관본",
+    "term": "2020 가을",
+    "year": 2020,
+    "semester": 2,
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE3016",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "과목별 과제 파일",
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE3016",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.",
+    "classification_reason": "학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification": "assignment",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE3016",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "GitHub API: 실제 항목 15개"
+      }
+    ],
+    "classification_label": "과제자료만",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "SOGANG-SG006",
+    "school": "SOGANG",
+    "department": "컴퓨터공학과·관련 교과",
+    "course": "CSE3040 JAVA언어",
+    "provider": "학생 공개 보관본",
+    "term": "2020 가을",
+    "year": 2020,
+    "semester": 2,
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE3040",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "과목별 과제 파일",
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE3040",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.",
+    "classification_reason": "학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification": "assignment",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE3040",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "GitHub API: 실제 항목 7개"
+      }
+    ],
+    "classification_label": "과제자료만",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "SOGANG-SG003",
+    "school": "SOGANG",
+    "department": "컴퓨터공학과·관련 교과",
+    "course": "CSE2003 기초공학설계",
+    "provider": "학생 공개 보관본",
+    "term": "2019 봄",
+    "year": 2019,
+    "semester": 1,
+    "source_kind": "학생 공개 보관본",
+    "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE2003",
+    "lecture_links": [],
+    "assignment_links": [
+      {
+        "label": "과목별 과제 파일",
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE2003",
+        "format": "code"
+      }
+    ],
+    "assignment_forms": [
+      "student"
+    ],
+    "notes": "과목 및 학기는 보관본 README 기준이다. 저장소의 GPL 표시를 다른 저작자의 수업 자료에 확대 적용하지 않았다. 폴더별 파일은 문제·풀이·실습·보고서가 섞일 수 있다.",
+    "classification_reason": "학생 보관본 README가 과목·학기를 명시하며 해당 과목 폴더에서 과제 관련 파일을 제공한다.",
+    "lecture_confirmed": false,
+    "assignment_material_confirmed": true,
+    "classification": "assignment",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://github.com/RangHo/sogang-courses/tree/main/CSE2003",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "GitHub API: 실제 항목 24개"
+      }
+    ],
+    "classification_label": "과제자료만",
+    "redistribution": "permission_unconfirmed"
+  }
+]

@@ -1,30 +1,35 @@
 # OpenCourseWare
 
-서울대·KAIST·POSTECH의 공개 강의자료와 과제를 찾고, 원하는 수업을 스스로 공부할 수 있도록 정리하는 독립 아카이브입니다. 현재 **서울대 124 · KAIST 56 · POSTECH 37, 총 217개 자료 진입점**을 정리했습니다. 이후 해외 대학으로 확장할 계획입니다.
+국내 8개 대학의 공개 강의자료와 과제를 학기·학과·자료 형식별로 정리한 독립 아카이브입니다. **254개 자료 진입점**을 정리했습니다.
 
 Scott H. Young의 [MIT Challenge](https://www.scotthyoung.com/blog/myprojects/mit-challenge-2/)에서 자기주도 학습의 아이디어를 얻었습니다. MIT OpenCourseWare 또는 각 대학이 운영하거나 인증한 프로젝트는 아닙니다. 이름의 OpenCourseWare는 공개 교육자료를 모은다는 뜻이며 원문의 재배포 허가를 뜻하지 않습니다. 재배포 허용 범위를 확인한 원본 파일과 출처·확인 기록을 함께 관리합니다. 원본별 이용 조건과 저작자 고지를 유지합니다.
 
-확인 기준일: **2026-11-04**. 서울대 최초 조사일은 2026-11-03입니다. 실제 수업 학기를 기준으로 최신순 정렬하며 미상·혼합 자료는 뒤로 둡니다. 검색되지 않는 공개 자료는 더 있을 수 있습니다.
+최근 확장일 **2026-12-06**. 확인일은 각 항목을 따릅니다. 실제 수업 학기를 기준으로 최신순 정렬하며 미상·혼합 자료는 뒤로 둡니다. 검색되지 않는 공개 자료는 더 있을 수 있습니다.
 
 [2026-11-06 재검토](reference/recheck-2026-11-06.md): 541개 원본의 무결성을 재확인했으며, KAIST CS479(2025 봄) 원본 연결과 서울대 자료구조의 접근 상태 표시에 정정할 사항을 기록했습니다. 원출처 3개의 최신 변경과 추가 소스 저장소 8개도 정리했습니다.
 
 | 학교 | 강의·과제 함께 | 강의만 | 과제만 | 혼합 | 안내·미확인 | 합계 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 서울대 | 24 | 51 | 42 | 3 | 4 | 124 |
-| KAIST | 23 | 20 | 8 | 3 | 2 | 56 |
-| POSTECH | 3 | 12 | 18 | 1 | 3 | 37 |
-| 합계 | 50 | 83 | 68 | 7 | 9 | 217 |
+| [서울대](catalog/snu.md) | 24 | 51 | 42 | 3 | 4 | 124 |
+| [KAIST](catalog/kaist.md) | 23 | 20 | 8 | 3 | 2 | 56 |
+| [POSTECH](catalog/postech.md) | 3 | 12 | 18 | 1 | 3 | 37 |
+| [연세대](catalog/yonsei.md) | 1 | 2 | 0 | 0 | 0 | 3 |
+| [고려대](catalog/korea.md) | 6 | 0 | 5 | 0 | 0 | 11 |
+| [서강대](catalog/sogang.md) | 0 | 0 | 9 | 0 | 0 | 9 |
+| [성균관대](catalog/skku.md) | 1 | 2 | 7 | 0 | 0 | 10 |
+| [한양대](catalog/hanyang.md) | 1 | 2 | 1 | 0 | 0 | 4 |
+| 합계 | 59 | 89 | 90 | 7 | 9 | 254 |
 
 ## 실제 원본 파일
 
 **541개 파일 · 206.7MB**를 실제 보관했습니다. PDF 75개(CompSec 강의73개·확산모델 요약2개), 노트북2개, 과제·프로젝트 코드, 학생 보고서의 LaTeX 원문과 Software Foundations 교재2권의 전체 원본 압축파일·읽기용 Coq 소스를 포함합니다. LICENSE/README·원저작자 고지·라이선스 선언도 파일 수에 포함하며 강의·문제 수와 구분합니다.
 
 - [실제 원본 폴더](materials/README.md)
-- [전체217개 항목의 보관·미보관 상태](catalog/originals.md)
+- [전체 254개 항목의 보관·미보관 상태](catalog/originals.md)
 - [파일별 출처·조건·해시](reference/original-files.json) · [제외 파일·해시·사유](reference/original-excluded-files.json)
 - [원저작자·라이선스 고지](reference/third-party-notices.md) · [보관 기준](reference/originals-policy.md) · [수집·검수 범위](reference/original-intake.md)
 
-**13개 카탈로그 항목에 일부 원본이 있고 204개는 미보관 또는 학기 원본 미확인**입니다. 서울대5·KAIST3·POSTECH5에 일부 원본이 있습니다. KAIST-K004(2025 봄)는 보관한 소스가 2026 봄판 현재 스냅샷이어서 학기 원본 미확인으로 분리했고 관련 현재 자료로만 연결합니다. 출처 메타데이터37개 중33개에 원본이 있고 4개는 원본0개의 조사 기록입니다. 학생 라이선스로 교수 제공 뼈대·문제·테스트의 권리를 대신하지 않았습니다. 공식 과제와 학생 보고서 원문을 구분하며 공식 정답·실행 가능성·학기 전체 완비는 검증하지 않았습니다.
+**13개 카탈로그 항목에 일부 원본이 있고 241개는 미보관 또는 학기 원본 미확인**입니다. 서울대5·KAIST3·POSTECH5에 일부 원본이 있습니다. KAIST-K004(2025 봄)는 보관한 소스가 2026 봄판 현재 스냅샷이어서 학기 원본 미확인으로 분리했고 관련 현재 자료로만 연결합니다. 출처 메타데이터37개 중33개에 원본이 있고 4개는 원본0개의 조사 기록입니다. 학생 라이선스로 교수 제공 뼈대·문제·테스트의 권리를 대신하지 않았습니다. 공식 과제와 학생 보고서 원문을 구분하며 공식 정답·실행 가능성·학기 전체 완비는 검증하지 않았습니다.
 
 SAPA 하위19파일은 MIT 고지와 README의 **학술 목적용 제한**을 함께 기록했습니다. 현재 아카이브는 학술 학습용으로 해당 재배포 권한을 이용하며 후속 이용도 그 조건을 확인해야 합니다. 그중 CARAFE 수정 기원이 있는7파일은 공식 패키지의 MIT 선언 원문도 연결했습니다. 다른 코드의 Apache·BSD·MIT·CC 등 조건과 원저작자 고지도 보존했습니다.
 
@@ -32,10 +37,14 @@ Software Foundations는 세 서울대 수업이 연결한 **2026-08 현재 교�
 
 ## 자료 찾기
 
-- 학교별: [서울대](catalog/snu.md) · [KAIST](catalog/kaist.md) · [POSTECH](catalog/postech.md)
+- [영상·PDF·웹 노트와 과제 형식별 보기](catalog/formats.md)
+- [POSTECH 데이터공학 2025 가을 · 1~19강 PDF](catalog/postech.md#postech-p004)
+- [5개 대학 확장 근거](reference/expansion-2026-12-06.md)
+
+- 학교별 [서울대](catalog/snu.md) · [KAIST](catalog/kaist.md) · [POSTECH](catalog/postech.md) · [연세대](catalog/yonsei.md) · [고려대](catalog/korea.md) · [서강대](catalog/sogang.md) · [성균관대](catalog/skku.md) · [한양대](catalog/hanyang.md)
 - 종류별: [강의·과제 함께](catalog/both.md) · [강의만](catalog/lectures.md) · [과제만](catalog/assignments.md) · [여러 학기 혼합](catalog/mixed.md) · [안내·미확인](catalog/unconfirmed.md)
 - 순서·분야별: [전체 최신순](catalog/latest.md) · [학교·학과별](catalog/departments.md)
-- JSON 정본: [SNU](data/snu.json) · [KAIST](data/kaist.json) · [POSTECH](data/postech.json)
+- JSON 정본 [SNU](data/snu.json) · [KAIST](data/kaist.json) · [POSTECH](data/postech.json) · [YONSEI](data/yonsei.json) · [KOREA](data/korea.json) · [SOGANG](data/sogang.json) · [SKKU](data/skku.json) · [HANYANG](data/hanyang.json)
 - 조사 기록: [서울대](reference/snu-provenance.md) · [KAIST](reference/kaist-research.md) · [POSTECH](reference/postech-research.md) · [기존 두 학교 재검토](reference/recheck-2026-11-04.md)
 - 관리: [분류·필드 설명](reference/methodology.md) · [추가·갱신 방법](CONTRIBUTING.md)
 

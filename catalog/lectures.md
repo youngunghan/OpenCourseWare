@@ -1,8 +1,8 @@
 # 강의자료만
 
-[첫 화면](../README.md) · [학과별](departments.md) · [최신순 전체](latest.md)
+[첫 화면](../README.md) · [최신순](latest.md) · [학과별](departments.md) · [영상·PDF·웹 노트](formats.md)
 
-83개 진입점. 강의노트·슬라이드·녹화·실습 자료 측만 확인했다. 과제 미확인은 과제가 없다는 뜻이 아니다.
+89개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | 2025 가을 | SNU | 딥러닝의 통계적 이해 | 강의자료만 | [SNU-C025](./snu.md#snu-c025) |
 | 2025 가을 | SNU | 프로그래밍언어 이론 특강 | 강의자료만 | [SNU-C022](./snu.md#snu-c022) |
 | 2025 가을 | SNU | 확률론 2 | 강의자료만 | [SNU-C024](./snu.md#snu-c024) |
+| 2025 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의자료만 | [HANYANG-H002](./hanyang.md#hanyang-h002) |
 | 2025 봄 | KAIST | CS20200/CS220 Programming Principles | 강의자료만 | [KAIST-K020](./kaist.md#kaist-k020) |
 | 2025 봄 | POSTECH | CSED415 Computer Security | 강의자료만 | [POSTECH-P006](./postech.md#postech-p006) |
 | 2025 봄 | SNU | 대수학 3 | 강의자료만 | [SNU-C026](./snu.md#snu-c026) |
@@ -44,10 +45,13 @@
 | 2023 가을 | POSTECH | IMEN891I Mathematics for Data Science | 강의자료만 | [POSTECH-P008](./postech.md#postech-p008) |
 | 2023 가을 | SNU | 인공지능을 위한 이론과 모델링 | 강의자료만 | [SNU-C052](./snu.md#snu-c052) |
 | 2023 가을 | SNU | 통계이론세미나 — 위상구조의 통계적 추정 | 강의자료만 | [SNU-C056](./snu.md#snu-c056) |
+| 2023 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의자료만 | [HANYANG-H003](./hanyang.md#hanyang-h003) |
 | 2023 봄 | KAIST | IE631 Integer Programming | 강의자료만 | [KAIST-K013](./kaist.md#kaist-k013) |
 | 2023 봄 | SNU | 통계계산 | 강의자료만 | [SNU-C057](./snu.md#snu-c057) |
 | 2022 가을 | SNU | 인공신경망 | 강의자료만 | [SNU-C058](./snu.md#snu-c058) |
+| 2022 가을 | YONSEI | Linear Algebra for Electrical and Electronic Systems — 강의 소개 | 강의자료만 | [YONSEI-Y003](./yonsei.md#yonsei-y003) |
 | 2021 가을 | KAIST | CS300 Introduction to Algorithms | 강의자료만 | [KAIST-K029](./kaist.md#kaist-k029) |
+| 2021 가을 | YONSEI | 의료 인공지능 입문 — 초청 강의 녹화 | 강의자료만 | [YONSEI-Y002](./yonsei.md#yonsei-y002) |
 | 2020 봄 | SNU | 통계이론 1 | 강의자료만 | [SNU-C075](./snu.md#snu-c075) |
 | 2019 가을 | SNU | 비모수함수추정론특강 — 비모수구조모형 | 강의자료만 | [SNU-C077](./snu.md#snu-c077) |
 | 2015 가을 | SNU | 다변수복소함수론 | 강의자료만 | [SNU-C086](./snu.md#snu-c086) |
@@ -67,6 +71,8 @@
 | 학기 미상 | POSTECH | IMEN891E Bayesian Statistics for Data Analysis | 강의자료만 | [POSTECH-P009](./postech.md#postech-p009) |
 | 학기 미상 | POSTECH | IMEN891F Statistical Methods with Sparsity | 강의자료만 | [POSTECH-P011](./postech.md#postech-p011) |
 | 학기 미상 · 2021년판 | POSTECH | Lecture Notes on Calculus at POSTECH | 강의자료만 | [POSTECH-P014](./postech.md#postech-p014) |
+| 학기 미상 | SKKU | ESM3026 응용통계 II | 강의자료만 | [SKKU-SK002](./skku.md#skku-sk002) |
+| 학기 미상 | SKKU | ESM3081 Programming for Data Science | 강의자료만 | [SKKU-SK003](./skku.md#skku-sk003) |
 | 영상 학기 미확인 | SNU | Xpress 최적화 소프트웨어 실습 | 강의자료만 | [SNU-C101](./snu.md#snu-c101) |
 | 영상 학기 미확인 | SNU | 강화학습 입문 | 강의자료만 | [SNU-C103](./snu.md#snu-c103) |
 | 학기 미확인 | SNU | 고급통계적방법론 | 강의자료만 | [SNU-C114](./snu.md#snu-c114) |

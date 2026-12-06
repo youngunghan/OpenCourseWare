@@ -132,19 +132,38 @@
 
 **POSTECH-P004 · 강의·과제 함께** · 산업경영공학과
 
-출처 유형: 교수·연구실 공식 수업 페이지 / 제공자: Sangwoo Mo · MOAI Lab / 확인일: 2026-11-04
+교수·연구실 공식 수업 페이지 / 제공자 Sangwoo Mo · MOAI Lab / 확인일 2026-12-06
 
 [수업·자료 원문](https://moai.postech.ac.kr/teaching/25f-data-engineering/)
 
-- 강의·실습: [PDF 표본 1](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/1_overview-logistics.pdf) · [PDF 표본 2](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/2_data-collection.pdf) · [공개 전체 강의 일정·슬라이드](https://moai.postech.ac.kr/teaching/25f-data-engineering/schedule/)
-- 과제: [프로젝트 수행·발표·평가 지침](https://moai.postech.ac.kr/teaching/25f-data-engineering/project/)
-- 과제 형태: 프로젝트 수행 지침
+- 강의·실습 (자료 목록 · PDF) [Schedule → Slides](https://moai.postech.ac.kr/teaching/25f-data-engineering/schedule/)<br>
+  [1강 Overview & Logistics](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/1_overview-logistics.pdf)<br>
+  [2강 Data Collection](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/2_data-collection.pdf)<br>
+  [3강 Data Exploration](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/3_data-exploration.pdf)<br>
+  [4강 Pre-processing I: Cleaning & Integration](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/4_pre-processing-i-cleaning-integration.pdf)<br>
+  [5강 Pre-processing II: Transformation](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/5_pre-processing-ii-transformation.pdf)<br>
+  [6강 Pre-processing III: Reduction](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/6_pre-processing-iii-reduction.pdf)<br>
+  [7강 SQL I: Basics](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/7_sql-i-basics.pdf)<br>
+  [8강 SQL II: Joins & Multisets](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/8_sql-ii-joins-multisets.pdf)<br>
+  [9강 SQL III: Subqueries & Aggregations](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/9_sql-iii-subqueries-aggregations.pdf)<br>
+  [10강 NoSQL I: Landscape](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/10_nosql-i-landscape.pdf)<br>
+  [11강 NoSQL II: MongoDB](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/11_nosql-ii-mongodb.pdf)<br>
+  [12강 Big Data I: MapReduce](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/12_big-data-i-mapreduce.pdf)<br>
+  [13강 Big Data II: Spark](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/13_big-data-ii-spark.pdf)<br>
+  [14강 Big Data III: BigQuery & Airflow](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/14_big-data-iii-bigquery-airflow.pdf)<br>
+  [15강 Big Data IV: Streaming](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/15_big-data-iv-streaming.pdf)<br>
+  [16강 ML Systems](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/16_ml-systems.pdf)<br>
+  [17강 LLM Systems I: Basics](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/17_llm-systems-i-basics.pdf)<br>
+  [18강 LLM Systems II: RAG](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/18_llm-systems-ii-rag.pdf)<br>
+  [19강 LLM Systems III: Agents](https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/19_llm-systems-iii-agents.pdf)
+- 과제 [프로젝트 수행·발표·평가 지침](https://moai.postech.ac.kr/teaching/25f-data-engineering/project/)
+- 과제 형태 프로젝트 수행 지침
 
-판정: 해당 학기 강의 PDF 앞부분·구조와 프로젝트 페이지의 팀 규모, 수행 목표, 발표 일정, 평가 기준 본문을 확인했다.
+1~19강 PDF 응답과 팀 프로젝트의 수행·발표·평가 지침을 확인했다.
 
-비고: 과제 측은 개별 HW 문제집이 아닌 팀 프로젝트 지침이다. 학생 이름·발표 파일을 복사하지 않았다. 2026 가을 페이지가 링크하는 2025 기출 시험을 2026 과제로 세지 않았다.
+상단 Schedule을 열고 Slides 열의 PDF를 누른다. 공개 영상은 확인되지 않았다. 과제는 팀 프로젝트 지침이다.
 
-접근 범위: 익명 공개 접근. 선택한 파일·본문 표본만 확인했으며 전체 파일·영상 재생·제출 코드 실행은 검증하지 않음. 전체 학기 완비: 미검증.
+공개 Schedule의 1~19강 링크에서 PDF 응답을 확인했다.
 
 <a id="postech-p006"></a>
 

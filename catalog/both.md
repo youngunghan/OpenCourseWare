@@ -1,19 +1,23 @@
 # 강의·과제 함께
 
-[첫 화면](../README.md) · [학과별](departments.md) · [최신순 전체](latest.md)
+[첫 화면](../README.md) · [최신순](latest.md) · [학과별](departments.md) · [영상·PDF·웹 노트](formats.md)
 
-50개 진입점. 일부 강의와 일부 과제 자료가 함께 확인된 항목이다. 문제/뼈대, 프로젝트 지침, 해설만 있는 경우를 각 상세에서 구분한다. 전체 학기 자료 완비 목록이 아니다.
+59개 진입점. 과제 유형과 자료별 확인 수준은 상세 항목에서 볼 수 있습니다.
 
 | 학기 | 학교 | 과목·자료 묶음 | 분류 | 상세 |
 | --- | --- | --- | --- | --- |
 | 2026 가을 | KAIST | AIC313/CS378 생성모델 입문 | 강의·과제 함께 | [KAIST-K001](./kaist.md#kaist-k001) |
 | 2026 가을 | KAIST | CS20002 문제해결기법 | 강의·과제 함께 | [KAIST-K024](./kaist.md#kaist-k024) |
+| 2026 가을 | KOREA | COSE212 프로그래밍언어 | 강의·과제 함께 | [KOREA-KU001](./korea.md#korea-ku001) |
 | 2026 가을 | POSTECH | IMEN891K / IDSC501 / AXGS-501 Data Engineering | 강의·과제 함께 | [POSTECH-P002](./postech.md#postech-p002) |
+| 2026 가을 | SKKU | ESM5120 Learning from Data | 강의·과제 함께 | [SKKU-SK001](./skku.md#skku-sk001) |
 | 2026 가을 | SNU | 소프트웨어 엄밀 검증 | 강의·과제 함께 | [SNU-C003](./snu.md#snu-c003) |
 | 2026 가을 | SNU | 프로그래밍원리 | 강의·과제 함께 | [SNU-C006](./snu.md#snu-c006) |
 | 2026 가을 | SNU | 프로그램분석 | 강의·과제 함께 | [SNU-C007](./snu.md#snu-c007) |
+| 2026 봄 | HANYANG | CSE4020 컴퓨터그래픽스 | 강의·과제 함께 | [HANYANG-H001](./hanyang.md#hanyang-h001) |
 | 2026 봄 | KAIST | CS20200/CS220 Programming Principles | 강의·과제 함께 | [KAIST-K015](./kaist.md#kaist-k015) |
 | 2026 봄 | KAIST | CS479 Machine Learning for 3D Data | 강의·과제 함께 | [KAIST-K002](./kaist.md#kaist-k002) |
+| 2026 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU002](./korea.md#korea-ku002) |
 | 2026 봄 | POSTECH | IMEN574 / IDSC574 Programming for AX | 강의·과제 함께 | [POSTECH-P003](./postech.md#postech-p003) |
 | 2026 봄 | SNU | 소프트웨어 개발의 원리와 실습 | 강의·과제 함께 | [SNU-C011](./snu.md#snu-c011) |
 | 2026 봄 | SNU | 최적화의 수학적 이론 및 계산 | 강의·과제 함께 | [SNU-C009](./snu.md#snu-c009) |
@@ -21,17 +25,22 @@
 | 2026 봄 | SNU | 통계계산 | 강의·과제 함께 | [SNU-C018](./snu.md#snu-c018) |
 | 2026 봄 | SNU | 프로그래밍언어 | 강의·과제 함께 | [SNU-C014](./snu.md#snu-c014) |
 | 2025 가을 | KAIST | CS492(C) Diffusion and Flow Models | 강의·과제 함께 | [KAIST-K003](./kaist.md#kaist-k003) |
+| 2025 가을 | KOREA | COSE212 프로그래밍언어 | 강의·과제 함께 | [KOREA-KU003](./korea.md#korea-ku003) |
 | 2025 가을 | POSTECH | IMEN891K / IDSC501 Data Engineering | 강의·과제 함께 | [POSTECH-P004](./postech.md#postech-p004) |
 | 2025 가을 | SNU | 소프트웨어 엄밀 검증 | 강의·과제 함께 | [SNU-C021](./snu.md#snu-c021) |
 | 2025 가을 | SNU | 수학적 알고리즘 2 — 알고리즘·최적화 설계와 분석 | 강의·과제 함께 | [SNU-C020](./snu.md#snu-c020) |
 | 2025 가을 | SNU | 프로그래밍원리 | 강의·과제 함께 | [SNU-C023](./snu.md#snu-c023) |
 | 2025 봄 | KAIST | CS479 Machine Learning for 3D Data | 강의·과제 함께 | [KAIST-K004](./kaist.md#kaist-k004) |
+| 2025 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU004](./korea.md#korea-ku004) |
+| 2025 봄 | YONSEI | MEU5053 Machine Learning and Programming | 강의·과제 함께 | [YONSEI-Y001](./yonsei.md#yonsei-y001) |
 | 2024 가을 | KAIST | CS492(D) Diffusion Models and Their Applications | 강의·과제 함께 | [KAIST-K005](./kaist.md#kaist-k005) |
 | 2024 가을 | KAIST | EE309 Advanced Programming Techniques for EE | 강의·과제 함께 | [KAIST-K025](./kaist.md#kaist-k025) |
 | 2024 가을 | KAIST | IE539 Convex Optimization | 강의·과제 함께 | [KAIST-K010](./kaist.md#kaist-k010) |
+| 2024 가을 | KOREA | COSE212 프로그래밍언어 | 강의·과제 함께 | [KOREA-KU005](./korea.md#korea-ku005) |
 | 2024 가을 | SNU | 자료구조 | 강의·과제 함께 | [SNU-C034](./snu.md#snu-c034) |
 | 2024 봄 | KAIST | CS580 Computer Graphics | 강의·과제 함께 | [KAIST-K006](./kaist.md#kaist-k006) |
 | 2024 봄 (표기 충돌) | KAIST | DS801 Advanced Optimization for Data Science | 강의·과제 함께 | [KAIST-K014](./kaist.md#kaist-k014) |
+| 2024 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU006](./korea.md#korea-ku006) |
 | 2024 봄 | SNU | 생성AI와 기초모델 | 강의·과제 함께 | [SNU-C040](./snu.md#snu-c040) |
 | 2024 봄 | SNU | 소프트웨어 개발의 원리와 실습 | 강의·과제 함께 | [SNU-C045](./snu.md#snu-c045) |
 | 2024 봄 | SNU | 수학적 기계학습이론 | 강의·과제 함께 | [SNU-C041](./snu.md#snu-c041) |

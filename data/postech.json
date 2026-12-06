@@ -334,16 +334,104 @@
     "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/",
     "lecture_links": [
       {
-        "label": "PDF 표본 1",
-        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/1_overview-logistics.pdf"
+        "label": "Schedule → Slides",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/schedule/",
+        "format": "index"
       },
       {
-        "label": "PDF 표본 2",
-        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/2_data-collection.pdf"
+        "label": "1강 Overview & Logistics",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/1_overview-logistics.pdf",
+        "format": "pdf"
       },
       {
-        "label": "공개 전체 강의 일정·슬라이드",
-        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/schedule/"
+        "label": "2강 Data Collection",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/2_data-collection.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "3강 Data Exploration",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/3_data-exploration.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "4강 Pre-processing I: Cleaning & Integration",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/4_pre-processing-i-cleaning-integration.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "5강 Pre-processing II: Transformation",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/5_pre-processing-ii-transformation.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "6강 Pre-processing III: Reduction",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/6_pre-processing-iii-reduction.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "7강 SQL I: Basics",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/7_sql-i-basics.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "8강 SQL II: Joins & Multisets",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/8_sql-ii-joins-multisets.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "9강 SQL III: Subqueries & Aggregations",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/9_sql-iii-subqueries-aggregations.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "10강 NoSQL I: Landscape",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/10_nosql-i-landscape.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "11강 NoSQL II: MongoDB",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/11_nosql-ii-mongodb.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "12강 Big Data I: MapReduce",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/12_big-data-i-mapreduce.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "13강 Big Data II: Spark",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/13_big-data-ii-spark.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "14강 Big Data III: BigQuery & Airflow",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/14_big-data-iii-bigquery-airflow.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "15강 Big Data IV: Streaming",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/15_big-data-iv-streaming.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "16강 ML Systems",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/16_ml-systems.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "17강 LLM Systems I: Basics",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/17_llm-systems-i-basics.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "18강 LLM Systems II: RAG",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/18_llm-systems-ii-rag.pdf",
+        "format": "pdf"
+      },
+      {
+        "label": "19강 LLM Systems III: Agents",
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/19_llm-systems-iii-agents.pdf",
+        "format": "pdf"
       }
     ],
     "assignment_links": [
@@ -358,10 +446,10 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "full_semester_verified": false,
-    "checked_date": "2026-11-04",
-    "access_state": "익명 공개 접근. 선택한 파일·본문 표본만 확인했으며 전체 파일·영상 재생·제출 코드 실행은 검증하지 않음.",
-    "notes": "과제 측은 개별 HW 문제집이 아닌 팀 프로젝트 지침이다. 학생 이름·발표 파일을 복사하지 않았다. 2026 가을 페이지가 링크하는 2025 기출 시험을 2026 과제로 세지 않았다.",
-    "classification_reason": "해당 학기 강의 PDF 앞부분·구조와 프로젝트 페이지의 팀 규모, 수행 목표, 발표 일정, 평가 기준 본문을 확인했다.",
+    "checked_date": "2026-12-06",
+    "access_state": "공개 Schedule의 1~19강 링크에서 PDF 응답을 확인했다.",
+    "notes": "상단 Schedule을 열고 Slides 열의 PDF를 누른다. 공개 영상은 확인되지 않았다. 과제는 팀 프로젝트 지침이다.",
+    "classification_reason": "1~19강 PDF 응답과 팀 프로젝트의 수행·발표·평가 지침을 확인했다.",
     "evidence": [
       {
         "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/",
@@ -386,6 +474,120 @@
         "checked_date": "2026-11-04",
         "kind": "project_brief",
         "result": "공개 HTML에서 실제 수행 목표·팀 구성·발표·평가 기준 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/1_overview-logistics.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/2_data-collection.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/3_data-exploration.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/4_pre-processing-i-cleaning-integration.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/5_pre-processing-ii-transformation.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/6_pre-processing-iii-reduction.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/7_sql-i-basics.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/8_sql-ii-joins-multisets.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/9_sql-iii-subqueries-aggregations.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/10_nosql-i-landscape.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/11_nosql-ii-mongodb.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/12_big-data-i-mapreduce.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/13_big-data-ii-spark.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/14_big-data-iii-bigquery-airflow.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/15_big-data-iv-streaming.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/16_ml-systems.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/17_llm-systems-i-basics.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/18_llm-systems-ii-rag.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
+      },
+      {
+        "url": "https://moai.postech.ac.kr/teaching/25f-data-engineering/slides/19_llm-systems-iii-agents.pdf",
+        "checked_date": "2026-12-06",
+        "kind": "file_sample",
+        "result": "HTTP 200, PDF 헤더 확인"
       }
     ]
   },
