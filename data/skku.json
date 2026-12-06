@@ -18,7 +18,7 @@
       },
       {
         "label": "Machine Learning Basics PDF",
-        "url": "https://www.dropbox.com/s/kbxzl7b0kfqk57k/1.%20Machine%20Learning%20Basics.pdf?dl=0",
+        "url": "https://www.dropbox.com/s/kbxzl7b0kfqk57k/1.%20Machine%20Learning%20Basics.pdf?dl=1",
         "format": "pdf"
       }
     ],
@@ -42,10 +42,10 @@
     "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
     "evidence": [
       {
-        "url": "https://www.dropbox.com/s/kbxzl7b0kfqk57k/1.%20Machine%20Learning%20Basics.pdf?dl=0",
+        "url": "https://www.dropbox.com/s/kbxzl7b0kfqk57k/1.%20Machine%20Learning%20Basics.pdf?dl=1",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       },
       {
         "url": "https://sites.google.com/view/skkudm/courses/2026f_esm5120",
@@ -363,7 +363,7 @@
       },
       {
         "label": "강의노트 PDF 표본",
-        "url": "https://www.dropbox.com/s/dcw5uwo3ilgnje4/1.%20Estimation%20-%20Part%201.pdf?dl=0",
+        "url": "https://www.dropbox.com/s/dcw5uwo3ilgnje4/1.%20Estimation%20-%20Part%201.pdf?dl=1",
         "format": "pdf"
       }
     ],
@@ -379,10 +379,10 @@
     "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
     "evidence": [
       {
-        "url": "https://www.dropbox.com/s/dcw5uwo3ilgnje4/1.%20Estimation%20-%20Part%201.pdf?dl=0",
+        "url": "https://www.dropbox.com/s/dcw5uwo3ilgnje4/1.%20Estimation%20-%20Part%201.pdf?dl=1",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       }
     ],
     "classification_label": "강의자료만",
@@ -407,7 +407,7 @@
       },
       {
         "label": "강의노트 PDF 표본",
-        "url": "https://www.dropbox.com/s/0deudblpwezedai/1.%20Supervised_Learning_1_Basics.pdf?dl=0",
+        "url": "https://www.dropbox.com/s/0deudblpwezedai/1.%20Supervised_Learning_1_Basics.pdf?dl=1",
         "format": "pdf"
       }
     ],
@@ -423,10 +423,10 @@
     "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
     "evidence": [
       {
-        "url": "https://www.dropbox.com/s/0deudblpwezedai/1.%20Supervised_Learning_1_Basics.pdf?dl=0",
+        "url": "https://www.dropbox.com/s/0deudblpwezedai/1.%20Supervised_Learning_1_Basics.pdf?dl=1",
         "checked_date": "2026-12-06",
         "kind": "material_sample",
-        "result": "HTTP 200, PDF 헤더"
+        "result": "HTTP 200, PDF 헤더 확인"
       }
     ],
     "classification_label": "강의자료만",

@@ -14,7 +14,7 @@
 
 [수업·자료 원문](https://sites.google.com/view/skkudm/courses/2026f_esm5120)
 
-- 강의·실습 (자료 목록 · PDF) [Lecture Notes 섹션](https://sites.google.com/view/skkudm/courses/2026f_esm5120) · [Machine Learning Basics PDF](https://www.dropbox.com/s/kbxzl7b0kfqk57k/1.%20Machine%20Learning%20Basics.pdf?dl=0)
+- 강의·실습 (자료 목록 · PDF) [Lecture Notes 섹션](https://sites.google.com/view/skkudm/courses/2026f_esm5120) · [Machine Learning Basics PDF](https://www.dropbox.com/s/kbxzl7b0kfqk57k/1.%20Machine%20Learning%20Basics.pdf?dl=1)
 - 과제 [Term Project 수행 조건](https://sites.google.com/view/skkudm/courses/2026f_esm5120)
 - 과제 형태 프로젝트 수행 지침
 
@@ -174,7 +174,7 @@
 
 [수업·자료 원문](https://sites.google.com/view/skkudm/courses/lecture-notes)
 
-- 강의·실습 (자료 목록 · PDF) [과목별 강의노트 목록](https://sites.google.com/view/skkudm/courses/lecture-notes) · [강의노트 PDF 표본](https://www.dropbox.com/s/dcw5uwo3ilgnje4/1.%20Estimation%20-%20Part%201.pdf?dl=0)
+- 강의·실습 (자료 목록 · PDF) [과목별 강의노트 목록](https://sites.google.com/view/skkudm/courses/lecture-notes) · [강의노트 PDF 표본](https://www.dropbox.com/s/dcw5uwo3ilgnje4/1.%20Estimation%20-%20Part%201.pdf?dl=1)
 - 과제 확인된 링크 없음
 - 과제 형태 미확인
 
@@ -194,7 +194,7 @@
 
 [수업·자료 원문](https://sites.google.com/view/skkudm/courses/lecture-notes)
 
-- 강의·실습 (자료 목록 · PDF) [과목별 강의노트 목록](https://sites.google.com/view/skkudm/courses/lecture-notes) · [강의노트 PDF 표본](https://www.dropbox.com/s/0deudblpwezedai/1.%20Supervised_Learning_1_Basics.pdf?dl=0)
+- 강의·실습 (자료 목록 · PDF) [과목별 강의노트 목록](https://sites.google.com/view/skkudm/courses/lecture-notes) · [강의노트 PDF 표본](https://www.dropbox.com/s/0deudblpwezedai/1.%20Supervised_Learning_1_Basics.pdf?dl=1)
 - 과제 확인된 링크 없음
 - 과제 형태 미확인
 

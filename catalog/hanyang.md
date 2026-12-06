@@ -16,11 +16,11 @@
 
 - 강의·실습 (자료 목록 · PDF) [Schedule 강의·실습 목록](https://cgrhyu.github.io/courses/2026-spring-cg.html) · [2 - Rendering Basics](https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/2%20-%20Rendering%20Basics.pdf) · [3 - Transformations](https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/lecture-slides/3%20-%20Transformations.pdf)
 - 과제 [Basic OpenGL Viewer](https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/projects/Project1-2026.pdf) · [Designing a Mesh-Based Scene](https://gitcgr.hanyang.ac.kr/courses/2026-spring-cg/projects/Project2-2026.pdf)
-- 과제 형태 공식 문제·지정 연습 · 프로젝트 수행 지침
+- 과제 형태 프로젝트 수행 지침
 
-교수 연구실의 해당 학기 강의 PDF와 공개 과제 지침을 표본 확인했다.
+교수 연구실의 해당 학기 강의 PDF와 프로젝트 수행 지침 PDF를 표본 확인했다.
 
-Schedule의 강의 링크와 Projects/Class Assignments의 공개 지침을 기준으로 분류했다. 학생 시연 영상은 강의 영상으로 세지 않았다.
+Schedule의 강의 PDF와 Projects의 프로젝트 수행 지침 PDF를 확인했다. 학생 시연 영상은 별도로 제공된다.
 
 공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
 
@@ -40,7 +40,7 @@ Schedule의 강의 링크와 Projects/Class Assignments의 공개 지침을 기�
 
 교수 연구실에서 연결한 해당 학기 강의 PDF를 확인했다.
 
-Schedule의 강의 링크와 Projects/Class Assignments의 공개 지침을 기준으로 분류했다. 학생 시연 영상은 강의 영상으로 세지 않았다.
+Schedule의 해당 학기 강의 PDF를 표본 확인했다. 공개 과제 지침 표본은 확인하지 못했다.
 
 공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
 
@@ -60,7 +60,7 @@ Schedule의 강의 링크와 Projects/Class Assignments의 공개 지침을 기�
 
 교수 연구실에서 연결한 해당 학기 강의 PDF를 확인했다.
 
-Schedule의 강의 링크와 Projects/Class Assignments의 공개 지침을 기준으로 분류했다. 학생 시연 영상은 강의 영상으로 세지 않았다.
+Schedule의 해당 학기 강의 PDF를 표본 확인했다. 공개 과제 지침 표본은 확인하지 못했다.
 
 공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
 

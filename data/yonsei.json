@@ -1,69 +1,5 @@
 [
   {
-    "id": "YONSEI-Y001",
-    "school": "YONSEI",
-    "department": "기계공학부·AI 관련",
-    "course": "MEU5053 Machine Learning and Programming",
-    "provider": "최종은",
-    "term": "2025 봄",
-    "year": 2025,
-    "semester": 1,
-    "source_kind": "교수·수업 공식 페이지",
-    "url": "https://mlcs.yonsei.ac.kr/MLP/",
-    "lecture_links": [
-      {
-        "label": "4주차 SVM 웹 노트",
-        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html",
-        "format": "html"
-      },
-      {
-        "label": "5주차 Gaussian Process 웹 노트",
-        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/nngp.html",
-        "format": "html"
-      }
-    ],
-    "assignment_links": [
-      {
-        "label": "Project-X 주제 선택·제안 지침",
-        "url": "https://mlcs.yonsei.ac.kr/MLP/#projects",
-        "format": "html"
-      }
-    ],
-    "assignment_forms": [
-      "project_brief"
-    ],
-    "notes": "수업 페이지가 웹 노트를 PDF에서 AI로 생성한 예시라고 명시한다. 프로젝트의 날짜표는 2025년 봄이다.",
-    "classification_reason": "웹 강의노트 본문과 팀 프로젝트 선택·제안 지침이 공개되어 있다.",
-    "lecture_confirmed": true,
-    "assignment_material_confirmed": true,
-    "classification": "both",
-    "checked_date": "2026-12-06",
-    "full_semester_verified": false,
-    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
-    "evidence": [
-      {
-        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html",
-        "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "HTTP 200, HTML 본문 확인"
-      },
-      {
-        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/nngp.html",
-        "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "HTTP 200, HTML 본문 확인"
-      },
-      {
-        "url": "https://mlcs.yonsei.ac.kr/MLP/#projects",
-        "checked_date": "2026-12-06",
-        "kind": "material_sample",
-        "result": "HTTP 200, HTML 본문 확인"
-      }
-    ],
-    "classification_label": "강의·과제 함께",
-    "redistribution": "permission_unconfirmed"
-  },
-  {
     "id": "YONSEI-Y003",
     "school": "YONSEI",
     "department": "전기전자공학부",
@@ -139,6 +75,70 @@
       }
     ],
     "classification_label": "강의자료만",
+    "redistribution": "permission_unconfirmed"
+  },
+  {
+    "id": "YONSEI-Y001",
+    "school": "YONSEI",
+    "department": "기계공학부·AI 관련",
+    "course": "MEU5053 Machine Learning and Programming",
+    "provider": "최종은",
+    "term": "학기 미상",
+    "year": null,
+    "semester": null,
+    "source_kind": "교수·수업 공식 페이지",
+    "url": "https://mlcs.yonsei.ac.kr/MLP/",
+    "lecture_links": [
+      {
+        "label": "4주차 SVM 웹 노트",
+        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html",
+        "format": "html"
+      },
+      {
+        "label": "5주차 Gaussian Process 웹 노트",
+        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/nngp.html",
+        "format": "html"
+      }
+    ],
+    "assignment_links": [
+      {
+        "label": "Project-X 주제 선택·제안 지침",
+        "url": "https://mlcs.yonsei.ac.kr/MLP/#projects",
+        "format": "html"
+      }
+    ],
+    "assignment_forms": [
+      "project_brief"
+    ],
+    "notes": "수업 페이지는 웹 노트를 PDF에서 AI로 생성한 예시라고 명시한다. 프로젝트 날짜표는 2025년 봄이지만 자료의 개설 학기는 명시되지 않았다.",
+    "classification_reason": "웹 강의노트 본문과 팀 프로젝트 선택·제안 지침이 공개되어 있다.",
+    "lecture_confirmed": true,
+    "assignment_material_confirmed": true,
+    "classification": "both",
+    "checked_date": "2026-12-06",
+    "full_semester_verified": false,
+    "access_state": "공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.",
+    "evidence": [
+      {
+        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "HTTP 200, HTML 본문 확인"
+      },
+      {
+        "url": "https://mlcs.yonsei.ac.kr/MLP/lectures_web/nngp.html",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "HTTP 200, HTML 본문 확인"
+      },
+      {
+        "url": "https://mlcs.yonsei.ac.kr/MLP/#projects",
+        "checked_date": "2026-12-06",
+        "kind": "material_sample",
+        "result": "HTTP 200, HTML 본문 확인"
+      }
+    ],
+    "classification_label": "강의·과제 함께",
     "redistribution": "permission_unconfirmed"
   }
 ]

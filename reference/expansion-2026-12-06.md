@@ -13,7 +13,7 @@
 
 ## 어디서 자료를 보는가
 
-- 연세대 MEU5053의 Weekly Topics에서 SVM·Gaussian Process 웹 노트를 열 수 있고, Project-X에는 프로젝트 수행 지침이 있습니다. 사이트는 웹 노트를 PDF 기반 AI 생성 예시로 설명합니다. [MEU5053](https://mlcs.yonsei.ac.kr/MLP/)
+- 연세대 MEU5053의 Weekly Topics에서 SVM·Gaussian Process 웹 노트를 열 수 있고, Project-X에는 프로젝트 수행 지침이 있습니다. 사이트는 웹 노트를 PDF 기반 AI 생성 예시로 설명합니다. 개설 학기는 미상으로 기록했습니다. [MEU5053](https://mlcs.yonsei.ac.kr/MLP/)
 - 고려대 COSE212·COSE215는 학기별 Schedule에서 슬라이드와 과제 명세를 찾을 수 있습니다. 같은 명세 저장소가 여러 학기에서 연결되므로 현재 파일이 당시 판본과 같은지는 미확인입니다. [COSE212 2026 가을](https://plrg.korea.ac.kr/courses/cose212/2026_2/) · [COSE215 2026 봄](https://plrg.korea.ac.kr/courses/cose215/2026_1/)
 - 서강대는 학교·과목·학기를 명시한 학생 공개 보관본의 과목별 자료를 넣었습니다. 저장소 GPL 표시로 다른 저작자가 만든 문제·슬라이드까지 재배포 가능하다고 판단하지 않았습니다. [서강대 학생 자료](https://github.com/RangHo/sogang-courses)
 - 성균관대 ESM5120은 Lecture Notes에서 강의 PDF를 볼 수 있고 Term Project에서 팀·모델·보고서 조건을 읽을 수 있습니다. [ESM5120 2026 가을](https://sites.google.com/view/skkudm/courses/2026f_esm5120)

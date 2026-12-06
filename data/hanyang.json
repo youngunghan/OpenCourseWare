@@ -40,11 +40,10 @@
       }
     ],
     "assignment_forms": [
-      "problem",
       "project_brief"
     ],
-    "notes": "Schedule의 강의 링크와 Projects/Class Assignments의 공개 지침을 기준으로 분류했다. 학생 시연 영상은 강의 영상으로 세지 않았다.",
-    "classification_reason": "교수 연구실의 해당 학기 강의 PDF와 공개 과제 지침을 표본 확인했다.",
+    "notes": "Schedule의 강의 PDF와 Projects의 프로젝트 수행 지침 PDF를 확인했다. 학생 시연 영상은 별도로 제공된다.",
+    "classification_reason": "교수 연구실의 해당 학기 강의 PDF와 프로젝트 수행 지침 PDF를 표본 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification": "both",
@@ -110,7 +109,7 @@
     ],
     "assignment_links": [],
     "assignment_forms": [],
-    "notes": "Schedule의 강의 링크와 Projects/Class Assignments의 공개 지침을 기준으로 분류했다. 학생 시연 영상은 강의 영상으로 세지 않았다.",
+    "notes": "Schedule의 해당 학기 강의 PDF를 표본 확인했다. 공개 과제 지침 표본은 확인하지 못했다.",
     "classification_reason": "교수 연구실에서 연결한 해당 학기 강의 PDF를 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
@@ -165,7 +164,7 @@
     ],
     "assignment_links": [],
     "assignment_forms": [],
-    "notes": "Schedule의 강의 링크와 Projects/Class Assignments의 공개 지침을 기준으로 분류했다. 학생 시연 영상은 강의 영상으로 세지 않았다.",
+    "notes": "Schedule의 해당 학기 강의 PDF를 표본 확인했다. 공개 과제 지침 표본은 확인하지 못했다.",
     "classification_reason": "교수 연구실에서 연결한 해당 학기 강의 PDF를 확인했다.",
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,

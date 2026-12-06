@@ -95,7 +95,6 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="snu-c030"></a>[SNU-C030](./snu.md#snu-c030) | SNU · 2025 봄 | 컴퓨터비전 | 라이선스 범위 미확인 | 미보관 |
 | <a id="snu-c032"></a>[SNU-C032](./snu.md#snu-c032) | SNU · 2025 봄 | 통계적 기계학습 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c031"></a>[SNU-C031](./snu.md#snu-c031) | SNU · 2025 봄 | 프로그램합성 입문 | 재배포 허가 미확인 | 미보관 |
-| <a id="yonsei-y001"></a>[YONSEI-Y001](./yonsei.md#yonsei-y001) | 연세대 · 2025 봄 | MEU5053 Machine Learning and Programming | 재배포 허가 미확인 | 미보관 |
 | <a id="kaist-k005"></a>[KAIST-K005](./kaist.md#kaist-k005) | KAIST · 2024 가을 | CS492(D) Diffusion Models and Their Applications | 원본 일부 보관 | [G004](../materials/KAIST/KAIST-Visual-AI-Group__Diffusion-Assignment1-DDPM/ORIGINAL-SOURCE.md) · [G005](../materials/KAIST/KAIST-Visual-AI-Group__Diffusion-Assignment2-DDIM-CFG/ORIGINAL-SOURCE.md) · [G006](../materials/KAIST/KAIST-Visual-AI-Group__Diffusion-Assignment3-ControlNet-LoRA/ORIGINAL-SOURCE.md) · [G007](../materials/KAIST/KAIST-Visual-AI-Group__Diffusion-Assignment4-Distillation/ORIGINAL-SOURCE.md) · [G008](../materials/KAIST/KAIST-Visual-AI-Group__Diffusion-Assignment5-Synchronization/ORIGINAL-SOURCE.md) · [G009](../materials/KAIST/KAIST-Visual-AI-Group__Diffusion-Assignment7-Flow/ORIGINAL-SOURCE.md) |
 | <a id="kaist-k025"></a>[KAIST-K025](./kaist.md#kaist-k025) | KAIST · 2024 가을 | EE309 Advanced Programming Techniques for EE | 재배포 허가 미확인 | 미보관 |
 | <a id="kaist-k010"></a>[KAIST-K010](./kaist.md#kaist-k010) | KAIST · 2024 가을 | IE539 Convex Optimization | 재배포 허가 미확인 | 미보관 |
@@ -281,3 +280,4 @@ Software Foundations는 세 서울대 수업이 연결한 교재의 2026-08 현�
 | <a id="snu-c092"></a>[SNU-C092](./snu.md#snu-c092) | SNU · 여러 학기 | 학부 과제 종합 모음 | 라이선스 범위 미확인 | 미보관 |
 | <a id="snu-c107"></a>[SNU-C107](./snu.md#snu-c107) | SNU · 학기 미확인 | 현대 계산대수 — 계산 예제 | 재배포 허가 미확인 | 미보관 |
 | <a id="snu-c096"></a>[SNU-C096](./snu.md#snu-c096) | SNU · 2021 등 | 확률론·수리통계 정리 | 라이선스 범위 미확인 | 미보관 |
+| <a id="yonsei-y001"></a>[YONSEI-Y001](./yonsei.md#yonsei-y001) | 연세대 · 학기 미상 | MEU5053 Machine Learning and Programming | 재배포 허가 미확인 | 미보관 |

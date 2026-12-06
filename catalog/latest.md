@@ -74,7 +74,6 @@
 | 2025 봄 | SNU | 컴퓨터비전 | 과제자료만 | [SNU-C030](./snu.md#snu-c030) |
 | 2025 봄 | SNU | 통계적 기계학습 | 강의자료만 | [SNU-C032](./snu.md#snu-c032) |
 | 2025 봄 | SNU | 프로그램합성 입문 | 강의자료만 | [SNU-C031](./snu.md#snu-c031) |
-| 2025 봄 | YONSEI | MEU5053 Machine Learning and Programming | 강의·과제 함께 | [YONSEI-Y001](./yonsei.md#yonsei-y001) |
 | 2024 가을 | KAIST | CS492(D) Diffusion Models and Their Applications | 강의·과제 함께 | [KAIST-K005](./kaist.md#kaist-k005) |
 | 2024 가을 | KAIST | EE309 Advanced Programming Techniques for EE | 강의·과제 함께 | [KAIST-K025](./kaist.md#kaist-k025) |
 | 2024 가을 | KAIST | IE539 Convex Optimization | 강의·과제 함께 | [KAIST-K010](./kaist.md#kaist-k010) |
@@ -260,3 +259,4 @@
 | 여러 학기 | SNU | 학부 과제 종합 모음 | 과제자료만 | [SNU-C092](./snu.md#snu-c092) |
 | 학기 미확인 | SNU | 현대 계산대수 — 계산 예제 | 강의자료만 | [SNU-C107](./snu.md#snu-c107) |
 | 2021 등 | SNU | 확률론·수리통계 정리 | 강의자료만 | [SNU-C096](./snu.md#snu-c096) |
+| 학기 미상 | YONSEI | MEU5053 Machine Learning and Programming | 강의·과제 함께 | [YONSEI-Y001](./yonsei.md#yonsei-y001) |

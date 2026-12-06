@@ -32,7 +32,6 @@
 | 2025 가을 | SNU | 프로그래밍원리 | 강의·과제 함께 | [SNU-C023](./snu.md#snu-c023) |
 | 2025 봄 | KAIST | CS479 Machine Learning for 3D Data | 강의·과제 함께 | [KAIST-K004](./kaist.md#kaist-k004) |
 | 2025 봄 | KOREA | COSE215 계산이론 | 강의·과제 함께 | [KOREA-KU004](./korea.md#korea-ku004) |
-| 2025 봄 | YONSEI | MEU5053 Machine Learning and Programming | 강의·과제 함께 | [YONSEI-Y001](./yonsei.md#yonsei-y001) |
 | 2024 가을 | KAIST | CS492(D) Diffusion Models and Their Applications | 강의·과제 함께 | [KAIST-K005](./kaist.md#kaist-k005) |
 | 2024 가을 | KAIST | EE309 Advanced Programming Techniques for EE | 강의·과제 함께 | [KAIST-K025](./kaist.md#kaist-k025) |
 | 2024 가을 | KAIST | IE539 Convex Optimization | 강의·과제 함께 | [KAIST-K010](./kaist.md#kaist-k010) |
@@ -65,3 +64,4 @@
 | 학기 미상 (2005 해설 포함) | KAIST | AM250 Probability, Statistics and Applications | 강의·과제 함께 | [KAIST-K028](./kaist.md#kaist-k028) |
 | 학기 미상 (2025/2026 표기 충돌) | KAIST | IE437 Data-Driven Decision Making and Control | 강의·과제 함께 | [KAIST-K056](./kaist.md#kaist-k056) |
 | 2013 | SNU | 집합·논리 관련 강의 | 강의·과제 함께 | [SNU-C099](./snu.md#snu-c099) |
+| 학기 미상 | YONSEI | MEU5053 Machine Learning and Programming | 강의·과제 함께 | [YONSEI-Y001](./yonsei.md#yonsei-y001) |

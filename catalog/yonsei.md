@@ -4,26 +4,6 @@
 
 3개 진입점. 강의·과제 함께 1, 강의자료만 2. 해당 과목의 공개 원출처로 이동합니다. 연도가 확인된 학기부터 내림차순으로 정렬합니다.
 
-<a id="yonsei-y001"></a>
-
-## 2025 봄 · MEU5053 Machine Learning and Programming
-
-**YONSEI-Y001 · 강의·과제 함께** · 기계공학부·AI 관련
-
-교수·수업 공식 페이지 / 제공자 최종은 / 확인일 2026-12-06
-
-[수업·자료 원문](https://mlcs.yonsei.ac.kr/MLP/)
-
-- 강의·실습 (웹 노트) [4주차 SVM 웹 노트](https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html) · [5주차 Gaussian Process 웹 노트](https://mlcs.yonsei.ac.kr/MLP/lectures_web/nngp.html)
-- 과제 [Project-X 주제 선택·제안 지침](https://mlcs.yonsei.ac.kr/MLP/#projects)
-- 과제 형태 프로젝트 수행 지침
-
-웹 강의노트 본문과 팀 프로젝트 선택·제안 지침이 공개되어 있다.
-
-수업 페이지가 웹 노트를 PDF에서 AI로 생성한 예시라고 명시한다. 프로젝트의 날짜표는 2025년 봄이다.
-
-공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
-
 <a id="yonsei-y003"></a>
 
 ## 2022 가을 · Linear Algebra for Electrical and Electronic Systems — 강의 소개
@@ -61,5 +41,25 @@
 게시자의 수업 설명과 공개 영상 oEmbed를 확인했다.
 
 강연자 설명에 따르면 2021년 2학기 연세대 의과대학 대학원 수업의 개요 강의 한 편이다. 재생 전체는 확인하지 않았다.
+
+공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
+
+<a id="yonsei-y001"></a>
+
+## 학기 미상 · MEU5053 Machine Learning and Programming
+
+**YONSEI-Y001 · 강의·과제 함께** · 기계공학부·AI 관련
+
+교수·수업 공식 페이지 / 제공자 최종은 / 확인일 2026-12-06
+
+[수업·자료 원문](https://mlcs.yonsei.ac.kr/MLP/)
+
+- 강의·실습 (웹 노트) [4주차 SVM 웹 노트](https://mlcs.yonsei.ac.kr/MLP/lectures_web/svm_notes.html) · [5주차 Gaussian Process 웹 노트](https://mlcs.yonsei.ac.kr/MLP/lectures_web/nngp.html)
+- 과제 [Project-X 주제 선택·제안 지침](https://mlcs.yonsei.ac.kr/MLP/#projects)
+- 과제 형태 프로젝트 수행 지침
+
+웹 강의노트 본문과 팀 프로젝트 선택·제안 지침이 공개되어 있다.
+
+수업 페이지는 웹 노트를 PDF에서 AI로 생성한 예시라고 명시한다. 프로젝트 날짜표는 2025년 봄이지만 자료의 개설 학기는 명시되지 않았다.
 
 공개 표본 확인. 연결된 전체 파일과 실행 결과는 미검증.
