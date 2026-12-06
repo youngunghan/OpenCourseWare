@@ -1,5 +1,7 @@
 # 서강대 공개 강의자료·과제
 
+[서강대 과목별 강의자료·과제](study/sogang.md)
+
 [로그인 없는 열람 결과](access/sogang.md)
 
 [첫 화면](../README.md) · [최신순](latest.md) · [영상·PDF·웹 노트](formats.md) · [JSON 정본](../data/sogang.json)

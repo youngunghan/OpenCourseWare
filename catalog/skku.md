@@ -1,5 +1,7 @@
 # 성균관대 공개 강의자료·과제
 
+[성균관대 과목별 강의자료·과제](study/skku.md)
+
 [로그인 없는 열람 결과](access/skku.md)
 
 [첫 화면](../README.md) · [최신순](latest.md) · [영상·PDF·웹 노트](formats.md) · [JSON 정본](../data/skku.json)

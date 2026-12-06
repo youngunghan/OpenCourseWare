@@ -1,25 +1,49 @@
 # OpenCourseWare
 
-국내 9개 대학의 공개 강의자료와 과제를 학기·학과·자료 형식별로 정리한 독립 아카이브입니다. **279개 자료 진입점**을 정리했습니다.
+국내 9개 대학의 공개 강의를 보거나, 슬라이드를 읽고 과제를 풀며 독학할 수 있습니다.
 
-Scott H. Young의 [MIT Challenge](https://www.scotthyoung.com/blog/myprojects/mit-challenge-2/)에서 자기주도 학습의 아이디어를 얻었습니다. MIT OpenCourseWare 또는 각 대학이 운영하거나 인증한 프로젝트는 아닙니다. 이름의 OpenCourseWare는 공개 교육자료를 모은다는 뜻이며 원문의 재배포 허가를 뜻하지 않습니다. 재배포 허용 범위를 확인한 원본 파일과 출처·확인 기록을 함께 관리합니다. 원본별 이용 조건과 저작자 고지를 유지합니다.
+## 바로 시작
 
-최근 확장일 **2026-12-06**. 확인일은 각 항목을 따릅니다. 실제 수업 학기를 기준으로 최신순 정렬하며 미상·혼합 자료는 뒤로 둡니다. 검색되지 않는 공개 자료는 더 있을 수 있습니다.
+| 하고 싶은 일 | 열기 |
+| --- | --- |
+| 영상을 본다 | [YouTube에서 바로 재생할 영상 41편](catalog/watch.md) |
+| 슬라이드를 읽거나 과제를 푼다 | [9개 대학 과목별 강의자료·과제](catalog/study.md#대학별-전체-자료) |
+| 처음 공부할 과목을 고른다 | [분야별 학습 순서](catalog/study.md#분야별로-시작하기) |
 
-[2026-11-06 재검토](reference/recheck-2026-11-06.md): 541개 원본의 무결성을 재확인했으며, KAIST CS479(2025 봄) 원본 연결과 서울대 자료구조의 접근 상태 표시에 정정할 사항을 기록했습니다. 원출처 3개의 최신 변경과 추가 소스 저장소 8개도 정리했습니다.
+- **YouTube로 한 강 보기** · KAIST 생성모델 입문의 [2강 확률 기초](https://www.youtube.com/watch?v=ebekKZD6mEk) 또는 세종대 기계학습의 [4주차 KNN 분류 이론 및 실습](https://www.youtube.com/watch?v=rNg_qtaMFyQ)
+- **PDF로 수업 따라가기** · POSTECH 데이터공학 2025 가을의 [Schedule에서 1~19강 PDF](https://moai.postech.ac.kr/teaching/25f-data-engineering/schedule/)를 열고 [팀 프로젝트 지침](https://moai.postech.ac.kr/teaching/25f-data-engineering/project/)으로 실습하세요. 이 학기는 슬라이드로 공부하는 경로입니다.
+
+과목 표의 **영상**, **강의·실습 자료**, **과제·프로젝트**에서 원하는 자료를 여세요. **전체 링크**에는 다른 회차, 출처, 로그인 없이 접근할 수 있는 범위가 있습니다.
+
+## 대학별 자료
+
+실제 학기를 기준으로 최신순입니다. **279개 진입점**을 정리했으며, 공개 접근 확인 기준일은 **2026-12-06**입니다.
 
 | 학교 | 강의·과제 함께 | 강의만 | 과제만 | 혼합 | 안내·미확인 | 합계 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [서울대](catalog/snu.md) | 24 | 51 | 42 | 3 | 4 | 124 |
-| [KAIST](catalog/kaist.md) | 23 | 20 | 8 | 3 | 2 | 56 |
-| [POSTECH](catalog/postech.md) | 3 | 12 | 18 | 1 | 3 | 37 |
-| [연세대](catalog/yonsei.md) | 1 | 2 | 0 | 0 | 0 | 3 |
-| [고려대](catalog/korea.md) | 6 | 0 | 5 | 0 | 0 | 11 |
-| [서강대](catalog/sogang.md) | 0 | 0 | 9 | 0 | 0 | 9 |
-| [성균관대](catalog/skku.md) | 1 | 2 | 7 | 0 | 0 | 10 |
-| [한양대](catalog/hanyang.md) | 1 | 2 | 1 | 0 | 0 | 4 |
-| [세종대](catalog/sejong.md) | 17 | 6 | 2 | 0 | 0 | 25 |
+| [서울대](catalog/study/snu.md) | 24 | 51 | 42 | 3 | 4 | 124 |
+| [KAIST](catalog/study/kaist.md) | 23 | 20 | 8 | 3 | 2 | 56 |
+| [POSTECH](catalog/study/postech.md) | 3 | 12 | 18 | 1 | 3 | 37 |
+| [연세대](catalog/study/yonsei.md) | 1 | 2 | 0 | 0 | 0 | 3 |
+| [고려대](catalog/study/korea.md) | 6 | 0 | 5 | 0 | 0 | 11 |
+| [서강대](catalog/study/sogang.md) | 0 | 0 | 9 | 0 | 0 | 9 |
+| [성균관대](catalog/study/skku.md) | 1 | 2 | 7 | 0 | 0 | 10 |
+| [한양대](catalog/study/hanyang.md) | 1 | 2 | 1 | 0 | 0 | 4 |
+| [세종대](catalog/study/sejong.md) | 17 | 6 | 2 | 0 | 0 | 25 |
 | 합계 | 76 | 95 | 92 | 7 | 9 | 279 |
+
+## 자료 찾기
+
+- [로그인 없이 실제로 열리는 자료와 확인 기준](catalog/public-access.md)
+- [영상·PDF·웹 노트와 과제 형식별 보기](catalog/formats.md)
+- [세종대 조사 근거와 원본 범위](reference/sejong-research-2026-12-06.md)
+- [5개 대학 확장 근거](reference/expansion-2026-12-06.md)
+- [원본 무결성과 추가 출처 재검토](reference/recheck-2026-11-06.md)
+- 종류별 [강의·과제 함께](catalog/both.md) · [강의만](catalog/lectures.md) · [과제만](catalog/assignments.md) · [여러 학기 혼합](catalog/mixed.md) · [안내·미확인](catalog/unconfirmed.md)
+- 순서·분야별 [전체 최신순](catalog/latest.md) · [학교·학과별](catalog/departments.md)
+- JSON 정본 [SNU](data/snu.json) · [KAIST](data/kaist.json) · [POSTECH](data/postech.json) · [YONSEI](data/yonsei.json) · [KOREA](data/korea.json) · [SOGANG](data/sogang.json) · [SKKU](data/skku.json) · [HANYANG](data/hanyang.json) · [SEJONG](data/sejong.json)
+- 조사 기록 [서울대](reference/snu-provenance.md) · [KAIST](reference/kaist-research.md) · [POSTECH](reference/postech-research.md) · [기존 두 학교 재검토](reference/recheck-2026-11-04.md)
+- 관리 [분류·필드 설명](reference/methodology.md) · [추가·갱신 방법](CONTRIBUTING.md)
 
 ## 실제 원본 파일
 
@@ -35,22 +59,6 @@ Scott H. Young의 [MIT Challenge](https://www.scotthyoung.com/blog/myprojects/mi
 SAPA 하위19파일은 MIT 고지와 README의 **학술 목적용 제한**을 함께 기록했습니다. 현재 아카이브는 학술 학습용으로 해당 재배포 권한을 이용하며 후속 이용도 그 조건을 확인해야 합니다. 그중 CARAFE 수정 기원이 있는7파일은 공식 패키지의 MIT 선언 원문도 연결했습니다. 다른 코드의 Apache·BSD·MIT·CC 등 조건과 원저작자 고지도 보존했습니다.
 
 Software Foundations는 세 서울대 수업이 연결한 **2026-08 현재 교재 배포본**입니다. 과거 학기 교수 수정본·시험·숙제 전체를 복원한 것이 아닙니다. 원본 코드를 실행하거나 내용을 임의로 고치지 않았습니다.
-
-## 자료 찾기
-
-- [로그인 없이 열리는 강의자료·과제 확인](catalog/public-access.md)
-
-- [영상·PDF·웹 노트와 과제 형식별 보기](catalog/formats.md)
-- [POSTECH 데이터공학 2025 가을 · 1~19강 PDF](catalog/postech.md#postech-p004)
-- [세종대 조사 근거와 원본 범위](reference/sejong-research-2026-12-06.md)
-- [5개 대학 확장 근거](reference/expansion-2026-12-06.md)
-
-- 학교별 [서울대](catalog/snu.md) · [KAIST](catalog/kaist.md) · [POSTECH](catalog/postech.md) · [연세대](catalog/yonsei.md) · [고려대](catalog/korea.md) · [서강대](catalog/sogang.md) · [성균관대](catalog/skku.md) · [한양대](catalog/hanyang.md) · [세종대](catalog/sejong.md)
-- 종류별: [강의·과제 함께](catalog/both.md) · [강의만](catalog/lectures.md) · [과제만](catalog/assignments.md) · [여러 학기 혼합](catalog/mixed.md) · [안내·미확인](catalog/unconfirmed.md)
-- 순서·분야별: [전체 최신순](catalog/latest.md) · [학교·학과별](catalog/departments.md)
-- JSON 정본 [SNU](data/snu.json) · [KAIST](data/kaist.json) · [POSTECH](data/postech.json) · [YONSEI](data/yonsei.json) · [KOREA](data/korea.json) · [SOGANG](data/sogang.json) · [SKKU](data/skku.json) · [HANYANG](data/hanyang.json) · [SEJONG](data/sejong.json)
-- 조사 기록: [서울대](reference/snu-provenance.md) · [KAIST](reference/kaist-research.md) · [POSTECH](reference/postech-research.md) · [기존 두 학교 재검토](reference/recheck-2026-11-04.md)
-- 관리: [분류·필드 설명](reference/methodology.md) · [추가·갱신 방법](CONTRIBUTING.md)
 
 ## 분류를 읽는 방법
 
@@ -69,3 +77,7 @@ eTL은 사용자 지시로 제외했습니다. KAIST KLMS·Elice, POSTECH PLMS �
 JSON을 정본으로 삼고 학교별·분류별·학과별·최신순 Markdown 보기를 함께 갱신합니다. 기존 ID를 보존하고 확인일·실제 학기 근거·출처·접근 제한을 기록합니다. 새 공개 자료는 Issue나 브랜치 변경으로 제안할 수 있습니다. 해외 대학은 후속 확장 범위이며 현재 집계에 포함되지 않습니다.
 
 학생 보고서의 이름·학번을 함께 담은 main.tex 원본8개는 공개 보관에서 제외했다. 원본 표지를 편집하지 않았으며 나머지 본문 조각·서지·루트 고지는 부분 보관이다. 문서 컴파일·보고서 완비는 보장하지 않는다. 파일별 제외 목록에 개인정보 사유를 기록했다.
+
+## 프로젝트 소개
+
+Scott H. Young의 [MIT Challenge](https://www.scotthyoung.com/blog/myprojects/mit-challenge-2/)에서 자기주도 학습의 아이디어를 얻은 독립 아카이브입니다. 자료의 이용 조건은 각 출처와 [원저작자·라이선스 고지](reference/third-party-notices.md)를 따릅니다.

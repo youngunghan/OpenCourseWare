@@ -1,5 +1,7 @@
 # POSTECH 공개 강의자료·과제
 
+[POSTECH 과목별 강의자료·과제](study/postech.md)
+
 [로그인 없는 열람 결과](access/postech.md)
 
 [첫 화면](../README.md) · [최신순 전체](latest.md) · [학과별](departments.md) · [JSON 정본](../data/postech.json)

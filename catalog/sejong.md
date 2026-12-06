@@ -1,5 +1,7 @@
 # 세종대 공개 강의자료·과제
 
+[세종대 과목별 영상·강의자료·과제](study/sejong.md)
+
 [로그인 없는 열람 결과](access/sejong.md)
 
 [첫 화면](../README.md) · [전체 최신순](latest.md) · [자료 형식별](formats.md) · [확인 근거](../reference/sejong-research-2026-12-06.md) · [JSON 정본](../data/sejong.json)
