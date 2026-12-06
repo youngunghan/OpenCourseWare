@@ -54,7 +54,58 @@
         "kind": "page",
         "result": "HTTP 200; 수업명·학기·자료 목록 본문 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "2강 확률 기초",
+          "url": "https://www.youtube.com/watch?v=ebekKZD6mEk",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2026-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K001"
+        },
+        {
+          "label": "3강 자기회귀 모델",
+          "url": "https://www.youtube.com/watch?v=9FvcuX99HOs",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2026-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K001"
+        },
+        {
+          "label": "4강 변분 오토인코더 I",
+          "url": "https://www.youtube.com/watch?v=A3pCYCQuJEM",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2026-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K001"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2026-2",
+      "instructor": "성민혁(Minhyuk Sung)",
+      "offering_key": [
+        "KAIST",
+        "aic313",
+        "2026-2",
+        "성민혁"
+      ]
+    }
   },
   {
     "id": "KAIST-K024",
@@ -114,7 +165,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 29쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "조교 오태인(Taein Oh)"
+    }
   },
   {
     "id": "KAIST-K035",
@@ -153,7 +212,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K023",
@@ -210,7 +277,15 @@
         "reason": "2026-11-04 원문 요청 HTTP404; 원인이 삭제/이동/비공개 중 무엇인지는 미확인",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "차상길(Sang Kil Cha)"
+    }
   },
   {
     "id": "KAIST-K026",
@@ -258,7 +333,15 @@
         "kind": "page",
         "result": "HTTP 200; 수업명·학기·자료 목록 본문 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K018",
@@ -411,7 +494,15 @@
         "reason": "2026-11-04 원문 요청 HTTP404; 원인이 삭제/이동/비공개 중 무엇인지는 미확인",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "차상길(Sang Kil Cha)"
+    }
   },
   {
     "id": "KAIST-K031",
@@ -454,7 +545,15 @@
         "kind": "recheck",
         "result": "PPTX9,695,733바이트·ZIP/XML78슬라이드 확인; 렌더링/전체내용 검수 아님"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "황성주(Sung Ju Hwang)"
+    }
   },
   {
     "id": "KAIST-K015",
@@ -609,7 +708,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 59쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "차상길(Sang Kil Cha)"
+    }
   },
   {
     "id": "KAIST-K022",
@@ -666,7 +773,15 @@
         "reason": "2026-11-04 원문 요청 HTTP404; 원인이 삭제/이동/비공개 중 무엇인지는 미확인",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "차상길(Sang Kil Cha)"
+    }
   },
   {
     "id": "KAIST-K002",
@@ -735,7 +850,70 @@
         "kind": "page",
         "result": "HTTP 200; 수업명·학기·자료 목록 본문 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "2강 3D 표현",
+          "url": "https://www.youtube.com/watch?v=7ZJ61x6kr-w",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2026-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K002"
+        },
+        {
+          "label": "3강 포인트 클라우드 I",
+          "url": "https://www.youtube.com/watch?v=sYcDL5W3MOI",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2026-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K002"
+        },
+        {
+          "label": "4강 포인트 클라우드 II",
+          "url": "https://www.youtube.com/watch?v=cwhjK5_rOwk",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2026-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K002"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLyi5FHzX7hBxJnkFZa-9oVZnTsQcux79M",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2026-1",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "KAIST-K002"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2026-1",
+      "instructor": "성민혁(Minhyuk Sung)",
+      "offering_key": [
+        "KAIST",
+        "cs479",
+        "2026-1",
+        "성민혁"
+      ]
+    }
   },
   {
     "id": "KAIST-K030",
@@ -772,7 +950,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김은정(Eunjung Kim)"
+    }
   },
   {
     "id": "KAIST-K034",
@@ -811,7 +997,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K021",
@@ -868,7 +1062,15 @@
         "reason": "2026-11-04 원문 요청 HTTP404; 원인이 삭제/이동/비공개 중 무엇인지는 미확인",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "차상길(Sang Kil Cha)"
+    }
   },
   {
     "id": "KAIST-K003",
@@ -933,7 +1135,70 @@
         "kind": "page",
         "result": "HTTP 200; 수업명·학기·자료 목록 본문 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "2강 생성 모델 소개",
+          "url": "https://www.youtube.com/watch?v=96XoVM7PYtQ",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K003"
+        },
+        {
+          "label": "3강 DDPM I",
+          "url": "https://www.youtube.com/watch?v=qiFZQvcqTOo",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K003"
+        },
+        {
+          "label": "4강 DDPM II",
+          "url": "https://www.youtube.com/watch?v=5_t3uSvdrWg",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K003"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLyi5FHzX7hBzC698EjqgxQJG7pNPQyYyc",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "KAIST-K003"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2025-2",
+      "instructor": "성민혁(Minhyuk Sung)",
+      "offering_key": [
+        "KAIST",
+        "cs492c",
+        "2025-2",
+        "성민혁"
+      ]
+    }
   },
   {
     "id": "KAIST-K017",
@@ -1086,7 +1351,15 @@
         "reason": "2026-11-04 원문 요청 HTTP404; 원인이 삭제/이동/비공개 중 무엇인지는 미확인",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "차상길(Sang Kil Cha)"
+    }
   },
   {
     "id": "KAIST-K020",
@@ -1221,7 +1494,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 58쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "차상길(Sang Kil Cha)"
+    }
   },
   {
     "id": "KAIST-K004",
@@ -1308,7 +1589,70 @@
         "kind": "recheck",
         "result": "보관본 PointNet LICENSE에 2023 Fall 과제 표기가 남아 있음. 이 표기만으로 다른 학기의 배포 여부를 추정하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "2강 3D 표현",
+          "url": "https://www.youtube.com/watch?v=5nwCq8KONRo",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K004"
+        },
+        {
+          "label": "3강 포인트 클라우드",
+          "url": "https://www.youtube.com/watch?v=4iz_SITZOE4",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K004"
+        },
+        {
+          "label": "4강 포인트 클라우드",
+          "url": "https://www.youtube.com/watch?v=0oE_S18G8GQ",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K004"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLyi5FHzX7hBzbg9rKbbKczNfc3FYgHSMg",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-1",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "KAIST-K004"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2025-1",
+      "instructor": "성민혁(Minhyuk Sung)",
+      "offering_key": [
+        "KAIST",
+        "cs479",
+        "2025-1",
+        "성민혁"
+      ]
+    }
   },
   {
     "id": "KAIST-K005",
@@ -1399,7 +1743,70 @@
         "reason": "2026-11-04 원문 요청 HTTP404; 원인이 삭제/이동/비공개 중 무엇인지는 미확인",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "2강 GAN과 VAE",
+          "url": "https://www.youtube.com/watch?v=Nh9MIEbCJIw",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K005"
+        },
+        {
+          "label": "3강 DDPM I",
+          "url": "https://www.youtube.com/watch?v=9V-7BoxEcqk",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K005"
+        },
+        {
+          "label": "4강 DDPM II",
+          "url": "https://www.youtube.com/watch?v=--p26ltTUaU",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K005"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLyi5FHzX7hBxtkKUZLRdiq5C01QimCno2",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "KAIST-K005"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2024-2",
+      "instructor": "성민혁(Minhyuk Sung)",
+      "offering_key": [
+        "KAIST",
+        "cs492d",
+        "2024-2",
+        "성민혁"
+      ]
+    }
   },
   {
     "id": "KAIST-K025",
@@ -1479,7 +1886,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 23쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "윤인수(Insu Yun)"
+    }
   },
   {
     "id": "KAIST-K010",
@@ -1647,7 +2062,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 3쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이다빈(Dabeen Lee)"
+    }
   },
   {
     "id": "KAIST-K016",
@@ -1679,7 +2102,15 @@
         "kind": "page",
         "result": "HTTP 200; 수업명·학기·자료 목록 본문 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "차상길(Sang Kil Cha)"
+    }
   },
   {
     "id": "KAIST-K019",
@@ -1711,7 +2142,15 @@
         "kind": "page",
         "result": "HTTP 200; 수업명·학기·자료 목록 본문 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "차상길(Sang Kil Cha)"
+    }
   },
   {
     "id": "KAIST-K006",
@@ -1774,7 +2213,70 @@
         "kind": "recheck",
         "result": "이전 조직 주소의 Moved Permanently와 현재 공개 저장소 메타데이터 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "2강 OpenGL 파이프라인",
+          "url": "https://www.youtube.com/watch?v=uZB4eNlaXlo",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K006"
+        },
+        {
+          "label": "3강 3D 회전과 쿼터니언",
+          "url": "https://www.youtube.com/watch?v=AfP2A3joix4",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K006"
+        },
+        {
+          "label": "4강 레이 트레이싱",
+          "url": "https://www.youtube.com/watch?v=3Pe90INpcVs",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K006"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLyi5FHzX7hBwMsuoGWFqQhkawUX0HFT7U",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-1",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "KAIST-K006"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2024-1",
+      "instructor": "성민혁(Minhyuk Sung)",
+      "offering_key": [
+        "KAIST",
+        "cs580",
+        "2024-1",
+        "성민혁"
+      ]
+    }
   },
   {
     "id": "KAIST-K014",
@@ -1922,7 +2424,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 2쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이다빈(Dabeen Lee)"
+    }
   },
   {
     "id": "KAIST-K008",
@@ -1995,7 +2505,15 @@
         "reason": "2026-11-04 원문 요청 HTTP404; 원인이 삭제/이동/비공개 중 무엇인지는 미확인",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이다빈(Dabeen Lee)"
+    }
   },
   {
     "id": "KAIST-K007",
@@ -2047,7 +2565,70 @@
         "kind": "page",
         "result": "HTTP 200; 수업명·학기·자료 목록 본문 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "1강 수업 소개",
+          "url": "https://www.youtube.com/watch?v=ghGk3HcxUgg",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2023-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K007"
+        },
+        {
+          "label": "2강 3D 표현 I",
+          "url": "https://www.youtube.com/watch?v=933wv8i3QKU",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2023-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K007"
+        },
+        {
+          "label": "3강 3D 표현 II",
+          "url": "https://www.youtube.com/watch?v=i04fhF9fOdM",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2023-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "KAIST-K007"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLyi5FHzX7hBzv6p_USmzLvL8TBKWljOph",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2023-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "KAIST-K007"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2023-2",
+      "instructor": "성민혁(Minhyuk Sung)",
+      "offering_key": [
+        "KAIST",
+        "cs479",
+        "2023-2",
+        "성민혁"
+      ]
+    }
   },
   {
     "id": "KAIST-K011",
@@ -2219,7 +2800,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 2쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이다빈(Dabeen Lee)"
+    }
   },
   {
     "id": "KAIST-K009",
@@ -2375,7 +2964,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 4쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이다빈(Dabeen Lee)"
+    }
   },
   {
     "id": "KAIST-K013",
@@ -2510,7 +3107,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 6쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이다빈(Dabeen Lee)"
+    }
   },
   {
     "id": "KAIST-K012",
@@ -2682,7 +3287,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 3쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이다빈(Dabeen Lee)"
+    }
   },
   {
     "id": "KAIST-K037",
@@ -2721,7 +3334,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K029",
@@ -2782,7 +3403,28 @@
         "kind": "page",
         "result": "HTTP 200; 수업명·학기·자료 목록 본문 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "held",
+      "links": [
+        {
+          "label": "Introduction to Algorithms, Chapter 0",
+          "url": "https://www.youtube.com/watch?v=ZDEuPCjM18E",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2022-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "KAIST-K029"
+        }
+      ],
+      "note": "",
+      "reason": "held_identity_ambiguous",
+      "recording_term": "mixed",
+      "instructor": "Martin Ziegler"
+    }
   },
   {
     "id": "KAIST-K046",
@@ -2822,7 +3464,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K040",
@@ -2867,7 +3517,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K038",
@@ -2906,7 +3564,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K041",
@@ -2951,7 +3617,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K033",
@@ -3000,7 +3674,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Edward Choi"
+    }
   },
   {
     "id": "KAIST-K042",
@@ -3045,7 +3727,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K045",
@@ -3090,7 +3780,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K039",
@@ -3129,7 +3827,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K036",
@@ -3168,7 +3874,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K027",
@@ -3352,7 +4066,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 1쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박종철(Jong C. Park)"
+    }
   },
   {
     "id": "KAIST-K028",
@@ -3417,7 +4139,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 3쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "R. M. Kil"
+    }
   },
   {
     "id": "KAIST-K044",
@@ -3462,7 +4192,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K055",
@@ -3515,7 +4253,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K032",
@@ -3560,7 +4306,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Jinheon Baek"
+    }
   },
   {
     "id": "KAIST-K056",
@@ -3604,7 +4358,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Jinkyoo Park"
+    }
   },
   {
     "id": "KAIST-K047",
@@ -3641,7 +4403,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 54쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K043",
@@ -3681,7 +4451,15 @@
         "kind": "github",
         "result": "공개 README·재귀 파일 목록 확인; 학생 작성물은 정답성·실행 미검증"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K048",
@@ -3718,7 +4496,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 65쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K049",
@@ -3755,7 +4541,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 30쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K050",
@@ -3792,7 +4586,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 17쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K051",
@@ -3829,7 +4631,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 41쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K052",
@@ -3866,7 +4676,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 56쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K053",
@@ -3903,7 +4721,15 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 18쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "KAIST-K054",
@@ -3940,6 +4766,14 @@
         "kind": "pdf_sample",
         "result": "HTTP 200; PDF magic True; 107쪽; 앞부분 추출 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   }
 ]

@@ -1,0 +1,26 @@
+name: 영상 링크 오류·로그인 요구 신고
+description: 공개 강의 영상의 접근 문제를 알립니다.
+body:
+  - type: input
+    id: catalog
+    attributes:
+      label: 목록 주소 또는 과목 ID
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: 문제가 발생한 시청 주소
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 확인 날짜와 접근 결과
+      description: 로그인 화면, 오류 상태, 재생 중단 등 보인 현상을 적어 주세요. 인증 정보는 넣지 마세요.
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: 대체 공개 시청 주소

@@ -1,0 +1,30 @@
+name: 공개 강의 영상 제안
+description: 대상 대학의 정규 학점 과목 영상과 개설 근거를 제안합니다.
+body:
+  - type: input
+    id: course
+    attributes:
+      label: 대학·캠퍼스·과목·강의자
+    validations:
+      required: true
+  - type: input
+    id: term
+    attributes:
+      label: 녹화 학기
+      description: 녹화 학기가 확인되지 않으면 미확인으로 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 정규 과목과 녹화 학기 근거
+      description: 대학 또는 교수의 과목 안내 주소를 첨부해 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: 시청 링크와 확인 결과
+      description: 직접 회차 주소, 재생목록 주소, 로그인 없이 확인한 내용과 날짜를 적어 주세요.
+    validations:
+      required: true

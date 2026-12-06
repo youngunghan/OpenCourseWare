@@ -54,3 +54,22 @@ reference/original-coverage.json의 status 값은 stored_partial(허용 범위�
 [형식별 보기](../catalog/formats.md)에서 영상·PDF·슬라이드·웹 노트·노트북·실습 코드·자료 목록·형식 미확인을 구분한다. 신규 링크의 선택적 `format` 값은 `video`, `pdf`, `slides`, `html`, `notebook`, `code`, `index`다. 기존 링크는 URL·표시명 또는 기존 조사에서 확인한 영상 목록·재생목록에 근거해 분류한다. 형식을 식별할 수 없는 경우는 형식 미확인에 둔다. 실습·코드에는 과제 코드도 포함한다. 과제의 역할은 `assignment_forms`로 표시한다. 신규 항목의 `redistribution`에는 공개 보관 여부를 판단하는 근거를 기록한다.
 
 세종대 자료는 [별도 확인 기록](sejong-research-2026-12-06.md)과 과목별 근거를 따른다.
+
+## 공개 강의 영상과 자료 분류
+
+`classification`과 `lecture_confirmed`는 기존 강의·과제 자료의 분류와 확인 상태를 기록합니다. [공개 강의 영상](../catalog/videos.md)은 별도 기준으로 분류합니다. 누구나 로그인 없이 무료로 볼 수 있는 정규 학점 과목의 녹화 중 YouTube 또는 대학 서버에서 확인한 것만 포함합니다.
+
+| 필드 | 의미 |
+| --- | --- |
+| `lecture_video.status` | `public_video` 공개 강의 영상, `no_public_video_found` 조사 범위에서 공개 영상 미확인, `not_checked` 조사 미완료, `held` 근거 부족 등으로 보류. |
+| `lecture_video.links`, `reason`, `note` | 회차·재생목록과 판단 사유. 다른 수업 영상과 제외·보류 영상은 자료 목록에서도 확인할 수 있습니다. |
+| `host`, `platform`, `access` | 실제 영상 호스트·플랫폼과 접근 조건. `no_login`은 로그인 없이 무료이며, 이번에 포함한 항목은 모두 이 조건을 충족합니다. |
+| `recording_term`, `term` | 영상이 녹화된 학기. 기존 자료의 학기와 별도로 기록하며, 증거가 부족하면 `unknown`, 여러 학기가 섞이면 `mixed`로 적습니다. 새 영상 항목의 `term`도 녹화 학기입니다. |
+| `evidence_level`, `checked_date` | `playback_verified`(▶)는 표본 회차를 로그인 없이 짧게(수 초 이상) 재생한 경우입니다. `media_reachable`(🔗)은 로그인 없이 영상 파일·목록 응답을 확인하고 재생을 실행하지 않은 경우입니다. `chain_ok`는 재생목록의 연결 확인입니다. 날짜는 해당 확인일입니다. |
+| `relation`, `format_note`, `shared_reason` | `own_course`는 해당 과목, `other_course_reuse`는 다른 과목의 영상입니다. 필요한 경우 초청 강연 등 영상 형식과 재사용 사유를 남깁니다. |
+| `instructor`, `campus`, `offering_key` | 강의자, 근거가 있는 분교 정보, 개설 건 식별 키입니다. 기존 자료 출처가 개인 이름으로 확인되지 않으면 영상의 `instructor`는 `null`입니다. 식별 키는 대학·과목 코드(없으면 제목)·녹화 학기·강의자로 구성됩니다. |
+| `source_ref`, `related_ids` | 조사 후보 또는 사실 검토 기록과 관련 자료 ID. 다른 학기에 같은 과목을 개설한 경우 별도 항목으로 연결합니다. |
+
+새 영상 과목은 `data/videos/`에서 학교 접두사와 `-V` 세 자리 ID로 관리합니다. `course_url`은 시청 진입점, `playlist_url`은 재생목록, `episodes`는 확인한 회차입니다. `evidence`에는 시청 주소의 근거를 남깁니다.
+
+분야는 과목명에서 키워드를 먼저 찾고, 해당 키워드가 없으면 학과를 확인합니다. 각 단계에서 컴퓨터·인공지능, 수학·통계, 자연과학·생명, 경영·경제, 인문·사회·교육, 공학·기술 순으로 판정합니다. 어느 쪽에도 해당하지 않으면 기타로 표시합니다. 적용하는 키워드는 [생성기](../tools/build_video_catalog.py)에 있습니다.

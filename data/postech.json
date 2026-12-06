@@ -29,7 +29,15 @@
         "kind": "course_page_or_repository",
         "result": "교수의 공식 수업 저장소 README·일정·참고문헌을 확인했다. 실제 강의노트 파일이나 공개 숙제 본문은 확인되지 않았다."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Wonyeol Lee"
+    }
   },
   {
     "id": "POSTECH-P019",
@@ -61,7 +69,15 @@
         "kind": "course_page_or_repository",
         "result": "2026 가을 수업 설명·일정에는 Lab 배포·마감이 있지만 공개 강의 PDF·과제 본문 링크는 확인되지 않았다."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Seulbae Kim"
+    }
   },
   {
     "id": "POSTECH-P002",
@@ -131,7 +147,15 @@
         "kind": "project_brief",
         "result": "공개 HTML에서 실제 수행 목표·팀 구성·발표·평가 기준 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Sangwoo Mo"
+    }
   },
   {
     "id": "POSTECH-P001",
@@ -190,7 +214,15 @@
         "kind": "assignment_boundary",
         "result": "공개 목록의 HW 본문은 PLMS 연결. 목록·평가 안내만으로 과제 확보로 세지 않음"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Wonyeol Lee"
+    }
   },
   {
     "id": "POSTECH-P005",
@@ -247,7 +279,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 63쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Seulbae Kim"
+    }
   },
   {
     "id": "POSTECH-P003",
@@ -317,7 +357,15 @@
         "kind": "project_brief",
         "result": "공개 HTML에서 실제 수행 목표·팀 구성·발표·평가 기준 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Sangwoo Mo"
+    }
   },
   {
     "id": "POSTECH-P004",
@@ -589,7 +637,15 @@
         "kind": "file_sample",
         "result": "HTTP 200, PDF 헤더 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Sangwoo Mo"
+    }
   },
   {
     "id": "POSTECH-P006",
@@ -646,7 +702,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 62쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Seulbae Kim"
+    }
   },
   {
     "id": "POSTECH-P018",
@@ -678,7 +742,15 @@
         "kind": "course_page_or_repository",
         "result": "교수의 공식 수업 저장소 README·일정·참고문헌을 확인했다. 실제 강의노트 파일이나 공개 숙제 본문은 확인되지 않았다."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Wonyeol Lee"
+    }
   },
   {
     "id": "POSTECH-P030",
@@ -727,7 +799,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; text; 텍스트/노트북 본문 확인. 실행하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P034",
@@ -777,7 +857,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 3쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P007",
@@ -834,7 +922,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 55쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Seulbae Kim"
+    }
   },
   {
     "id": "POSTECH-P035",
@@ -884,7 +980,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 4쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P027",
@@ -939,7 +1043,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2023 Fall 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P028",
@@ -994,7 +1106,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2023 Fall 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P029",
@@ -1049,7 +1169,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2023 Fall 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P008",
@@ -1106,7 +1234,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 26쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "held",
+      "links": [],
+      "note": "Dropbox 영상은 이번 범위에서 보류했습니다. 녹화 학기 2022 봄",
+      "reason": "held_host_unverified",
+      "recording_term": "2022-1",
+      "instructor": "Minwoo Chae"
+    }
   },
   {
     "id": "POSTECH-P025",
@@ -1161,7 +1297,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2023 Spring 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P026",
@@ -1217,7 +1361,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2023 Spring 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P037",
@@ -1272,7 +1424,15 @@
         "kind": "student_term_index",
         "result": "저자 목록에서 2023 Spring CSED490F 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P024",
@@ -1327,7 +1487,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2022 Fall 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P021",
@@ -1382,7 +1550,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2022 Spring 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P022",
@@ -1437,7 +1613,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2022 Spring 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P023",
@@ -1492,7 +1676,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2022 Spring 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P020",
@@ -1547,7 +1739,15 @@
         "kind": "student_term_index",
         "result": "저자 학기별 목록에서 2021 Fall 과목 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P013",
@@ -1600,7 +1800,15 @@
         "kind": "faculty_link",
         "result": "POSTECH 교수 홈페이지에서 해당 CSED105 실습 사이트 연결 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Sunghyun Cho"
+    }
   },
   {
     "id": "POSTECH-P016",
@@ -1647,7 +1855,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 32쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Seung-Hwan Baek"
+    }
   },
   {
     "id": "POSTECH-P032",
@@ -1697,7 +1913,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 1쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P033",
@@ -1746,7 +1970,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; notebook; 텍스트/노트북 본문 확인. 실행하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P031",
@@ -1795,7 +2027,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; notebook; 텍스트/노트북 본문 확인. 실행하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P015",
@@ -1842,7 +2082,46 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 10쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "01 신호 및 시스템",
+          "url": "https://www.youtube.com/watch?v=xftmG5pdWHM",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2020-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "POSTECH-P015"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI6NWnmUWaRuVmgbVXX_GR1s",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2020-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "POSTECH-P015"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2020-2",
+      "instructor": "Joon Ho Cho",
+      "offering_key": [
+        "POSTECH",
+        "eece233",
+        "2020-2",
+        "joonhocho"
+      ]
+    }
   },
   {
     "id": "POSTECH-P036",
@@ -1891,7 +2170,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; notebook; 텍스트/노트북 본문 확인. 실행하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "POSTECH-P010",
@@ -1948,7 +2235,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 29쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "held",
+      "links": [],
+      "note": "Dropbox 영상은 이번 범위에서 보류했습니다. 녹화 학기 2021 봄",
+      "reason": "held_host_unverified",
+      "recording_term": "2021-1",
+      "instructor": "Minwoo Chae"
+    }
   },
   {
     "id": "POSTECH-P009",
@@ -2005,7 +2300,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 44쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "held",
+      "links": [],
+      "note": "Dropbox 영상은 이번 범위에서 보류했습니다. 녹화 학기 2020 가을",
+      "reason": "held_host_unverified",
+      "recording_term": "2020-2",
+      "instructor": "Minwoo Chae"
+    }
   },
   {
     "id": "POSTECH-P011",
@@ -2062,7 +2365,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 6쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "held",
+      "links": [],
+      "note": "Dropbox 영상은 이번 범위에서 보류했습니다. 녹화 학기 2021 가을",
+      "reason": "held_host_unverified",
+      "recording_term": "2021-2",
+      "instructor": "Minwoo Chae"
+    }
   },
   {
     "id": "POSTECH-P014",
@@ -2109,7 +2420,15 @@
         "kind": "file_sample",
         "result": "HTTP 200; pdf; 249쪽 PDF, 앞 2쪽 텍스트·구조 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Kang-Tae Kim"
+    }
   },
   {
     "id": "POSTECH-P012",
@@ -2172,6 +2491,14 @@
         "kind": "mixed_study",
         "result": "여러 기수·학기의 발표 PDF·실습 노트북 목록 확인. 개별 제출 과제 지정은 미확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   }
 ]

@@ -1,12 +1,31 @@
 # OpenCourseWare
 
-국내 9개 대학의 공개 강의를 보거나, 슬라이드를 읽고 과제를 풀며 독학할 수 있습니다.
+국내 9개 대학에서 학점을 부여하는 정규 과목 가운데 누구나 로그인 없이 무료로 볼 수 있는 강의 영상을 모았습니다. K-MOOC·KOOC 등 공개 온라인 강좌용으로 제작한 영상과 KOCW에서만 제공되는 영상은 제외했습니다. 분교 수업도 소속 대학에 포함합니다. 이번 검색에서 찾지 못한 공개 강의 영상이 더 있을 수 있습니다.
+
+[공개 강의 영상 140개](catalog/videos.md) · [자료 중심 항목 260개](catalog/materials-only.md) · [영상 조사 기록](reference/video-research-2026-12-07.md)
+
+<!-- video-tier-counts -->
+| 학교 | 공개 강의 영상 | 자료 중심 항목 |
+| --- | ---: | ---: |
+| 서울대 | 4 | 120 |
+| KAIST | 7 | 49 |
+| POSTECH | 15 | 36 |
+| 연세대 | 0 | 3 |
+| 고려대 | 39 | 11 |
+| 서강대 | 49 | 9 |
+| 성균관대 | 0 | 10 |
+| 한양대 | 13 | 4 |
+| 세종대 | 13 | 18 |
+| 합계 | 140 | 260 |
+<!-- video-tier-counts -->
+
+기존 자료 항목 279개는 ID를 유지했습니다. 그중 19개와 새 영상 과목 121개를 공개 영상 목록에 실었습니다. 새 영상 과목은 시청 링크를 제공하며 원본 보관 통계에는 포함하지 않습니다. 아래의 강의·과제 분류는 자료의 종류를 나타냅니다.
 
 ## 바로 시작
 
 | 하고 싶은 일 | 열기 |
 | --- | --- |
-| 영상을 본다 | [YouTube에서 바로 재생할 영상 41편](catalog/watch.md) |
+| 영상을 본다 | [대학 정규 과목 공개 강의 영상](catalog/videos.md) · [기존 YouTube 재생 표본 41편](catalog/watch.md) |
 | 슬라이드를 읽거나 과제를 푼다 | [9개 대학 과목별 강의자료·과제](catalog/study.md#대학별-전체-자료) |
 | 처음 공부할 과목을 고른다 | [분야별 학습 순서](catalog/study.md#분야별로-시작하기) |
 
@@ -14,6 +33,14 @@
 - **PDF로 수업 따라가기** · POSTECH 데이터공학 2025 가을의 [Schedule에서 1~19강 PDF](https://moai.postech.ac.kr/teaching/25f-data-engineering/schedule/)를 열고 [팀 프로젝트 지침](https://moai.postech.ac.kr/teaching/25f-data-engineering/project/)으로 실습하세요. 이 학기는 슬라이드로 공부하는 경로입니다.
 
 과목 표의 **영상**, **강의·실습 자료**, **과제·프로젝트**에서 원하는 자료를 여세요. **전체 링크**에는 다른 회차, 출처, 로그인 없이 접근할 수 있는 범위가 있습니다.
+
+## 참고한 강의 모음 저장소
+
+| 저장소 | 적용한 방식 |
+| --- | --- |
+| [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | 분야별로 묶고 학교·과목 정보를 시청 링크와 함께 표시합니다. |
+| [awesome-courses](https://github.com/prakhar1989/awesome-courses) | 아이콘과 범례로 재생 확인과 영상 파일 응답 확인을 구분합니다. |
+| [open-source-cs-degree](https://github.com/mvillaloboz/open-source-cs-degree) | 영상 등록 기준을 문서화하고 과목 제안과 링크 오류 신고 양식을 제공합니다. |
 
 ## 대학별 자료
 

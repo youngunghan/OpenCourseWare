@@ -1,0 +1,2203 @@
+[
+  {
+    "id": "KOREA-V001",
+    "school": "KOREA",
+    "department": "공학 >산업 >산업공학",
+    "course": "기술창업과 R&D CEO",
+    "instructor": "이종구",
+    "year": 2025,
+    "semester": 2,
+    "term": "2025-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=193",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "기술창업과R&D 2주차",
+        "url": "https://www.youtube.com/watch?v=1iqkBda3ueo",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-063"
+      },
+      {
+        "label": "기술창업과R&D 4주차",
+        "url": "https://www.youtube.com/watch?v=muSS1F3yD-M",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-063"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=193",
+      "https://www.youtube.com/watch?v=1iqkBda3ueo",
+      "https://www.youtube.com/watch?v=muSS1F3yD-M"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-063",
+    "offering_key": [
+      "KOREA",
+      "기술창업과rdceo",
+      "2025-2",
+      "이종구"
+    ]
+  },
+  {
+    "id": "KOREA-V002",
+    "school": "KOREA",
+    "department": "공학 >컴퓨터ㆍ통신 >컴퓨터과학",
+    "course": "전산수학1",
+    "instructor": "유용재",
+    "year": 2025,
+    "semester": 1,
+    "term": "2025-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=135",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "전산수학I 2주차",
+        "url": "https://www.youtube.com/watch?v=l_RLeBR1_hc",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-064"
+      },
+      {
+        "label": "전산수학I 4주차",
+        "url": "https://www.youtube.com/watch?v=cXbRmfd0BHU",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-064"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=135",
+      "https://www.youtube.com/watch?v=l_RLeBR1_hc",
+      "https://www.youtube.com/watch?v=cXbRmfd0BHU"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-064",
+    "offering_key": [
+      "KOREA",
+      "전산수학1",
+      "2025-1",
+      "유용재"
+    ]
+  },
+  {
+    "id": "KOREA-V003",
+    "school": "KOREA",
+    "department": "공학 >전기ㆍ전자 >전파공학",
+    "course": "디지털통신",
+    "instructor": "고영채",
+    "year": 2025,
+    "semester": 2,
+    "term": "2025-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=162",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "디지털통신 1주차 1차시",
+        "url": "https://www.youtube.com/watch?v=K6upWaUXxdY",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-065"
+      },
+      {
+        "label": "디지털통신 2주차 1차시",
+        "url": "https://www.youtube.com/watch?v=iQmZBwG9_vA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-065"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=162",
+      "https://www.youtube.com/watch?v=K6upWaUXxdY",
+      "https://www.youtube.com/watch?v=iQmZBwG9_vA"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-065",
+    "offering_key": [
+      "KOREA",
+      "디지털통신",
+      "2025-2",
+      "고영채"
+    ]
+  },
+  {
+    "id": "KOREA-V004",
+    "school": "KOREA",
+    "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
+    "course": "수리물리학",
+    "instructor": "최준곤",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=123",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW+] 수리물리학 1주차 1차시",
+        "url": "https://www.youtube.com/watch?v=I2KQVGVLnTk",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-066"
+      },
+      {
+        "label": "[KUOCW+] 수리물리학 2주차 1차시",
+        "url": "https://www.youtube.com/watch?v=jbXfFzUr4zM",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-066"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=123",
+      "https://www.youtube.com/watch?v=I2KQVGVLnTk",
+      "https://www.youtube.com/watch?v=jbXfFzUr4zM"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-066",
+    "offering_key": [
+      "KOREA",
+      "수리물리학",
+      "2024-1",
+      "최준곤"
+    ]
+  },
+  {
+    "id": "KOREA-V005",
+    "school": "KOREA",
+    "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
+    "course": "물성전자공학",
+    "instructor": "김규태",
+    "year": 2024,
+    "semester": 2,
+    "term": "2024-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=128",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW+] 물성전자공학 1주차 1차시",
+        "url": "https://www.youtube.com/watch?v=W8uW0JqNxsk",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-067"
+      },
+      {
+        "label": "[KUOCW+] 물성전자공학 2주차 1차시",
+        "url": "https://www.youtube.com/watch?v=HkUfu8tUbfw",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-067"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=128",
+      "https://www.youtube.com/watch?v=W8uW0JqNxsk",
+      "https://www.youtube.com/watch?v=HkUfu8tUbfw"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-067",
+    "offering_key": [
+      "KOREA",
+      "물성전자공학",
+      "2024-2",
+      "김규태"
+    ]
+  },
+  {
+    "id": "KOREA-V006",
+    "school": "KOREA",
+    "department": "공학 >정밀ㆍ에너지 >반도체학",
+    "course": "반도체공학 I",
+    "instructor": "김규태",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=122",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 반도체공학I 1주차 2차시 (240306)",
+        "url": "https://www.youtube.com/watch?v=TfaufPCBfxA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-068"
+      },
+      {
+        "label": "[KUOCW] 반도체공학I 2주차 2차시 (240313)",
+        "url": "https://www.youtube.com/watch?v=RKZK4bAps_Y",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-068"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=122",
+      "https://www.youtube.com/watch?v=TfaufPCBfxA",
+      "https://www.youtube.com/watch?v=RKZK4bAps_Y"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-068",
+    "offering_key": [
+      "KOREA",
+      "반도체공학i",
+      "2024-1",
+      "김규태"
+    ]
+  },
+  {
+    "id": "KOREA-V007",
+    "school": "KOREA",
+    "department": "공학 >컴퓨터ㆍ통신 >컴퓨터과학",
+    "course": "데이터과학",
+    "instructor": "유용재",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=96",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=ffd2bb40-2ba0-47a2-848d-44a18276c1d8",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-069"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=13f80006-1e5a-4575-8fe9-868c99518819",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-069"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=96",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=ffd2bb40-2ba0-47a2-848d-44a18276c1d8",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=13f80006-1e5a-4575-8fe9-868c99518819"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-069",
+    "offering_key": [
+      "KOREA",
+      "데이터과학",
+      "2024-1",
+      "유용재"
+    ]
+  },
+  {
+    "id": "KOREA-V008",
+    "school": "KOREA",
+    "department": "공학 >컴퓨터ㆍ통신 >컴퓨터과학",
+    "course": "자료구조",
+    "instructor": "유용재",
+    "year": 2023,
+    "semester": 1,
+    "term": "2023-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=170",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 자료구조 2주차 1차시 (230309)",
+        "url": "https://www.youtube.com/watch?v=-kjd6PPeihw",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-070"
+      },
+      {
+        "label": "[KUOCW] 자료구조 4주차 1차시 (230323)",
+        "url": "https://www.youtube.com/watch?v=B1ZSqOtRwQ0",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-070"
+      }
+    ],
+    "related_ids": [
+      "KOREA-KU007"
+    ],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=170",
+      "https://www.youtube.com/watch?v=-kjd6PPeihw",
+      "https://www.youtube.com/watch?v=B1ZSqOtRwQ0"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-070",
+    "offering_key": [
+      "KOREA",
+      "자료구조",
+      "2023-1",
+      "유용재"
+    ]
+  },
+  {
+    "id": "KOREA-V009",
+    "school": "KOREA",
+    "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
+    "course": "양자역학I",
+    "instructor": "최준곤",
+    "year": 2023,
+    "semester": 1,
+    "term": "2023-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=172",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 양자역학 1주차 1차시 (230302)",
+        "url": "https://www.youtube.com/watch?v=nTQfe9qVwbQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-071"
+      },
+      {
+        "label": "[KUOCW] 양자역학 2주차 2차시 (230309)",
+        "url": "https://www.youtube.com/watch?v=M2kufWYRmkQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-071"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=172",
+      "https://www.youtube.com/watch?v=nTQfe9qVwbQ",
+      "https://www.youtube.com/watch?v=M2kufWYRmkQ"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-071",
+    "offering_key": [
+      "KOREA",
+      "양자역학i",
+      "2023-1",
+      "최준곤"
+    ]
+  },
+  {
+    "id": "KOREA-V010",
+    "school": "KOREA",
+    "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
+    "course": "일반물리학및연습I",
+    "instructor": "최준곤",
+    "year": 2023,
+    "semester": 1,
+    "term": "2023-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=163",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 일반물리연습 2주차 1차시 (230307)",
+        "url": "https://www.youtube.com/watch?v=BVw6Xe8RIsM",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-072"
+      },
+      {
+        "label": "[KUOCW] 일반물리연습 3주차 1차시 (230314)",
+        "url": "https://www.youtube.com/watch?v=MXMQNUo4f94",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-072"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=163",
+      "https://www.youtube.com/watch?v=BVw6Xe8RIsM",
+      "https://www.youtube.com/watch?v=MXMQNUo4f94"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-072",
+    "offering_key": [
+      "KOREA",
+      "일반물리학및연습i",
+      "2023-1",
+      "최준곤"
+    ]
+  },
+  {
+    "id": "KOREA-V011",
+    "school": "KOREA",
+    "department": "공학 >컴퓨터ㆍ통신 >컴퓨터과학",
+    "course": "알고리즘",
+    "instructor": "유용재",
+    "year": 2023,
+    "semester": 2,
+    "term": "2023-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=171",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "KUOCW 알고리즘 1주차 1차시 (230908)",
+        "url": "https://www.youtube.com/watch?v=3i6bae3Y7DE",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-073"
+      },
+      {
+        "label": "[KUOCW] 알고리즘 4주차 1차시 (230922)",
+        "url": "https://www.youtube.com/watch?v=DD1FFQPUlhA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-073"
+      }
+    ],
+    "related_ids": [
+      "KOREA-KU008"
+    ],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=171",
+      "https://www.youtube.com/watch?v=3i6bae3Y7DE",
+      "https://www.youtube.com/watch?v=DD1FFQPUlhA"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-073",
+    "offering_key": [
+      "KOREA",
+      "알고리즘",
+      "2023-2",
+      "유용재"
+    ]
+  },
+  {
+    "id": "KOREA-V012",
+    "school": "KOREA",
+    "department": "공학 >컴퓨터ㆍ통신 >정보과학",
+    "course": "미래모빌리티기술",
+    "instructor": "김중헌",
+    "year": 2022,
+    "semester": 1,
+    "term": "2022-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=167",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 2022-1 미래모빌리티기술1 2주차 2차시 (220310)",
+        "url": "https://www.youtube.com/watch?v=TJfM5G85Tak",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-074"
+      },
+      {
+        "label": "[KUOCW] 2022-1 미래모빌리티기술 3 3주차 2차시 (220317)",
+        "url": "https://www.youtube.com/watch?v=hEc_4oc96jM",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-074"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=167",
+      "https://www.youtube.com/watch?v=TJfM5G85Tak",
+      "https://www.youtube.com/watch?v=hEc_4oc96jM"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-074",
+    "offering_key": [
+      "KOREA",
+      "미래모빌리티기술",
+      "2022-1",
+      "김중헌"
+    ]
+  },
+  {
+    "id": "KOREA-V013",
+    "school": "KOREA",
+    "department": "공학 >컴퓨터ㆍ통신 >컴퓨터공학",
+    "course": "컴퓨터프로그래밍Ⅱ",
+    "instructor": "유용재",
+    "year": 2022,
+    "semester": 2,
+    "term": "2022-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=16",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=17b9d458-9fde-4764-97c0-dec3ef433c6c",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2022-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-075"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=684d7900-edbe-4e86-bc3d-d36d1e07e05c",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2022-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-075"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=16",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=17b9d458-9fde-4764-97c0-dec3ef433c6c",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=684d7900-edbe-4e86-bc3d-d36d1e07e05c"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-075",
+    "offering_key": [
+      "KOREA",
+      "컴퓨터프로그래밍ⅱ",
+      "2022-2",
+      "유용재"
+    ]
+  },
+  {
+    "id": "KOREA-V014",
+    "school": "KOREA",
+    "department": "공학 >컴퓨터ㆍ통신 >컴퓨터공학",
+    "course": "컴퓨터언어및실습",
+    "instructor": "김중헌",
+    "year": 2022,
+    "semester": 2,
+    "term": "2022-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=168",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 컴퓨터언어및실습 1주차 1차시 (220907)",
+        "url": "https://www.youtube.com/watch?v=rm9PkOf2X54",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-076"
+      },
+      {
+        "label": "[KUOCW] 컴퓨터언어및실습 3주차 1차시(220921)",
+        "url": "https://www.youtube.com/watch?v=TicEvFOFI1Q",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-076"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=168",
+      "https://www.youtube.com/watch?v=rm9PkOf2X54",
+      "https://www.youtube.com/watch?v=TicEvFOFI1Q"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-076",
+    "offering_key": [
+      "KOREA",
+      "컴퓨터언어및실습",
+      "2022-2",
+      "김중헌"
+    ]
+  },
+  {
+    "id": "KOREA-V015",
+    "school": "KOREA",
+    "department": "의약학 >치료보건 >환경보건학",
+    "course": "환경위해성평가",
+    "instructor": "서지훈",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=147",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 서지훈 환경위해성평가 1주차 1차시 (210907)",
+        "url": "https://www.youtube.com/watch?v=6XUfs4mNEW8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-077"
+      },
+      {
+        "label": "[KUOCW] 서지훈 환경위해성평가 3주차 1차시 (211001)",
+        "url": "https://www.youtube.com/watch?v=P8329sIgeY0",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-077"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=147",
+      "https://www.youtube.com/watch?v=6XUfs4mNEW8",
+      "https://www.youtube.com/watch?v=P8329sIgeY0"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-077",
+    "offering_key": [
+      "KOREA",
+      "환경위해성평가",
+      "2021-2",
+      "서지훈"
+    ]
+  },
+  {
+    "id": "KOREA-V016",
+    "school": "KOREA",
+    "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
+    "course": "수리물리학",
+    "instructor": "박규환",
+    "year": 2020,
+    "semester": 1,
+    "term": "2020-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=29",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=ba9f44e8-2ecb-493b-8472-31577fc9d16c",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-079"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=377402f4-ba98-48f4-be50-5dd483f1d4c3",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-079"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=29",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=ba9f44e8-2ecb-493b-8472-31577fc9d16c",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=377402f4-ba98-48f4-be50-5dd483f1d4c3"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-079",
+    "offering_key": [
+      "KOREA",
+      "수리물리학",
+      "2020-1",
+      "박규환"
+    ]
+  },
+  {
+    "id": "KOREA-V017",
+    "school": "KOREA",
+    "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >지리학",
+    "course": "자연과 인간생활",
+    "instructor": "정아라",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=31",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=b80d874e-caa2-42be-a9fa-9bfbd17b00df",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-080"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=cee80b08-37e5-4467-89a9-c390ae69ca65",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-080"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=31",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=b80d874e-caa2-42be-a9fa-9bfbd17b00df",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=cee80b08-37e5-4467-89a9-c390ae69ca65"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-080",
+    "offering_key": [
+      "KOREA",
+      "자연과인간생활",
+      "2020-2",
+      "정아라"
+    ]
+  },
+  {
+    "id": "KOREA-V018",
+    "school": "KOREA",
+    "department": "공학 >컴퓨터ㆍ통신 >컴퓨터공학",
+    "course": "컴퓨터구조",
+    "instructor": "구건재",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=178",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 컴퓨터구조 구건재 1주차 1차시 (20200902)",
+        "url": "https://www.youtube.com/watch?v=ThFhymPlmcg",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-081"
+      },
+      {
+        "label": "[KUOCW] 구건재 컴퓨터구조 2주차 2차시 (200909)",
+        "url": "https://www.youtube.com/watch?v=GgfrbAgQzMo",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-081"
+      }
+    ],
+    "related_ids": [
+      "KOREA-KU009"
+    ],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=178",
+      "https://www.youtube.com/watch?v=ThFhymPlmcg",
+      "https://www.youtube.com/watch?v=GgfrbAgQzMo"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-081",
+    "offering_key": [
+      "KOREA",
+      "컴퓨터구조",
+      "2020-2",
+      "구건재"
+    ]
+  },
+  {
+    "id": "KOREA-V019",
+    "school": "KOREA",
+    "department": "자연과학 >생물ㆍ화학ㆍ환경 >환경공학",
+    "course": "식물, 인간, 환경",
+    "instructor": "심우경",
+    "year": 2016,
+    "semester": 1,
+    "term": "2016-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=150",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW]심우경_식물, 인간, 환경(1강)",
+        "url": "https://www.youtube.com/watch?v=4BdNK16BXNA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2016-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-085"
+      },
+      {
+        "label": "[KUOCW]심우경_식물, 인간, 환경(3강)",
+        "url": "https://www.youtube.com/watch?v=tobXcboiW94",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2016-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-085"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=150",
+      "https://www.youtube.com/watch?v=4BdNK16BXNA",
+      "https://www.youtube.com/watch?v=tobXcboiW94"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-085",
+    "offering_key": [
+      "KOREA",
+      "식물인간환경",
+      "2016-1",
+      "심우경"
+    ]
+  },
+  {
+    "id": "KOREA-V020",
+    "school": "KOREA",
+    "department": "자연과학 >생물ㆍ화학ㆍ환경 >환경공학",
+    "course": "세계의 정원문화",
+    "instructor": "심우경",
+    "year": 2015,
+    "semester": 2,
+    "term": "2015-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=149",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 심우경_세계의 정원문화 1강",
+        "url": "https://www.youtube.com/watch?v=l-aSykCZ9Ao",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-090"
+      },
+      {
+        "label": "[KUOCW] 심우경_세계의 정원문화 3강",
+        "url": "https://www.youtube.com/watch?v=5TZ2q0YHHBM",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-090"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=149",
+      "https://www.youtube.com/watch?v=l-aSykCZ9Ao",
+      "https://www.youtube.com/watch?v=5TZ2q0YHHBM"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-090",
+    "offering_key": [
+      "KOREA",
+      "세계의정원문화",
+      "2015-2",
+      "심우경"
+    ]
+  },
+  {
+    "id": "KOREA-V021",
+    "school": "KOREA",
+    "department": "사회과학 >경영ㆍ경제 >경영학",
+    "course": "경영통계",
+    "instructor": "박광태",
+    "year": 2014,
+    "semester": 2,
+    "term": "2014-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=169",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KU OCW] 박광태 경영통계 140903",
+        "url": "https://www.youtube.com/watch?v=14uz1tAs5-U",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-095"
+      },
+      {
+        "label": "[KU OCW] 박광태 경영통계 140917",
+        "url": "https://www.youtube.com/watch?v=Mmb3HhxRXsY",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-095"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=169",
+      "https://www.youtube.com/watch?v=14uz1tAs5-U",
+      "https://www.youtube.com/watch?v=Mmb3HhxRXsY"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-095",
+    "offering_key": [
+      "KOREA",
+      "경영통계",
+      "2014-2",
+      "박광태"
+    ]
+  },
+  {
+    "id": "KOREA-V022",
+    "school": "KOREA",
+    "department": "자연과학 >생물ㆍ화학ㆍ환경 >생명공학",
+    "course": "생명공학과 미래사회",
+    "instructor": "고영규",
+    "year": 2012,
+    "semester": 2,
+    "term": "2012-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=160",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 고영규 생명공학과미래사회(120827)",
+        "url": "https://www.youtube.com/watch?v=uyDoqAq8TMs",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-101"
+      },
+      {
+        "label": "[KUOCW] 고영규 생명공학과미래사회(120903)",
+        "url": "https://www.youtube.com/watch?v=ZbqXhB-HQ1s",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-101"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=160",
+      "https://www.youtube.com/watch?v=uyDoqAq8TMs",
+      "https://www.youtube.com/watch?v=ZbqXhB-HQ1s"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-101",
+    "offering_key": [
+      "KOREA",
+      "생명공학과미래사회",
+      "2012-2",
+      "고영규"
+    ]
+  },
+  {
+    "id": "KOREA-V023",
+    "school": "KOREA",
+    "department": "인문과학 >인문과학기타 >사학",
+    "course": "전쟁과 인간",
+    "instructor": "민경현",
+    "year": 2025,
+    "semester": 2,
+    "term": "2025-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=194",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "전쟁과인간 2주차",
+        "url": "https://www.youtube.com/watch?v=U2ix6eyelkQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-102"
+      },
+      {
+        "label": "전쟁과인간 7주차",
+        "url": "https://www.youtube.com/watch?v=-iPq601YMug",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-102"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=194",
+      "https://www.youtube.com/watch?v=U2ix6eyelkQ",
+      "https://www.youtube.com/watch?v=-iPq601YMug"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-102",
+    "offering_key": [
+      "KOREA",
+      "전쟁과인간",
+      "2025-2",
+      "민경현"
+    ]
+  },
+  {
+    "id": "KOREA-V024",
+    "school": "KOREA",
+    "department": "사회과학 >법률 >사법학",
+    "course": "형법",
+    "instructor": "정승환",
+    "year": 2025,
+    "semester": 2,
+    "term": "2025-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=195",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "형법 1주차 2차시",
+        "url": "https://www.youtube.com/watch?v=Tjs_NTq3ofI",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-103"
+      },
+      {
+        "label": "형법 2주차 2차시",
+        "url": "https://www.youtube.com/watch?v=Xk0PqsIZWF0",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-103"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=195",
+      "https://www.youtube.com/watch?v=Tjs_NTq3ofI",
+      "https://www.youtube.com/watch?v=Xk0PqsIZWF0"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-103",
+    "offering_key": [
+      "KOREA",
+      "형법",
+      "2025-2",
+      "정승환"
+    ]
+  },
+  {
+    "id": "KOREA-V025",
+    "school": "KOREA",
+    "department": "인문과학 >언어ㆍ문학 >국어국문학",
+    "course": "현대비평론",
+    "instructor": "오형엽",
+    "year": 2025,
+    "semester": 1,
+    "term": "2025-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=134",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "현대비평론 1주차 2차시",
+        "url": "https://www.youtube.com/watch?v=j5EMeNGFnkw",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-104"
+      },
+      {
+        "label": "현대비평론 2주차 2차시",
+        "url": "https://www.youtube.com/watch?v=DLuEYujtSyo",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-104"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=134",
+      "https://www.youtube.com/watch?v=j5EMeNGFnkw",
+      "https://www.youtube.com/watch?v=DLuEYujtSyo"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-104",
+    "offering_key": [
+      "KOREA",
+      "현대비평론",
+      "2025-1",
+      "오형엽"
+    ]
+  },
+  {
+    "id": "KOREA-V026",
+    "school": "KOREA",
+    "department": "인문과학 >언어ㆍ문학 >서어서문학",
+    "course": "스페인 사회와 영화",
+    "instructor": "백승욱",
+    "year": 2024,
+    "semester": 2,
+    "term": "2024-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=132",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW+] 스페인 사회와 영화 1주차 2차시",
+        "url": "https://www.youtube.com/watch?v=nxJqi80Jkqg",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-105"
+      },
+      {
+        "label": "[KUOCW+] 스페인 사회와 영화 2주차 2차시",
+        "url": "https://www.youtube.com/watch?v=NFBnHcXFgSk",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-105"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=132",
+      "https://www.youtube.com/watch?v=nxJqi80Jkqg",
+      "https://www.youtube.com/watch?v=NFBnHcXFgSk"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-105",
+    "offering_key": [
+      "KOREA",
+      "스페인사회와영화",
+      "2024-2",
+      "백승욱"
+    ]
+  },
+  {
+    "id": "KOREA-V027",
+    "school": "KOREA",
+    "department": "인문과학 >언어ㆍ문학 >영어영문학",
+    "course": "영미시연구",
+    "instructor": "장성현",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=126",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 영미시연구 1주차 2차시 (240306)",
+        "url": "https://www.youtube.com/watch?v=_F3sPwwBHlY",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-106"
+      },
+      {
+        "label": "[KUOCW] 영미시연구 2주차 2차시 (240313)",
+        "url": "https://www.youtube.com/watch?v=rWuUHuEYadA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-106"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=126",
+      "https://www.youtube.com/watch?v=_F3sPwwBHlY",
+      "https://www.youtube.com/watch?v=rWuUHuEYadA"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-106",
+    "offering_key": [
+      "KOREA",
+      "영미시연구",
+      "2024-1",
+      "장성현"
+    ]
+  },
+  {
+    "id": "KOREA-V028",
+    "school": "KOREA",
+    "department": "인문과학 >언어ㆍ문학 >국어국문학",
+    "course": "한국 근대문학과 역사적 기억",
+    "instructor": "강은진",
+    "year": 2024,
+    "semester": 2,
+    "term": "2024-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=131",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW+] 한국근대문학과 역사적 기억 1주차 2차시",
+        "url": "https://www.youtube.com/watch?v=t9zQBP0CqIw",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-107"
+      },
+      {
+        "label": "[KUOCW+] 한국근대문학과 역사적 기억 2주차 2차시",
+        "url": "https://www.youtube.com/watch?v=XQGwW4BkUew",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-107"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=131",
+      "https://www.youtube.com/watch?v=t9zQBP0CqIw",
+      "https://www.youtube.com/watch?v=XQGwW4BkUew"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-107",
+    "offering_key": [
+      "KOREA",
+      "한국근대문학과역사적기억",
+      "2024-2",
+      "강은진"
+    ]
+  },
+  {
+    "id": "KOREA-V029",
+    "school": "KOREA",
+    "department": "인문과학 >언어ㆍ문학 >국어국문학",
+    "course": "현대문학사",
+    "instructor": "오형엽",
+    "year": 2024,
+    "semester": 2,
+    "term": "2024-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=129",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "현대문학사 1주차 2차시",
+        "url": "https://www.youtube.com/watch?v=-M0jhDJmDMU",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-108"
+      },
+      {
+        "label": "현대문학사 2주차 2차시",
+        "url": "https://www.youtube.com/watch?v=oOzxNikf1-Y",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-108"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=129",
+      "https://www.youtube.com/watch?v=-M0jhDJmDMU",
+      "https://www.youtube.com/watch?v=oOzxNikf1-Y"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-108",
+    "offering_key": [
+      "KOREA",
+      "현대문학사",
+      "2024-2",
+      "오형엽"
+    ]
+  },
+  {
+    "id": "KOREA-V030",
+    "school": "KOREA",
+    "department": "인문과학 >언어ㆍ문학 >국어국문학",
+    "course": "현대문학작품론",
+    "instructor": "오형엽",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=125",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 현대문학작품론 1주차 2차시 (240307)",
+        "url": "https://www.youtube.com/watch?v=zwx8H9qOujc",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-109"
+      },
+      {
+        "label": "[KUOCW] 현대문학작품론 2주차 2차시 (240314)",
+        "url": "https://www.youtube.com/watch?v=jmy_dcgfsKg",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-109"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=125",
+      "https://www.youtube.com/watch?v=zwx8H9qOujc",
+      "https://www.youtube.com/watch?v=jmy_dcgfsKg"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-109",
+    "offering_key": [
+      "KOREA",
+      "현대문학작품론",
+      "2024-1",
+      "오형엽"
+    ]
+  },
+  {
+    "id": "KOREA-V031",
+    "school": "KOREA",
+    "department": "사회과학 >사회과학기타 >사회학",
+    "course": "현대한국",
+    "instructor": "김은기",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=98",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=68cc667e-3906-4c37-88b7-72877bc70549",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-110"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=b2dd2d03-4f3f-4694-b4dc-750e53372a9a",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "a-110"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=98",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=68cc667e-3906-4c37-88b7-72877bc70549",
+      "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=b2dd2d03-4f3f-4694-b4dc-750e53372a9a"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-110",
+    "offering_key": [
+      "KOREA",
+      "현대한국",
+      "2024-1",
+      "김은기"
+    ]
+  },
+  {
+    "id": "KOREA-V032",
+    "school": "KOREA",
+    "department": "사회과학 >사회과학기타 >사회학",
+    "course": "현대식품생산과 소비의 사회학",
+    "instructor": "김철규",
+    "year": 2023,
+    "semester": 2,
+    "term": "2023-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=143",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 현대식품생산과소비의사회학 1주차 1차시 (230906)",
+        "url": "https://www.youtube.com/watch?v=WHQjj0fXqe8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-113"
+      },
+      {
+        "label": "KUOCW 현대식품생산과소비의사회학 2주차 2차시 (230913)",
+        "url": "https://www.youtube.com/watch?v=fxG4FQR44ho",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-113"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=143",
+      "https://www.youtube.com/watch?v=WHQjj0fXqe8",
+      "https://www.youtube.com/watch?v=fxG4FQR44ho"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-113",
+    "offering_key": [
+      "KOREA",
+      "현대식품생산과소비의사회학",
+      "2023-2",
+      "김철규"
+    ]
+  },
+  {
+    "id": "KOREA-V033",
+    "school": "KOREA",
+    "department": "인문과학 >인문과학기타 >러시아학",
+    "course": "러시아정교와사상",
+    "instructor": "임혜영",
+    "year": 2022,
+    "semester": 1,
+    "term": "2022-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=180",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 러시아정교와사상 1강 (220314)",
+        "url": "https://www.youtube.com/watch?v=UJAmMRoJfXU",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-114"
+      },
+      {
+        "label": "[KUOCW] 러시아정교와사상 3강 (220321)",
+        "url": "https://www.youtube.com/watch?v=tyIqTynXpEM",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-114"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=180",
+      "https://www.youtube.com/watch?v=UJAmMRoJfXU",
+      "https://www.youtube.com/watch?v=tyIqTynXpEM"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-114",
+    "offering_key": [
+      "KOREA",
+      "러시아정교와사상",
+      "2022-1",
+      "임혜영"
+    ]
+  },
+  {
+    "id": "KOREA-V034",
+    "school": "KOREA",
+    "department": "인문과학 >언어ㆍ문학 >러시아어문학",
+    "course": "러시아문학사2",
+    "instructor": "최정현",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=177",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 최정현 러시아문학사2 1주차 1차시 (210908)",
+        "url": "https://www.youtube.com/watch?v=bY-xfo13MGE",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-115"
+      },
+      {
+        "label": "[KUOCW] 최정현 러시아 문학사2 2주차 1차시 (210915)",
+        "url": "https://www.youtube.com/watch?v=_iPCSQ-LHiA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-115"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=177",
+      "https://www.youtube.com/watch?v=bY-xfo13MGE",
+      "https://www.youtube.com/watch?v=_iPCSQ-LHiA"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-115",
+    "offering_key": [
+      "KOREA",
+      "러시아문학사2",
+      "2021-2",
+      "최정현"
+    ]
+  },
+  {
+    "id": "KOREA-V035",
+    "school": "KOREA",
+    "department": "인문과학 >언어ㆍ문학 >불어불문학",
+    "course": "프랑스 고전시",
+    "instructor": "김준현",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=165",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[KUOCW] 김준현 프랑스 고전시(210908)_기욤 아폴리네르, 미라보 다리",
+        "url": "https://www.youtube.com/watch?v=ffF9_3i0ZVI",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-116"
+      },
+      {
+        "label": "[KUOCW] 김준현 프랑스 고전시(210915)_기욤 아폴리네르, 상형시 넥타이와 시계",
+        "url": "https://www.youtube.com/watch?v=smJVxhivd8M",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-116"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=165",
+      "https://www.youtube.com/watch?v=ffF9_3i0ZVI",
+      "https://www.youtube.com/watch?v=smJVxhivd8M"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-116",
+    "offering_key": [
+      "KOREA",
+      "프랑스고전시",
+      "2021-2",
+      "김준현"
+    ]
+  },
+  {
+    "id": "KOREA-V036",
+    "school": "KOREA",
+    "department": "산업경영공학부 (DSBA lab)",
+    "course": "Multivariate Data Analysis (다변량데이터분석, undergraduate)",
+    "instructor": "강필성 (Pilsung Kang)",
+    "year": 2020,
+    "semester": 1,
+    "term": "2020-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/watch?v=o9uEVxzFeR0",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "01_Introduction_to_Multivariate_Data_Analysis_Part_1_Kor",
+        "url": "https://www.youtube.com/watch?v=o9uEVxzFeR0",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-117"
+      },
+      {
+        "label": "03-3: Logistic Regression - Interpretation",
+        "url": "https://www.youtube.com/watch?v=0rQC7_lShzs",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-117"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/watch?v=o9uEVxzFeR0",
+      "https://www.youtube.com/watch?v=0rQC7_lShzs"
+    ],
+    "notes": "2020년 고려대 녹화 표본. 이후 실습 영상은 제외했습니다.",
+    "reason": "admitted",
+    "source_ref": "a-117",
+    "offering_key": [
+      "KOREA",
+      "multivariatedataanalysis다변량데이터분석undergraduate",
+      "2020-1",
+      "강필성"
+    ]
+  },
+  {
+    "id": "KOREA-V037",
+    "school": "KOREA",
+    "department": "산업경영공학부 (DSBA lab)",
+    "course": "Business Analytics (Graduate, IME654)",
+    "instructor": "강필성 (Pilsung Kang)",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLetSlH8YjIfWMdw9AuLR5ybkVvGcoG2EW",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLetSlH8YjIfWMdw9AuLR5ybkVvGcoG2EW",
+    "episodes": [
+      {
+        "label": "01-1: Dimensionality Reduction Overview",
+        "url": "https://www.youtube.com/watch?v=ytRmxBvyGG0",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-118"
+      },
+      {
+        "label": "04-1: Ensemble Learning - Overview",
+        "url": "https://www.youtube.com/watch?v=1OEeguDBsLU",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-118"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLetSlH8YjIfWMdw9AuLR5ybkVvGcoG2EW",
+      "https://www.youtube.com/watch?v=ytRmxBvyGG0",
+      "https://www.youtube.com/watch?v=1OEeguDBsLU"
+    ],
+    "notes": "채널 이름이 바뀌었습니다. 대학 표기는 과목 홈페이지와 강의계획서를 따릅니다.",
+    "reason": "admitted",
+    "source_ref": "a-118",
+    "offering_key": [
+      "KOREA",
+      "ime654",
+      "2020-2",
+      "강필성"
+    ]
+  },
+  {
+    "id": "KOREA-V038",
+    "school": "KOREA",
+    "department": "산업경영공학부 (DSBA lab)",
+    "course": "Business Analytics (Graduate, ITS504)",
+    "instructor": "강필성 (Pilsung Kang)",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLetSlH8YjIfXMOuS4piqzJRvSZorDnNUm",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLetSlH8YjIfXMOuS4piqzJRvSZorDnNUm",
+    "episodes": [
+      {
+        "label": "01-1: Introduction Data Science Overview",
+        "url": "https://www.youtube.com/watch?v=_ZQraxlhfNE",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-119"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLetSlH8YjIfXMOuS4piqzJRvSZorDnNUm",
+      "https://www.youtube.com/watch?v=_ZQraxlhfNE"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "a-119",
+    "offering_key": [
+      "KOREA",
+      "its504",
+      "2020-2",
+      "강필성"
+    ]
+  },
+  {
+    "id": "KOREA-V039",
+    "school": "KOREA",
+    "department": "산업경영공학부 (DSBA lab)",
+    "course": "Unstructured Data Analysis / Text Analytics (Graduate)",
+    "instructor": "강필성 (Pilsung Kang)",
+    "year": 2020,
+    "semester": 1,
+    "term": "2020-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/watch?v=0Cd1bbD1CUE",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "09-1: Document Classification - Vector Space Models",
+        "url": "https://www.youtube.com/watch?v=0Cd1bbD1CUE",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "a-121"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/watch?v=0Cd1bbD1CUE"
+    ],
+    "notes": "2020~2021년 고려대 영상 가운데 확인한 회차입니다.",
+    "reason": "admitted",
+    "source_ref": "a-121",
+    "offering_key": [
+      "KOREA",
+      "unstructureddataanalysistextanalyticsgraduate",
+      "2020-1",
+      "강필성"
+    ]
+  }
+]

@@ -74,7 +74,15 @@
         "reason": "익명 보기 HTTP401; 일반 다운로드도 PDF 대신 로그인 화면으로 이동해 본문 미확인",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "최수연"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -119,7 +127,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "lectures의 설명 txt/Coq 코드와 1–3번 연습 스켈레톤을 구분해 확인했다."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "허충길"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -159,7 +175,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "xv6 과제 명세·스켈레톤은 확인. 운영체제 이론 강의 슬라이드는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김진수"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -236,7 +260,15 @@
         "kind": "recheck",
         "result": "2026-11-25T04:25:26Z L1-intro.pdf 시도 1(최대 3회, 성공 시 중단)(Range bytes=0-65535): HTTP 206 65536바이트, Content-Range bytes 0-65535/182083, 본문이 %PDF로 시작. 성공."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "강유"
+    }
   },
   {
     "department": "통계학과",
@@ -273,7 +305,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "2026 강의 PDF 표지 확인. 과제 메뉴의 hw_2017 폴더가 비어 있어 과제 공개로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -318,7 +358,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "lecture-slides와 assignments 7개 하위 폴더 확인. README는 과제를 성적에 반영하지 않는다고 명시."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "허충길"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -376,7 +424,15 @@
         "kind": "recheck",
         "result": "2026-11-04 수업 페이지·강의 개요PDF2개·hw1.pdf가200이며 실제 연습 문제 본문 확인. 이전 재접속 실패는 이번에 회복했다."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이광근"
+    }
   },
   {
     "department": "수리과학부",
@@ -413,7 +469,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "확인한 것은 강의노트다. 노트 안의 예제·연습문제를 제출 과제로 확인한 것은 아니다."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "황준호(Junho Peter Whang)"
+    }
   },
   {
     "department": "컴퓨터공학부·AI 관련",
@@ -450,7 +514,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "Drive 슬라이드 연결과 Lab1–5 설명·실습 코드. 직접 읽은 Lab1 README는 이미 구현된 PI/VI 실행 예제이며 제출 과제·스켈레톤이라는 근거가 없어 과제로 세지 않음. 슬라이드별 다운로드는 미검증."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "전기정보공학부",
@@ -490,7 +562,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "프로젝트 매뉴얼·실험 과제/예비보고서·여러 연도 시험 사본. 과제 매뉴얼을 이론 강의노트로 중복 계산하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "산업공학 관련(개설학과 미확정)",
@@ -529,7 +609,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -568,7 +656,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "HW3 qmd의 문제 지시 확인. 같은 학기 전체 강의노트는 이 저장소에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "원중호"
+    }
   },
   {
     "department": "통계학과",
@@ -605,7 +701,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "Lec-15 표지 2026 봄 확인. 과거 자료와 함께 있으며 제출 과제 공개는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -654,7 +758,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "slides와 assignments·project·practice-materials 폴더가 분리되어 있다."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "허충길"
+    }
   },
   {
     "department": "수리과학부",
@@ -706,7 +818,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "26회 노트 링크와 과제1–3 PDF. 노트1·2/과제1–3 표본을 확인했으며 전체 노트 완비 검증은 아님."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이다빈"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -746,7 +866,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "PA1–5의 배포 코드 중심. 강의 슬라이드/전체 설명은 일부 eTL 안내여서 공개 강의자료로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -816,7 +944,15 @@
         "reason": "익명 보기401·다운로드 로그인 화면; 본문 미확인",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "최수연"
+    }
   },
   {
     "department": "통계학과",
@@ -864,7 +1000,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "HTML/ipynb 강의노트와 HW1–3/qmd. HW4는 일정의 텍스트만 있어 확보한 과제로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "원중호"
+    }
   },
   {
     "department": "통계학과",
@@ -901,7 +1045,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "PDF 강의자료. 수업 예제·일반 실습은 제출 과제라고 단정하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김지수"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -959,7 +1111,15 @@
         "kind": "recheck",
         "result": "2026-11-04 수업 페이지·강의노트PDF207쪽·HW1/2 PDF가200이며 문제 본문 확인. 이전 재접속 실패는 이번에 회복했다."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이광근"
+    }
   },
   {
     "department": "통계학과·AI 협동과정",
@@ -996,7 +1156,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김지수"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1041,7 +1209,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "CoqTheory.md가 실제 평가/타이핑 규칙 노트이며 1–4번 Coq 연습 폴더도 있다. 미채점·자율학습용 연습문제/스켈레톤 자료로 포함. 외부 교재 링크만을 강의자료로 센 것이 아님."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "허충길"
+    }
   },
   {
     "department": "수리과학부",
@@ -1093,7 +1269,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "노트26회 링크·과제1–4·프로젝트. 노트 일부와 과제 표본을 확인한 범위다."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이다빈"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1134,7 +1318,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "공개 슬라이드·계획서. 제출 과제 문제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이광근"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1179,7 +1371,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "lecture-part1–4 PDF와 Assignment 폴더의 과제·시험 하위 폴더가 있다. README의 TBD와 실제 파일 존재를 구분."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "허충길"
+    }
   },
   {
     "department": "통계학과",
@@ -1216,7 +1416,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김지수"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1256,7 +1464,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "문제 PDF와 학생 코드·보고서. 강의노트는 미확인. 과제 PDF에 강좌 외 공유 제한 문구가 있음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "전기정보공학부",
@@ -1296,7 +1512,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "연구실 프로젝트 뼈대와 학생 fork의 문제 PDF·구현. 컴파일러 이론 강의노트는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "문수묵"
+    }
   },
   {
     "department": "수리과학부",
@@ -1333,7 +1557,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "황준호(Junho Peter Whang)"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1372,7 +1604,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "Human Motion HW1–3 배포 실습 코드. 해당 강좌의 강의노트는 이 과제 저장소에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1412,7 +1652,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "HW1–4 문제 PDF·학생 코드. 강의 슬라이드는 이 보관본에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -1449,7 +1697,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 PDF와 R/Rmd/HTML 실습 예제. 과제라는 지시·공개 문제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김지수"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1486,7 +1742,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "lectures.html의 PDF는 공개. assignments.html은 Classroom 초대 두 개뿐이며 문제/코드 공개는 미확인. 프로젝트 페이지는 발표 일정·발표시간 안내이므로 과제 문제로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Xiaokang Qiu"
+    }
   },
   {
     "department": "수리과학부",
@@ -1523,7 +1787,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "황준호(Junho Peter Whang)"
+    }
   },
   {
     "department": "통계학과·AI 협동과정",
@@ -1560,7 +1832,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 PDF·별도 Python/TensorFlow/PyTorch 실습. 일반 실습을 제출 과제로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김지수"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -1604,7 +1884,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "sched의 슬라이드와 Labs의 데이터구조 구현 과제 설명. 제출 서버·개별 배포 코드 전체는 별도 제한일 수 있음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "not_checked",
+      "links": [],
+      "note": "",
+      "reason": "held_crosscheck_unknown",
+      "recording_term": "unknown",
+      "instructor": "이병영"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -1643,7 +1931,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1680,7 +1976,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 PDF는 있으나 과제 Issues는 배포 공지다. Assignment0 지시를 수강생 eTL 등록 메일로 보냈다고 명시; 공개 문제/코드는 확인하지 못함."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "허충길"
+    }
   },
   {
     "department": "수리과학부",
@@ -1717,7 +2021,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "황준호(Junho Peter Whang)"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -1757,7 +2069,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "Project0–3 문제 문서·배포 코드. 이론 강의노트는 이 저장소에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "문수묵"
+    }
   },
   {
     "department": "수리과학부",
@@ -1794,7 +2114,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "황준호(Junho Peter Whang)"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1833,7 +2161,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이상구"
+    }
   },
   {
     "department": "통계학과",
@@ -1874,7 +2210,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "HTML 노트·슬라이드. 해당 학기 공개 숙제 문제는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "원중호"
+    }
   },
   {
     "department": "수리과학부",
@@ -1922,7 +2266,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 슬라이드/코드와 숙제1–3의 공개 링크를 확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Ernest K. Ryu"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -1971,7 +2323,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "lecture-slides와 practice-materials의 과제/프로젝트. eTL 제출 주소가 있어도 공개 과제 파일은 별도로 존재."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "허충길"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -2008,7 +2368,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "class/의 Coq 수업 코드 공개. 과제0–6 공지·범위는 있으나 실제 숙제 배포는 로그인 Homework Repo를 안내하므로 공개 과제 확보로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "허충길"
+    }
   },
   {
     "department": "수리과학부",
@@ -2056,7 +2424,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 PDF와 숙제1–7의 공개 링크를 확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Ernest K. Ryu"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -2096,7 +2472,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "수리과학부",
@@ -2148,7 +2532,55 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의노트·설명 코드와 숙제1–12. 과거 시험 예시는 숙제 수에 합산하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [
+        {
+          "label": "Python Tutorial 1",
+          "url": "https://www.youtube.com/watch?v=vSoHnfhBryg",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SNU-C042",
+          "format_note": "다른 시기의 보충 영상"
+        },
+        {
+          "label": "Python Tutorial 2",
+          "url": "https://www.youtube.com/watch?v=L4Gzb97tZ_k",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SNU-C042",
+          "format_note": "다른 시기의 보충 영상"
+        },
+        {
+          "label": "Python Tutorial 3",
+          "url": "https://www.youtube.com/watch?v=zmZ7Tk2MZvM",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SNU-C042",
+          "format_note": "다른 시기의 보충 영상"
+        }
+      ],
+      "note": "다른 시기의 보충 영상",
+      "reason": "excluded_not_regular_course",
+      "recording_term": "2021",
+      "instructor": "Ernest K. Ryu"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -2187,7 +2619,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 보관본의 Lab·Assignment·일부 시험 문제. 이론 강의 슬라이드는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -2224,7 +2664,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 PDF·R/Rmd 실습. 과제 배포 여부는 일반 실습 존재만으로 확정하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김지수"
+    }
   },
   {
     "department": "통계학과",
@@ -2261,7 +2709,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 PDF와 2024 실습 ZIP. 실습 ZIP이 제출 과제라고 확인한 것은 아니므로 강의/실습 자료로 분류."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "통계학과",
@@ -2305,7 +2761,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "공개 강의 노트와 Julia 재현·비교 프로젝트 수행 지침. HW1·2 등은 Classroom 안내뿐이므로 공개 숙제 세트를 확보했다는 뜻이 아님."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "원중호"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -2344,7 +2808,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "AI 협동과정·관련 과목",
@@ -2376,7 +2848,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "제안서1–2쪽·논문형 최종보고서·발표는 강의계획서의 평가 안내 수준이다. 별도 배포 과제/프로젝트 지침으로 세지 않음. 자체 강의노트·숙제 문제세트도 미확인; 외부 읽기논문은 참고자료로 구분."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "원중호"
+    }
   },
   {
     "department": "AI 관련",
@@ -2413,7 +2893,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김지수"
+    }
   },
   {
     "department": "통계학과",
@@ -2450,7 +2938,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김지수"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -2490,7 +2986,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -2527,7 +3031,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 노트북 공개. HW는 GitHub Classroom 공지/일정만 있고 본문에 공개 문제 파일 링크가 없음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "원중호"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -2567,7 +3079,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "README 자체가 P2P 파일전송 과제 지시. 실습 안내 PDF를 강좌 이론 슬라이드로 중복 계산하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "전기정보공학부",
@@ -2607,7 +3127,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "AI 협동과정·관련 과목",
@@ -2644,7 +3172,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 슬라이드 링크. 성적 항목 Homework10%·과제풀이 수업 일정만으로 실제 과제 문제 공개를 확인했다고 하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "장병탁"
+    }
   },
   {
     "department": "수리과학부",
@@ -2692,7 +3228,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 슬라이드와 숙제1–13 지시가 본문에 공개. 다수는 교재 문항번호이며 추가문제 PDF는 HW2–4와 연결. eTL 제출과 공개 자료 존재를 구분."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Ernest K. Ryu"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -2731,7 +3275,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "수리과학부",
@@ -2774,7 +3326,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "숙제1–7은 공개. Lecture Plans는 주제 목록이고 연결 논문/다른 대학 노트는 이 강좌 자체 강의노트로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Ernest K. Ryu"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -2814,7 +3374,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "PPT 폴더의 Overview PDF를 읽으니 Project #0: Overview였다. Project1–4도 과제 안내여서 일반 강의 슬라이드 보유로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "AI 협동과정·관련 과목",
@@ -2860,7 +3428,15 @@
         "reason": "HTTP200이지만 응답1,048,576바이트·EOF 없음·PDF파서가 반복해서 읽지 못함",
         "checked_date": "2026-11-04"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "장병탁"
+    }
   },
   {
     "department": "통계학과",
@@ -2908,7 +3484,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의/실습 자료와 HW1·2·Final Project 연결. 각각의 전체 파일 다운로드는 미검증."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "원중호"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -2948,7 +3532,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "SubC 컴파일러 구현·과제 문서. 문법/스택머신 매뉴얼만으로 이론 강의노트도 있다고 단정하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "전기정보공학부",
@@ -2988,7 +3580,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 CPU 구현·manual.pdf. 과제 매뉴얼과 정규 강의 슬라이드를 구분."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "전기정보공학부",
@@ -3027,7 +3627,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -3079,7 +3687,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의노트·노트북과 HW PDF/TeX 연결."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "원중호"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -3118,7 +3734,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -3157,7 +3781,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -3196,7 +3828,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생이 2020-1 폴더에 분류한 과제 TeX/PDF. 교수자 강의노트 원본은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "전기정보공학부",
@@ -3235,7 +3875,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -3274,7 +3922,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제 Rmd/HTML/R 코드. 과제 풀이 HTML을 강의노트로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -3315,7 +3971,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 PDF 공개. 본문은 2020 과제를 eTL로 출제·제출한다고 안내하여 공개 과제 확보로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "통계학과",
@@ -3354,7 +4018,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·프로젝트 Rmd/HTML. 강의노트 원본은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -3395,7 +4067,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "노트·슬라이드·보충자료. 일부 파일은 암호 보호 안내가 있고 제출 과제 공개는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "통계학과",
@@ -3434,7 +4114,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·프로젝트 Rmd/HTML. README에는 교수·과목명, 학기는 2019-2 폴더명 근거."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "산업공학과",
@@ -3473,7 +4161,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -3521,7 +4217,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "HTML 강의·실습자료와 Homework1·2·4 연결. 모든 숙제 세트 완비는 미검증."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "원중호"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -3560,7 +4264,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -3599,7 +4311,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "수리과학부",
@@ -3638,7 +4358,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "산업공학과",
@@ -3677,7 +4405,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "AI 협동과정·관련 과목",
@@ -3709,7 +4445,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "읽힌 RBFN PDF 2쪽은 프로젝트 힌트·참고자료이며 강의노트로 세지 않음. poster/Project2 writeup 링크는 있지만 Project2 응답은 1MiB·파싱실패/0쪽으로 잘린 응답 가능성이 있어 과제 원문·결과물 내용을 확정하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "장병탁"
+    }
   },
   {
     "department": "수리과학부",
@@ -3746,7 +4490,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "한종규"
+    }
   },
   {
     "department": "AI 협동과정·관련 과목",
@@ -3790,7 +4542,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "References/ai12s_ch8.pdf 표지에 2012 봄 AI Lecture Notes·SNU CSE 연구실 명시. Project2 명세는 이번에 2쪽 본문을 확인. Project1은 명세 링크와 이전 HTTP 접근 기록만 확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "장병탁"
+    }
   },
   {
     "department": "수리과학부",
@@ -3829,7 +4589,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "공개 HTML의 Homework1·2 문제. 해당 학기 강의노트는 이 페이지에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "임선희"
+    }
   },
   {
     "department": "통계학과",
@@ -3873,7 +4641,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의노트·실습자료는 공개 폴더의 파일 목록을 확인했고, 2010 Fall Homework1 Solution PDF(3쪽)는 본문을 직접 읽음. 과제 원문 세트는 별도로 미확인이며 해설 보유와 문제 원문 보유를 구분."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "산업공학과",
@@ -3910,7 +4686,81 @@
         "kind": "prior_reviewed_catalog",
         "result": "영상5회·예제 코드 ZIP. 제출 과제라는 근거는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [
+        {
+          "label": "1강 Xpress 최적화",
+          "url": "https://www.youtube.com/watch?v=7blLpuHmxdk",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "unknown",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C101",
+          "format_note": "최적화 소프트웨어 사용법 영상"
+        },
+        {
+          "label": "2강 Xpress 최적화",
+          "url": "https://www.youtube.com/watch?v=09038pW7A1Q",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "unknown",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C101",
+          "format_note": "최적화 소프트웨어 사용법 영상"
+        },
+        {
+          "label": "Optimization @SNU : XM Module : Lecture 03",
+          "url": "https://www.youtube.com/watch?v=8q0WO5ysr-w",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "unknown",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SNU-C101",
+          "format_note": "최적화 소프트웨어 사용법 영상"
+        },
+        {
+          "label": "Optimization @SNU : XM Module : Lecture 04",
+          "url": "https://www.youtube.com/watch?v=gD6mSOMMii4",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "unknown",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SNU-C101",
+          "format_note": "최적화 소프트웨어 사용법 영상"
+        },
+        {
+          "label": "Optimization @SNU : XM Module : Lecture 05",
+          "url": "https://www.youtube.com/watch?v=u3uhP2rSNfE",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "unknown",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SNU-C101",
+          "format_note": "최적화 소프트웨어 사용법 영상"
+        }
+      ],
+      "note": "최적화 소프트웨어 사용법 영상",
+      "reason": "excluded_not_regular_course",
+      "recording_term": "unknown",
+      "instructor": "이경식"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -3947,7 +4797,58 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "강화학습 소개 I",
+          "url": "https://www.youtube.com/watch?v=Adtvqs72kRg",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2022-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C103"
+        },
+        {
+          "label": "강화학습 소개 II와 MDP",
+          "url": "https://www.youtube.com/watch?v=DSAbpJsPaA4",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2022-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C103"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLKs7xpqpX1bfF191VrJ5NQzRPPwrbUeE8",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2022-1",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SNU-C103"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2022-1",
+      "instructor": "이정우",
+      "offering_key": [
+        "SNU",
+        "강화학습입문",
+        "2022-1",
+        "이정우"
+      ]
+    }
   },
   {
     "department": "통계학과",
@@ -3984,7 +4885,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -4028,7 +4937,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "여러 과목·학기의 강의·과제 보관 모음. 같은 강좌/학기의 자료와 숙제가 짝으로 완비됐다고 확인한 것은 아님."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "전기정보공학부",
@@ -4068,7 +4985,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -4109,7 +5034,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "노트 위젯·영상·일부 시험 자료. 시험을 숙제로 합산하지 않으며 과제 원문 공개는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박건웅"
+    }
   },
   {
     "department": "통계학과",
@@ -4150,7 +5083,58 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의 영상과 계획서. 촬영 학기 및 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "1강 다변량 자료 탐색",
+          "url": "https://www.youtube.com/watch?v=UdiIolIT3HU",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C094"
+        },
+        {
+          "label": "2강 다변량 자료 변환 I",
+          "url": "https://www.youtube.com/watch?v=ax0mdXuW1gM",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C094"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLXgVK0KVZjzMMnCZmZR6DmPsp5ResfZxg",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SNU-C094"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2021-2",
+      "instructor": "정성규",
+      "offering_key": [
+        "SNU",
+        "다변량분석및실습",
+        "2021-2",
+        "정성규"
+      ]
+    }
   },
   {
     "department": "통계학과",
@@ -4187,7 +5171,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "노트13개·R 실습 코드/HTML은 강의/실습 자료. Lab이라는 이름만으로 제출 과제로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "장원철"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -4228,7 +5220,58 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "딥러닝 소개 I",
+          "url": "https://www.youtube.com/watch?v=DQLgh9xz7aw",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C102"
+        },
+        {
+          "label": "딥러닝 소개 II와 선형회귀·분류",
+          "url": "https://www.youtube.com/watch?v=Ct_9vERjmQY",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C102"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLKs7xpqpX1bd3vUU5VrPwG1H9nea3xxdN",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SNU-C102"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2024-2",
+      "instructor": "이정우",
+      "offering_key": [
+        "SNU",
+        "딥러닝의기초",
+        "2024-2",
+        "이정우"
+      ]
+    }
   },
   {
     "department": "통계학과",
@@ -4269,7 +5312,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의·교육용 실습 PDF/Rmd/ZIP 모음. 제출 숙제 세트 공개 여부는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이재용"
+    }
   },
   {
     "department": "통계학과",
@@ -4306,7 +5357,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "old R 코드 ZIP은 설명/실습 예제로 보존. 제출 과제라는 근거는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "통계학과",
@@ -4343,7 +5402,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "통계학과",
@@ -4380,7 +5447,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "통계학과",
@@ -4417,7 +5492,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "통계학과",
@@ -4454,7 +5537,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "산업공학 관련",
@@ -4491,7 +5582,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "R 실습·데이터. 학기·정규강좌 적용과 제출 과제 여부 미확인; 교재 연계 가능성도 있음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "산업공학과",
@@ -4523,7 +5622,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "SNUON 소개만 확인. 영상 전체/강의파일/과제 접근은 미검증."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "held",
+      "links": [],
+      "note": "",
+      "reason": "held_crosscheck_unknown",
+      "recording_term": "2022",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -4571,7 +5678,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "2019 강좌 페이지지만 확인한 노트는 2015 표지·과제는 2017 파일도 있음. 같은 학기 자료/과제 짝으로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "통계학과",
@@ -4608,7 +5723,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생/튜터가 작성한 강의·튜터링 노트. 제출 과제 원문 공개로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Joonhyuk Jung"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -4647,7 +5770,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "6과목 학생 구현·일부 수강 자료. 일반 강의자료는 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "수리과학부",
@@ -4686,7 +5817,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -4723,7 +5862,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "AI 협동과정·관련 과목",
@@ -4767,7 +5914,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "1997–2026 강의 인덱스 전체 수준에서 노트·과제·결과물이 섞임. 단일 학기 완비로 세지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "장병탁 연구실"
+    }
   },
   {
     "department": "통계학과",
@@ -4804,7 +5959,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "전기정보공학부",
@@ -4841,7 +6004,58 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "1강 정보이론",
+          "url": "https://www.youtube.com/watch?v=8rSoi-Ud60w",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2022-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C104"
+        },
+        {
+          "label": "2강 정보이론",
+          "url": "https://www.youtube.com/watch?v=8xdMnEztvrc",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2022-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SNU-C104"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PLKs7xpqpX1bcy1pcwHOw80G8EoQoZ0OOt",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2022-1",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SNU-C104"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2022-1",
+      "instructor": "이정우",
+      "offering_key": [
+        "SNU",
+        "정보이론",
+        "2022-1",
+        "이정우"
+      ]
+    }
   },
   {
     "department": "수리과학부",
@@ -4891,7 +6105,15 @@
         "kind": "recheck",
         "result": "PDF2쪽의 강의와 Homework1 문제3개 및 Due2013-03-11 확인"
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "김홍종"
+    }
   },
   {
     "department": "통계학과",
@@ -4928,7 +6150,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "Linux·SQL 교육 노트북. 정규 강좌·과제인지 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -4967,7 +6197,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 과제·구현 또는 공개 배포 과제자료. 정규 강의노트는 이 진입점에서 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "통계학과",
@@ -5004,7 +6242,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "강의자료/설명 실습을 확인했으나 제출 과제 원문은 미확인."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "박병욱"
+    }
   },
   {
     "department": "컴퓨터공학부",
@@ -5043,7 +6289,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "여러 과목의 학생 구현. 강의노트 모음으로 확대하지 않음."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "department": "수리과학부",
@@ -5080,7 +6334,15 @@
         "kind": "prior_reviewed_catalog",
         "result": "대수 알고리즘 설명·계산 실습 HTML. 제출 과제와 구분."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "Otto van Koert"
+    }
   },
   {
     "department": "통계학과",
@@ -5117,6 +6379,14 @@
         "kind": "prior_reviewed_catalog",
         "result": "학생 정리 글. 교수자 강의자료/과제 원본과 구분."
       }
-    ]
+    ],
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   }
 ]

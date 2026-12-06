@@ -48,7 +48,29 @@
       }
     ],
     "classification_label": "강의자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [
+        {
+          "label": "의료 인공지능 초청 강의",
+          "url": "https://www.youtube.com/watch?v=JkgV9EsKaUY",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "YONSEI-Y002",
+          "format_note": "정규 과목 녹화로 확인되지 않은 초청 강연"
+        }
+      ],
+      "note": "정규 과목 녹화로 확인되지 않은 초청 강연",
+      "reason": "excluded_not_regular_course",
+      "recording_term": "2021-2",
+      "instructor": "최윤섭 (영상 게시자)"
+    }
   },
   {
     "id": "YONSEI-Y003",
@@ -93,7 +115,15 @@
       }
     ],
     "classification_label": "강의자료만",
-    "redistribution": "restricted_terms"
+    "redistribution": "restricted_terms",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "송홍엽"
+    }
   },
   {
     "id": "YONSEI-Y001",
@@ -157,6 +187,119 @@
       }
     ],
     "classification_label": "강의·과제 함께",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [
+        {
+          "label": "Introduction to Colab and Python Programming",
+          "url": "https://www.youtube.com/watch?v=ewWN58wplsM",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "mixed",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "YONSEI-Y001",
+          "format_note": "개별 실습·참고 영상"
+        },
+        {
+          "label": "MLP Week6: Gradient Optimizer",
+          "url": "https://www.youtube.com/watch?v=PkYvDX_lG1s",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "mixed",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "YONSEI-Y001",
+          "format_note": "개별 실습·참고 영상"
+        },
+        {
+          "label": "Support Vector Machine (SVM)",
+          "url": "https://www.youtube.com/watch?v=ObpQkzKaIzM",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "mixed",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "YONSEI-Y001",
+          "format_note": "개별 실습·참고 영상"
+        },
+        {
+          "label": "Gaussian Process (GP)",
+          "url": "https://www.youtube.com/watch?v=fb6eAcV1770",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "mixed",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "YONSEI-Y001",
+          "format_note": "개별 실습·참고 영상"
+        },
+        {
+          "label": "MLP week 9: MDP programming session",
+          "url": "https://www.youtube.com/watch?v=5nhrOlExb2A",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "mixed",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "YONSEI-Y001",
+          "format_note": "개별 실습·참고 영상"
+        },
+        {
+          "label": "MLP Week10: RL",
+          "url": "https://www.youtube.com/watch?v=CNMWC-T4HYg",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "mixed",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "YONSEI-Y001",
+          "format_note": "개별 실습·참고 영상"
+        },
+        {
+          "label": "Week 13 IRL",
+          "url": "https://www.youtube.com/watch?v=8KsXnnZNfng",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "mixed",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "YONSEI-Y001",
+          "format_note": "개별 실습·참고 영상"
+        },
+        {
+          "label": "CNN - TA session",
+          "url": "https://www.youtube.com/watch?v=usLYlxx3Eks",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "mixed",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "YONSEI-Y001",
+          "format_note": "개별 실습·참고 영상"
+        }
+      ],
+      "note": "개별 실습·참고 영상",
+      "reason": "excluded_not_regular_course",
+      "recording_term": "mixed",
+      "instructor": "최종은"
+    }
   }
 ]

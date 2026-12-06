@@ -77,7 +77,15 @@
       }
     ],
     "classification_label": "강의·과제 함께",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이윤상"
+    }
   },
   {
     "id": "HANYANG-H002",
@@ -132,7 +140,15 @@
       }
     ],
     "classification_label": "강의자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이윤상"
+    }
   },
   {
     "id": "HANYANG-H003",
@@ -187,7 +203,15 @@
       }
     ],
     "classification_label": "강의자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "이윤상"
+    }
   },
   {
     "id": "HANYANG-H009",
@@ -234,6 +258,14 @@
       }
     ],
     "classification_label": "과제자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   }
 ]

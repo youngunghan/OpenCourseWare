@@ -1,0 +1,960 @@
+[
+  {
+    "id": "POSTECH-V001",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "Introduction to Probability and Random Processes (undergrad)",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2026,
+    "semester": 1,
+    "term": "2026-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI5ltDH19vfJuffIYJKpO8aH",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI5ltDH19vfJuffIYJKpO8aH",
+    "episodes": [
+      {
+        "label": "CM01v260223M",
+        "url": "https://www.youtube.com/watch?v=pKGHDpjls2g",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-158"
+      },
+      {
+        "label": "CM02v260225W",
+        "url": "https://www.youtube.com/watch?v=vVZZCNYienY",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-158"
+      },
+      {
+        "label": "CM03v260304W",
+        "url": "https://www.youtube.com/watch?v=fzrxWqTESws",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-158"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI5ltDH19vfJuffIYJKpO8aH",
+      "https://www.youtube.com/watch?v=pKGHDpjls2g",
+      "https://www.youtube.com/watch?v=vVZZCNYienY",
+      "https://www.youtube.com/watch?v=fzrxWqTESws"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-158",
+    "offering_key": [
+      "POSTECH",
+      "introductiontoprobabilityandrandomprocessesundergrad",
+      "2026-1",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V002",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "EECE695E Spectrally Correlated Random Processes (grad)",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2025,
+    "semester": 2,
+    "term": "2025-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4nChcyC_Bd3t4ucyHJQ2Mx",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4nChcyC_Bd3t4ucyHJQ2Mx",
+    "episodes": [
+      {
+        "label": "CM01v250901mon",
+        "url": "https://www.youtube.com/watch?v=JFmU67iCkPw",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-159"
+      },
+      {
+        "label": "CM02v250903wed",
+        "url": "https://www.youtube.com/watch?v=VCaZ6cMoXqo",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-159"
+      },
+      {
+        "label": "CM03v250908mon",
+        "url": "https://www.youtube.com/watch?v=5eCTEBVPFC8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-159"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI4nChcyC_Bd3t4ucyHJQ2Mx",
+      "https://www.youtube.com/watch?v=JFmU67iCkPw",
+      "https://www.youtube.com/watch?v=VCaZ6cMoXqo",
+      "https://www.youtube.com/watch?v=5eCTEBVPFC8"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-159",
+    "offering_key": [
+      "POSTECH",
+      "eece695e",
+      "2025-2",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V003",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "EECE451 Introduction to Digital Signal Processing",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2025,
+    "semester": 1,
+    "term": "2025-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4KBECBxbVxPbpalJ_475N6",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4KBECBxbVxPbpalJ_475N6",
+    "episodes": [
+      {
+        "label": "CM28-250529Th (25-1) EECE451 Introduction to DSP",
+        "url": "https://www.youtube.com/watch?v=kjI85OVlYo0",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-160"
+      },
+      {
+        "label": "CM27 250527T (25-1) EECE451 Introduction to DSP",
+        "url": "https://www.youtube.com/watch?v=X0gE9ljG3N8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-160"
+      },
+      {
+        "label": "CM25 250520T (25-1) EECE451 Introduction to DSP",
+        "url": "https://www.youtube.com/watch?v=IWr8NEeYrd8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-160"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI4KBECBxbVxPbpalJ_475N6",
+      "https://www.youtube.com/watch?v=kjI85OVlYo0",
+      "https://www.youtube.com/watch?v=X0gE9ljG3N8",
+      "https://www.youtube.com/watch?v=IWr8NEeYrd8"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-160",
+    "offering_key": [
+      "POSTECH",
+      "eece451",
+      "2025-1",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V004",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "EECE341 Introduction to Communication Systems",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2024,
+    "semester": 2,
+    "term": "2024-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI5oxyRyNFhVqqbQr17y-8iL",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI5oxyRyNFhVqqbQr17y-8iL",
+    "episodes": [
+      {
+        "label": "CM01 240902M (24-2) EECE341 Introduction to Communication Systems",
+        "url": "https://www.youtube.com/watch?v=2NZ-KymTM8s",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-161"
+      },
+      {
+        "label": "CM02 240904W (24-2) EECE341 Introduction to Communication Systems",
+        "url": "https://www.youtube.com/watch?v=wgr7qYxtLIQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-161"
+      },
+      {
+        "label": "CM03 240909M (24-2) EECE341 Introduction to Communication Systems",
+        "url": "https://www.youtube.com/watch?v=zNgQI9ZurBo",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-161"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI5oxyRyNFhVqqbQr17y-8iL",
+      "https://www.youtube.com/watch?v=2NZ-KymTM8s",
+      "https://www.youtube.com/watch?v=wgr7qYxtLIQ",
+      "https://www.youtube.com/watch?v=zNgQI9ZurBo"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-161",
+    "offering_key": [
+      "POSTECH",
+      "eece341",
+      "2024-2",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V005",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "EECE574 Probability and Random Process (grad)",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI5Ka2rBvXT9bsao86B_jjhE",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI5Ka2rBvXT9bsao86B_jjhE",
+    "episodes": [
+      {
+        "label": "01 240220T Probability and Random Process (Grad. 24-1) EECE574",
+        "url": "https://www.youtube.com/watch?v=tSgrzHDNumI",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-162"
+      },
+      {
+        "label": "02 24년 2월 21일 목요일 확률과 랜덤 프로세스 (대학원 24-1학기) EECE574",
+        "url": "https://www.youtube.com/watch?v=VsWNJiBAo18",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-162"
+      },
+      {
+        "label": "03 240227T Probability and Random Process (Grad. 24-1) EECE574",
+        "url": "https://www.youtube.com/watch?v=NDVhOzRYbvk",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-162"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI5Ka2rBvXT9bsao86B_jjhE",
+      "https://www.youtube.com/watch?v=tSgrzHDNumI",
+      "https://www.youtube.com/watch?v=VsWNJiBAo18",
+      "https://www.youtube.com/watch?v=NDVhOzRYbvk"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-162",
+    "offering_key": [
+      "POSTECH",
+      "eece574",
+      "2024-1",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V006",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "NGCN301/EECE442 통신 및 네트워크 개론",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4U438r2j1u0M6L5bxJ67Pi",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4U438r2j1u0M6L5bxJ67Pi",
+    "episodes": [
+      {
+        "label": "01 240220 통신 및 네트워크 개론 (학부 24-1) NGCN301/EECE442",
+        "url": "https://www.youtube.com/watch?v=OY_1-ezhjcE",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-163"
+      },
+      {
+        "label": "02 240221Th 통신 및 네트워크 개론 (학부 24-1) NGCN301/EECE442",
+        "url": "https://www.youtube.com/watch?v=k6ZvDB_wkx8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-163"
+      },
+      {
+        "label": "03 240227T 통신 및 네트워크 개론 (학부 24-1) NGCN301/EECE442",
+        "url": "https://www.youtube.com/watch?v=gqnuSm8gwFQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-163"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI4U438r2j1u0M6L5bxJ67Pi",
+      "https://www.youtube.com/watch?v=OY_1-ezhjcE",
+      "https://www.youtube.com/watch?v=k6ZvDB_wkx8",
+      "https://www.youtube.com/watch?v=gqnuSm8gwFQ"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-163",
+    "offering_key": [
+      "POSTECH",
+      "ngcn301",
+      "2024-1",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V007",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "EECE233 신호 및 시스템",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2023,
+    "semester": 2,
+    "term": "2023-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI7NV7dYuc9-jseNuh2DHv_s",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI7NV7dYuc9-jseNuh2DHv_s",
+    "episodes": [
+      {
+        "label": "CM01 230905화 신호 및 시스템 (학부 23-2) on Syllabus and Twin Tower of EE",
+        "url": "https://www.youtube.com/watch?v=275OSGsxNok",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-164"
+      }
+    ],
+    "related_ids": [
+      "POSTECH-P015"
+    ],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI7NV7dYuc9-jseNuh2DHv_s",
+      "https://www.youtube.com/watch?v=275OSGsxNok"
+    ],
+    "notes": "다른 제작자의 보충 영상은 제외했습니다.",
+    "reason": "admitted",
+    "source_ref": "b-164",
+    "offering_key": [
+      "POSTECH",
+      "eece233",
+      "2023-2",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V008",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "EECE233 Signals and Systems",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2022,
+    "semester": 2,
+    "term": "2022-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI6M9MIXhn119lMd5iiBgnt-",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI6M9MIXhn119lMd5iiBgnt-",
+    "episodes": [
+      {
+        "label": "01 신호 및 시스템 EECE233 (학부 22-2)",
+        "url": "https://www.youtube.com/watch?v=ef7owoTNepM",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-165"
+      },
+      {
+        "label": "02 신호 및 시스템 EECE233 (학부 22-2)",
+        "url": "https://www.youtube.com/watch?v=cRRd7uAj9es",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-165"
+      },
+      {
+        "label": "03 신호 및 시스템 EECE233 (학부 22-2)",
+        "url": "https://www.youtube.com/watch?v=KDyiy_A-obU",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-165"
+      }
+    ],
+    "related_ids": [
+      "POSTECH-P015"
+    ],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI6M9MIXhn119lMd5iiBgnt-",
+      "https://www.youtube.com/watch?v=ef7owoTNepM",
+      "https://www.youtube.com/watch?v=cRRd7uAj9es",
+      "https://www.youtube.com/watch?v=KDyiy_A-obU"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-165",
+    "offering_key": [
+      "POSTECH",
+      "eece233",
+      "2022-2",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V009",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "EECE302 확률 및 랜덤 프로세스 (Electronic Mathematics A)",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2022,
+    "semester": 1,
+    "term": "2022-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI7FLNnMr1tfmCuL2Qy0Vg_E",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI7FLNnMr1tfmCuL2Qy0Vg_E",
+    "episodes": [
+      {
+        "label": "01 (학부) EECE302 전자수학A: 확률 및 랜덤 프로세스 (2022-1)",
+        "url": "https://www.youtube.com/watch?v=y_LGPnyMq5Y",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-166"
+      },
+      {
+        "label": "02 (학부) EECE302 전자수학A: 확률 및 랜덤 프로세스 (2022-1)",
+        "url": "https://www.youtube.com/watch?v=I5IUXA8RDk8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-166"
+      },
+      {
+        "label": "03 재업 (학부) EECE302 전자수학A: 확률 및 랜덤 프로세스 (2022-1)",
+        "url": "https://www.youtube.com/watch?v=JcRfsjPJCd4",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-166"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI7FLNnMr1tfmCuL2Qy0Vg_E",
+      "https://www.youtube.com/watch?v=y_LGPnyMq5Y",
+      "https://www.youtube.com/watch?v=I5IUXA8RDk8",
+      "https://www.youtube.com/watch?v=JcRfsjPJCd4"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-166",
+    "offering_key": [
+      "POSTECH",
+      "eece302",
+      "2022-1",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V010",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "EECE695H 최적화 개론 (Introduction to Optimization, grad)",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4BcaTxTUK8U0HZMfzCyL6b",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4BcaTxTUK8U0HZMfzCyL6b",
+    "episodes": [
+      {
+        "label": "01 2021 09 07 11 14 09 EECE695H 최적화 개론 (2021-2)",
+        "url": "https://www.youtube.com/watch?v=9WbSrGhe4x8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-167"
+      },
+      {
+        "label": "02 2021 09 09 11 02 41 EECE695H 최적화 개론 (2021-2)",
+        "url": "https://www.youtube.com/watch?v=q1q4oj7u9gQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-167"
+      },
+      {
+        "label": "06 2021 09 28 11 01 53 EECE695H 최적화 개론 (2021-2)",
+        "url": "https://www.youtube.com/watch?v=8HfH4q55HjY",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-167"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI4BcaTxTUK8U0HZMfzCyL6b",
+      "https://www.youtube.com/watch?v=9WbSrGhe4x8",
+      "https://www.youtube.com/watch?v=q1q4oj7u9gQ",
+      "https://www.youtube.com/watch?v=8HfH4q55HjY"
+    ],
+    "notes": "재생목록 제목은 21-1, 회차 제목은 2021-2로 표시됩니다. 녹화 학기는 회차 제목을 따릅니다.",
+    "reason": "admitted",
+    "source_ref": "b-167",
+    "offering_key": [
+      "POSTECH",
+      "eece695h",
+      "2021-2",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V011",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "EECE302 확률 및 랜덤 프로세스 (Engineering Mathematics A)",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4DRNSPrEik0uV8sVSP9NCx",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI4DRNSPrEik0uV8sVSP9NCx",
+    "episodes": [
+      {
+        "label": "01 2021 09 07 15 31 37 EECE302 전자수학 A (2021-2)",
+        "url": "https://www.youtube.com/watch?v=c0o8P-QveuQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-168"
+      },
+      {
+        "label": "02 2021 09 09 15 32 45 EECE302 전자수학 A (2021-2)",
+        "url": "https://www.youtube.com/watch?v=o7FMiSbufTc",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-168"
+      },
+      {
+        "label": "03 2021 09 14 15 44 32 EECE302 전자수학 A (2021-2)",
+        "url": "https://www.youtube.com/watch?v=klJLrSNeYdc",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-168"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI4DRNSPrEik0uV8sVSP9NCx",
+      "https://www.youtube.com/watch?v=c0o8P-QveuQ",
+      "https://www.youtube.com/watch?v=o7FMiSbufTc",
+      "https://www.youtube.com/watch?v=klJLrSNeYdc"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-168",
+    "offering_key": [
+      "POSTECH",
+      "eece302",
+      "2021-2",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V012",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "확률 및 랜덤 프로세스 (undergrad)",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2021,
+    "semester": 1,
+    "term": "2021-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI6TM69huwpSfmVxasTWRWdt",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI6TM69huwpSfmVxasTWRWdt",
+    "episodes": [
+      {
+        "label": "01 (학부) 확률 및 랜덤 프로세스",
+        "url": "https://www.youtube.com/watch?v=g5RR80y2HGo",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-169"
+      },
+      {
+        "label": "02 (학부) 확률 및 랜덤 프로세스",
+        "url": "https://www.youtube.com/watch?v=pMQlLup9rrE",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-169"
+      },
+      {
+        "label": "03 (학부) 확률 및 랜덤 프로세스",
+        "url": "https://www.youtube.com/watch?v=NNbqUC07hbI",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-169"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI6TM69huwpSfmVxasTWRWdt",
+      "https://www.youtube.com/watch?v=g5RR80y2HGo",
+      "https://www.youtube.com/watch?v=pMQlLup9rrE",
+      "https://www.youtube.com/watch?v=NNbqUC07hbI"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-169",
+    "offering_key": [
+      "POSTECH",
+      "확률및랜덤프로세스undergrad",
+      "2021-1",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V013",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "Introduction to Optimization (grad)",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2017,
+    "semester": 1,
+    "term": "2017-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI5P8IjJV95NJnkz6Ij3MZDG",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI5P8IjJV95NJnkz6Ij3MZDG",
+    "episodes": [
+      {
+        "label": "01",
+        "url": "https://www.youtube.com/watch?v=3LhBk1dlF1I",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2017-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-170"
+      },
+      {
+        "label": "02",
+        "url": "https://www.youtube.com/watch?v=0vscbJSW5gg",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2017-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-170"
+      },
+      {
+        "label": "03",
+        "url": "https://www.youtube.com/watch?v=rvRi2EXje3g",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2017-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-170"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI5P8IjJV95NJnkz6Ij3MZDG",
+      "https://www.youtube.com/watch?v=3LhBk1dlF1I",
+      "https://www.youtube.com/watch?v=0vscbJSW5gg",
+      "https://www.youtube.com/watch?v=rvRi2EXje3g"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-170",
+    "offering_key": [
+      "POSTECH",
+      "introductiontooptimizationgrad",
+      "2017-1",
+      "조준호"
+    ]
+  },
+  {
+    "id": "POSTECH-V014",
+    "school": "POSTECH",
+    "department": "전자전기공학과 (CISL)",
+    "course": "통계적신호처리 (Statistical Signal Processing, grad)",
+    "instructor": "조준호 (Joon Ho Cho)",
+    "year": 2012,
+    "semester": 2,
+    "term": "2012-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI6Ys7foXrSiOHexU1FgI6xw",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL2fxOURY4wI6Ys7foXrSiOHexU1FgI6xw",
+    "episodes": [
+      {
+        "label": "01 (대학원) 통계적 신호처리",
+        "url": "https://www.youtube.com/watch?v=rV92DgoOkjs",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-172"
+      },
+      {
+        "label": "02 (대학원) 통계적 신호처리",
+        "url": "https://www.youtube.com/watch?v=61y6uz8qIY8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-172"
+      },
+      {
+        "label": "03 (대학원) 통계적 신호처리",
+        "url": "https://www.youtube.com/watch?v=1MqTwAKP-uk",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b-172"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL2fxOURY4wI6Ys7foXrSiOHexU1FgI6xw",
+      "https://www.youtube.com/watch?v=rV92DgoOkjs",
+      "https://www.youtube.com/watch?v=61y6uz8qIY8",
+      "https://www.youtube.com/watch?v=1MqTwAKP-uk"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b-172",
+    "offering_key": [
+      "POSTECH",
+      "통계적신호처리statisticalsignalprocessinggrad",
+      "2012-2",
+      "조준호"
+    ]
+  }
+]

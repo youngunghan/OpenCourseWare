@@ -1,0 +1,428 @@
+[
+  {
+    "id": "SEJONG-V001",
+    "school": "SEJONG",
+    "department": "세종대 AI로봇학과 최유경 (RCV Lab)",
+    "course": "인공지능",
+    "instructor": "최유경",
+    "year": 2020,
+    "semester": 1,
+    "term": "2020-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvmIAJBy-cbB9zQcnMb6zsT2",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvmIAJBy-cbB9zQcnMb6zsT2",
+    "episodes": [
+      {
+        "label": "[1-1] 강의 개요",
+        "url": "https://www.youtube.com/watch?v=o_nrr0ZnvCg",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-124"
+      },
+      {
+        "label": "[2-1] 인공지능 개요",
+        "url": "https://www.youtube.com/watch?v=ny48cBIKtiY",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-124"
+      },
+      {
+        "label": "[14-1] CNN I",
+        "url": "https://www.youtube.com/watch?v=8z2rhjUc97w",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-124"
+      }
+    ],
+    "related_ids": [
+      "SEJONG-SJ001",
+      "SEJONG-SJ003",
+      "SEJONG-SJ008",
+      "SEJONG-SJ011",
+      "SEJONG-SJ014"
+    ],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL1xKqHsVFgvmIAJBy-cbB9zQcnMb6zsT2",
+      "https://www.youtube.com/watch?v=o_nrr0ZnvCg",
+      "https://www.youtube.com/watch?v=ny48cBIKtiY",
+      "https://www.youtube.com/watch?v=8z2rhjUc97w"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "c-124",
+    "offering_key": [
+      "SEJONG",
+      "인공지능",
+      "2020-1",
+      "최유경"
+    ]
+  },
+  {
+    "id": "SEJONG-V002",
+    "school": "SEJONG",
+    "department": "세종대 소프트웨어학과 변재욱 (DFPL)",
+    "course": "Database",
+    "instructor": "변재욱",
+    "year": 2023,
+    "semester": 1,
+    "term": "2023-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7OCui7992cuihsydfkvyRUD",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7OCui7992cuihsydfkvyRUD",
+    "episodes": [
+      {
+        "label": "[2023-1 DB 1-2] Environment Setting",
+        "url": "https://www.youtube.com/watch?v=1CUuSSryB_o",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-126"
+      },
+      {
+        "label": "[2023-1 DB 2-1] Introduction to Database",
+        "url": "https://www.youtube.com/watch?v=CUWED2FiYBY",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-126"
+      },
+      {
+        "label": "[2023-1 DB 2-2] Relational Model and Algebra",
+        "url": "https://www.youtube.com/watch?v=cBzNDjEQHM8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-126"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLEeOxoqAzP7OCui7992cuihsydfkvyRUD",
+      "https://www.youtube.com/watch?v=1CUuSSryB_o",
+      "https://www.youtube.com/watch?v=CUWED2FiYBY",
+      "https://www.youtube.com/watch?v=cBzNDjEQHM8"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "c-126",
+    "offering_key": [
+      "SEJONG",
+      "database",
+      "2023-1",
+      "변재욱"
+    ]
+  },
+  {
+    "id": "SEJONG-V003",
+    "school": "SEJONG",
+    "department": "세종대 소프트웨어학과 변재욱 (DFPL)",
+    "course": "Database Programming",
+    "instructor": "변재욱",
+    "year": 2023,
+    "semester": 2,
+    "term": "2023-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7Nb52N_wKjtQLHJnxS0isI2",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7Nb52N_wKjtQLHJnxS0isI2",
+    "episodes": [
+      {
+        "label": "[1-2] Environment Setting (MariaDB, OpenJDK20, IntelliJ)",
+        "url": "https://www.youtube.com/watch?v=XqHGzN-_moQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-127"
+      },
+      {
+        "label": "[2-1] Database Review (Relational Algebra, SQL console)",
+        "url": "https://www.youtube.com/watch?v=uDQ4kUMEIww",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-127"
+      },
+      {
+        "label": "[2-2] SQL programming - warming-up",
+        "url": "https://www.youtube.com/watch?v=fQJtXfvggNQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-127"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLEeOxoqAzP7Nb52N_wKjtQLHJnxS0isI2",
+      "https://www.youtube.com/watch?v=XqHGzN-_moQ",
+      "https://www.youtube.com/watch?v=uDQ4kUMEIww",
+      "https://www.youtube.com/watch?v=fQJtXfvggNQ"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "c-127",
+    "offering_key": [
+      "SEJONG",
+      "databaseprogramming",
+      "2023-2",
+      "변재욱"
+    ]
+  },
+  {
+    "id": "SEJONG-V004",
+    "school": "SEJONG",
+    "department": "세종대 소프트웨어학과 변재욱 (DFPL)",
+    "course": "Database",
+    "instructor": "변재욱",
+    "year": 2024,
+    "semester": 1,
+    "term": "2024-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7OXiqZnSAMNwAW7aOAOUdUf",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7OXiqZnSAMNwAW7aOAOUdUf",
+    "episodes": [
+      {
+        "label": "[1-2] 2024-1 Database - Environment Setting",
+        "url": "https://www.youtube.com/watch?v=6iKfrrW7A-4",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-128"
+      },
+      {
+        "label": "[2-2] 2024-1 Database - Introduction to database",
+        "url": "https://www.youtube.com/watch?v=DJOJCwfGgcs",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-128"
+      },
+      {
+        "label": "[3-1] 2024-1 Database - Relational Model",
+        "url": "https://www.youtube.com/watch?v=DmygBtlOQI4",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-128"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLEeOxoqAzP7OXiqZnSAMNwAW7aOAOUdUf",
+      "https://www.youtube.com/watch?v=6iKfrrW7A-4",
+      "https://www.youtube.com/watch?v=DJOJCwfGgcs",
+      "https://www.youtube.com/watch?v=DmygBtlOQI4"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "c-128",
+    "offering_key": [
+      "SEJONG",
+      "database",
+      "2024-1",
+      "변재욱"
+    ]
+  },
+  {
+    "id": "SEJONG-V005",
+    "school": "SEJONG",
+    "department": "세종대 소프트웨어학과 변재욱 (DFPL)",
+    "course": "Database Programming",
+    "instructor": "변재욱",
+    "year": 2024,
+    "semester": 2,
+    "term": "2024-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7MJZQv4jFidAFZ3sJLJN3tx",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7MJZQv4jFidAFZ3sJLJN3tx",
+    "episodes": [
+      {
+        "label": "[2-1] 2024-2 Database Programming - Relational Model and Algebra (recap)",
+        "url": "https://www.youtube.com/watch?v=zloZ-3VcEu4",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-129"
+      },
+      {
+        "label": "[2-2] 2024-2 Database Programming - Java Programming (recap)",
+        "url": "https://www.youtube.com/watch?v=fbpp-mDlKQM",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-129"
+      },
+      {
+        "label": "[13-1] 2024-2 Database Programming - Concurrency Control 3",
+        "url": "https://www.youtube.com/watch?v=1LdgWJKdqps",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2024-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-129"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLEeOxoqAzP7MJZQv4jFidAFZ3sJLJN3tx",
+      "https://www.youtube.com/watch?v=zloZ-3VcEu4",
+      "https://www.youtube.com/watch?v=fbpp-mDlKQM",
+      "https://www.youtube.com/watch?v=1LdgWJKdqps"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "c-129",
+    "offering_key": [
+      "SEJONG",
+      "databaseprogramming",
+      "2024-2",
+      "변재욱"
+    ]
+  },
+  {
+    "id": "SEJONG-V006",
+    "school": "SEJONG",
+    "department": "세종대 소프트웨어학과 변재욱 (DFPL)",
+    "course": "Database",
+    "instructor": "변재욱",
+    "year": 2025,
+    "semester": 1,
+    "term": "2025-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7OdEVoBJvu-ODE8zD_DjVBc",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLEeOxoqAzP7OdEVoBJvu-ODE8zD_DjVBc",
+    "episodes": [
+      {
+        "label": "[1-2] 2025-1 Database - Environment Setting",
+        "url": "https://www.youtube.com/watch?v=E2ULOZ4sVEs",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-130"
+      },
+      {
+        "label": "[13-1] 2025-1 Database - Logical database design 1",
+        "url": "https://www.youtube.com/watch?v=ebGaoDtFHpQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-130"
+      },
+      {
+        "label": "[10-1] 2025-1 Database - Java Programming Quick Guide",
+        "url": "https://www.youtube.com/watch?v=IHB3-17lfPU",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "c-130"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLEeOxoqAzP7OdEVoBJvu-ODE8zD_DjVBc",
+      "https://www.youtube.com/watch?v=E2ULOZ4sVEs",
+      "https://www.youtube.com/watch?v=ebGaoDtFHpQ",
+      "https://www.youtube.com/watch?v=IHB3-17lfPU"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "c-130",
+    "offering_key": [
+      "SEJONG",
+      "database",
+      "2025-1",
+      "변재욱"
+    ]
+  }
+]

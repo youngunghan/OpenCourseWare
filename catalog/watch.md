@@ -1,4 +1,5 @@
 # 영상 강의 바로 보기
+[전체 공개 강의 영상](videos.md)
 
 [처음 화면](../README.md) · [강의자료·과제 찾기](study.md) · [접근 확인 기준](public-access.md)
 

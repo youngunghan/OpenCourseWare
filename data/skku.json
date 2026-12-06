@@ -55,7 +55,15 @@
       }
     ],
     "classification_label": "강의·과제 함께",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "강석호"
+    }
   },
   {
     "id": "SKKU-SK005",
@@ -102,7 +110,15 @@
       }
     ],
     "classification_label": "과제자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SKKU-SK006",
@@ -149,7 +165,15 @@
       }
     ],
     "classification_label": "과제자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SKKU-SK007",
@@ -196,7 +220,15 @@
       }
     ],
     "classification_label": "과제자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SKKU-SK008",
@@ -243,7 +275,15 @@
       }
     ],
     "classification_label": "과제자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SKKU-SK009",
@@ -290,7 +330,15 @@
       }
     ],
     "classification_label": "과제자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SKKU-SK011",
@@ -337,7 +385,15 @@
       }
     ],
     "classification_label": "과제자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SKKU-SK010",
@@ -384,7 +440,15 @@
       }
     ],
     "classification_label": "과제자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SKKU-SK002",
@@ -428,7 +492,15 @@
       }
     ],
     "classification_label": "강의자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SKKU-SK003",
@@ -472,6 +544,14 @@
       }
     ],
     "classification_label": "강의자료만",
-    "redistribution": "permission_unconfirmed"
+    "redistribution": "permission_unconfirmed",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   }
 ]

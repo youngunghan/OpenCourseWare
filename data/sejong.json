@@ -89,7 +89,15 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다. 수업표의 eCampus 녹화 11개는 로그인 화면으로 연결됐다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ002",
@@ -219,7 +227,15 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ003",
@@ -300,7 +316,55 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다. 수업표의 eCampus 녹화 8개는 로그인 화면으로 연결됐다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [
+        {
+          "label": "[2025-2][인공지능] Kaggle 사용법",
+          "url": "https://www.youtube.com/watch?v=iSP2wVFKAgk",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SEJONG-SJ003",
+          "format_note": "수업 외부의 도구 사용법·참고 영상"
+        },
+        {
+          "label": "[기계학습][4주차] AI프로그래밍을 위한 라이브러리 (넘파이)",
+          "url": "https://www.youtube.com/watch?v=xEXzE0oWFvw",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SEJONG-SJ003",
+          "format_note": "수업 외부의 도구 사용법·참고 영상"
+        },
+        {
+          "label": "[기계학습][4주차] AI프로그래밍을 위한 라이브러리 (판다스)",
+          "url": "https://www.youtube.com/watch?v=sFJyzPD4rw0",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2025-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SEJONG-SJ003",
+          "format_note": "수업 외부의 도구 사용법·참고 영상"
+        }
+      ],
+      "note": "수업 외부의 도구 사용법·참고 영상",
+      "reason": "excluded_not_regular_course",
+      "recording_term": "2025-2",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ004",
@@ -372,7 +436,15 @@
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ006",
@@ -458,7 +530,56 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [
+        {
+          "label": "[딥러닝시스템][7장] 사물탐지-1 (2024)",
+          "url": "https://www.youtube.com/watch?v=bHBAZZATSto",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SEJONG-SJ006",
+          "format_note": "딥러닝시스템 수업 영상 재사용",
+          "shared_reason": "다른 수업의 녹화를 참고 자료로 재사용"
+        },
+        {
+          "label": "[딥러닝시스템][7장] 사물탐지-2 (2024)",
+          "url": "https://www.youtube.com/watch?v=GudDtw0NxBA",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SEJONG-SJ006",
+          "format_note": "딥러닝시스템 수업 영상 재사용"
+        },
+        {
+          "label": "[딥러닝시스템][7장] 사물탐지-3 (2024)",
+          "url": "https://www.youtube.com/watch?v=IN8rC7BQE7s",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SEJONG-SJ006",
+          "format_note": "딥러닝시스템 수업 영상 재사용"
+        }
+      ],
+      "note": "딥러닝시스템 수업 영상 재사용",
+      "reason": "excluded_not_regular_course",
+      "recording_term": "2024-1",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ005",
@@ -555,7 +676,47 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "[딥러닝시스템][5장] 고급 합성곱 신경망 구조 (2024)",
+          "url": "https://www.youtube.com/watch?v=wOb1ttAnPb4",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ005"
+        },
+        {
+          "label": "[딥러닝시스템][7장] 사물탐지-1 (2024)",
+          "url": "https://www.youtube.com/watch?v=bHBAZZATSto",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2024-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ005",
+          "shared_reason": "다른 수업의 녹화를 참고 자료로 재사용"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2024-1",
+      "instructor": "최유경",
+      "offering_key": [
+        "SEJONG",
+        "딥러닝시스템",
+        "2024-1",
+        "최유경"
+      ]
+    }
   },
   {
     "id": "SEJONG-SJ009",
@@ -644,7 +805,29 @@
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [
+        {
+          "label": "컴퓨터비전 입문 (다른 수업 영상 재사용)",
+          "url": "https://www.youtube.com/watch?v=y_7ROFzkS7E",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2023",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "other_course_reuse",
+          "source_ref": "SEJONG-SJ009",
+          "format_note": "2023년 딥러닝시스템 수업 영상 재사용"
+        }
+      ],
+      "note": "2023년 딥러닝시스템 수업 영상 재사용",
+      "reason": "excluded_not_regular_course",
+      "recording_term": "2023",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ008",
@@ -719,7 +902,35 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "[인공지능][7장] 사물 탐지 (2023)",
+          "url": "https://www.youtube.com/watch?v=A1g7cdMVEP8",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2023-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ008",
+          "shared_reason": "다른 수업의 녹화를 참고 자료로 재사용"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2023-2",
+      "instructor": "최유경",
+      "offering_key": [
+        "SEJONG",
+        "인공지능",
+        "2023-2",
+        "최유경"
+      ]
+    }
   },
   {
     "id": "SEJONG-SJ007",
@@ -805,7 +1016,30 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [
+        {
+          "label": "[인공지능][7장] 사물 탐지 (2023)",
+          "url": "https://www.youtube.com/watch?v=A1g7cdMVEP8",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2023-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "other_course_reuse",
+          "source_ref": "SEJONG-SJ007",
+          "format_note": "2023년 인공지능 수업 영상 재사용",
+          "shared_reason": "다른 수업의 녹화를 참고 자료로 재사용"
+        }
+      ],
+      "note": "2023년 인공지능 수업 영상 재사용",
+      "reason": "excluded_not_regular_course",
+      "recording_term": "2023-2",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ010",
@@ -908,7 +1142,28 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "held",
+      "links": [
+        {
+          "label": "4주차 KNN 분류 이론 및 실습",
+          "url": "https://www.youtube.com/watch?v=rNg_qtaMFyQ",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "unknown",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ010"
+        }
+      ],
+      "note": "",
+      "reason": "held_identity_ambiguous",
+      "recording_term": "unknown",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ011",
@@ -1022,7 +1277,29 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [
+        {
+          "label": "3주차 선형회귀 이론",
+          "url": "https://www.youtube.com/watch?v=j6ALcv08DuE",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "other_course_reuse",
+          "source_ref": "SEJONG-SJ011",
+          "format_note": "2021년 인공지능 수업 영상 재사용"
+        }
+      ],
+      "note": "2021년 인공지능 수업 영상 재사용",
+      "reason": "excluded_not_regular_course",
+      "recording_term": "2021-2",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ012",
@@ -1136,7 +1413,46 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "합성곱신경망 구조",
+          "url": "https://www.youtube.com/watch?v=89J4xj5wMfY",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2022-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ012"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvkBPto_J_EZLdmxCBi8xoj5",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2022-1",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ012"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2022-1",
+      "instructor": "최유경",
+      "offering_key": [
+        "SEJONG",
+        "컴퓨터비전",
+        "2022-1",
+        "최유경"
+      ]
+    }
   },
   {
     "id": "SEJONG-SJ014",
@@ -1239,7 +1555,46 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "2주차 인공지능 개론 1부",
+          "url": "https://www.youtube.com/watch?v=fXXvBmpQ0Aw",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ014"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvk8nB5kJ3N0fFt3etudUBWt",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ014"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2021-2",
+      "instructor": "최유경",
+      "offering_key": [
+        "SEJONG",
+        "인공지능",
+        "2021-2",
+        "최유경"
+      ]
+    }
   },
   {
     "id": "SEJONG-SJ016",
@@ -1342,7 +1697,58 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "7강 데이터 분석 이론",
+          "url": "https://www.youtube.com/watch?v=WOufbS6LUoE",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ016"
+        },
+        {
+          "label": "창의SW융합노마드 (2021)",
+          "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvn9926Agmoi8qE86gZxBzEL",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ016"
+        },
+        {
+          "label": "난생처음 인공지능 (2021)",
+          "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvlvky5GoI6hWHFJYgNotPfN",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ016"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2021-2",
+      "instructor": "최유경",
+      "offering_key": [
+        "SEJONG",
+        "창의융합노마드",
+        "2021-2",
+        "최유경"
+      ]
+    }
   },
   {
     "id": "SEJONG-SJ013",
@@ -1445,7 +1851,46 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "2주차 영상 분류 이론",
+          "url": "https://www.youtube.com/watch?v=Q44g-lZwjzU",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ013"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvlYMgmzucR69evQlek3OWW1",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2021-2",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ013"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2021-2",
+      "instructor": "최유경",
+      "offering_key": [
+        "SEJONG",
+        "컴퓨터비전",
+        "2021-2",
+        "최유경"
+      ]
+    }
   },
   {
     "id": "SEJONG-SJ015",
@@ -1548,7 +1993,28 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "held",
+      "links": [
+        {
+          "label": "2주차 데이터 이해와 시각화",
+          "url": "https://www.youtube.com/watch?v=jgLW_MVMD24",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "unknown",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ015"
+        }
+      ],
+      "note": "",
+      "reason": "held_identity_ambiguous",
+      "recording_term": "unknown",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ023",
@@ -1598,7 +2064,15 @@
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SEJONG-SJ021",
@@ -1645,7 +2119,15 @@
     "assignment_material_confirmed": true,
     "classification_label": "과제자료만",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 과제 표본을 확인했다."
+    "classification_reason": "연결한 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SEJONG-SJ017",
@@ -1759,7 +2241,46 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "public_video",
+      "links": [
+        {
+          "label": "4장 리스트 I",
+          "url": "https://www.youtube.com/watch?v=M7KTlDgHUHI",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2020-1",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-06",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ017"
+        },
+        {
+          "label": "재생목록",
+          "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvkjsEOlTU-h7HAOmD1Bpadd",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "2020-1",
+          "evidence_level": "chain_ok",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ017"
+        }
+      ],
+      "note": "",
+      "reason": "admitted",
+      "recording_term": "2020-1",
+      "instructor": "최유경",
+      "offering_key": [
+        "SEJONG",
+        "자료구조및실습",
+        "2020-1",
+        "최유경"
+      ]
+    }
   },
   {
     "id": "SEJONG-SJ018",
@@ -1856,7 +2377,15 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ019",
@@ -1937,7 +2466,15 @@
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": "최유경"
+    }
   },
   {
     "id": "SEJONG-SJ022",
@@ -1987,7 +2524,15 @@
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SEJONG-SJ025",
@@ -2054,7 +2599,28 @@
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본을 확인했다.",
+    "lecture_video": {
+      "status": "held",
+      "links": [
+        {
+          "label": "데이터 분석 1강 - Open JDK 환경 설정",
+          "url": "https://www.youtube.com/watch?v=Zqi4ayfhEQc",
+          "platform": "youtube",
+          "host": "youtube",
+          "access": "no_login",
+          "recording_term": "unknown",
+          "evidence_level": "playback_verified",
+          "checked_date": "2026-12-07",
+          "relation": "own_course",
+          "source_ref": "SEJONG-SJ025"
+        }
+      ],
+      "note": "",
+      "reason": "held_crosscheck_unknown",
+      "recording_term": "unknown",
+      "instructor": "변재욱"
+    }
   },
   {
     "id": "SEJONG-SJ020",
@@ -2101,7 +2667,15 @@
     "assignment_material_confirmed": true,
     "classification_label": "과제자료만",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 과제 표본을 확인했다."
+    "classification_reason": "연결한 과제 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   },
   {
     "id": "SEJONG-SJ024",
@@ -2151,6 +2725,14 @@
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
     "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
-    "classification_reason": "연결한 강의 표본을 확인했다."
+    "classification_reason": "연결한 강의 표본을 확인했다.",
+    "lecture_video": {
+      "status": "no_public_video_found",
+      "links": [],
+      "note": "",
+      "reason": null,
+      "recording_term": "unknown",
+      "instructor": null
+    }
   }
 ]
