@@ -10,7 +10,7 @@
 - [생성모델과 확산모델](#생성모델과-확산모델)
 - [컴퓨터비전·3D·그래픽스](#컴퓨터비전3d그래픽스)
 
-아래 학기 표기는 연결한 카탈로그 항목의 학기입니다. 과목에 재사용된 영상은 제목에 별도로 표시했습니다. 로그인·지역 정책이나 공개 상태가 바뀌면 [대학별 자료](study.md)에서 해당 과목의 슬라이드나 노트를 찾아보세요.
+아래 학기 표기는 연결한 카탈로그 항목의 학기입니다. 다른 수업에서 가져온 영상은 제목에 표시했습니다. 회차와 주제는 [재생 확인 시 YouTube에 표시된 제목](watch-evidence.md)에서 확인할 수 있습니다. 로그인·지역 정책이나 공개 상태가 바뀌면 [대학별 자료](study.md)에서 해당 과목의 슬라이드나 노트를 찾아보세요.
 
 ## 프로그래밍과 자료구조
 
@@ -199,7 +199,7 @@
 
 2023 가을 · [과목 자료](study/sejong.md#sejong-sj009)
 
-- [컴퓨터비전 입문 (2023 공개 영상)](https://www.youtube.com/watch?v=y_7ROFzkS7E)
+- [컴퓨터비전 입문 (다른 수업 영상 재사용)](https://www.youtube.com/watch?v=y_7ROFzkS7E)
 
 <a id="sejong-sj012"></a>
 
@@ -207,7 +207,7 @@
 
 2022 봄 · [과목 자료](study/sejong.md#sejong-sj012)
 
-- [7주차 합성곱신경망 구조](https://www.youtube.com/watch?v=89J4xj5wMfY)
+- [합성곱신경망 구조](https://www.youtube.com/watch?v=89J4xj5wMfY)
 
 <a id="sejong-sj013"></a>
 

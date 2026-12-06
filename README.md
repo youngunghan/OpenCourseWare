@@ -80,4 +80,4 @@ JSON을 정본으로 삼고 학교별·분류별·학과별·최신순 Markdown 
 
 ## 프로젝트 소개
 
-Scott H. Young의 [MIT Challenge](https://www.scotthyoung.com/blog/myprojects/mit-challenge-2/)에서 자기주도 학습의 아이디어를 얻은 독립 아카이브입니다. 자료의 이용 조건은 각 출처와 [원저작자·라이선스 고지](reference/third-party-notices.md)를 따릅니다.
+Scott H. Young의 [MIT Challenge](https://www.scotthyoung.com/blog/myprojects/mit-challenge-2/)에서 자기주도 학습의 아이디어를 얻었습니다. 이 아카이브는 MIT OpenCourseWare와 각 대학의 공식 운영·인증 범위 밖에서 독립적으로 운영됩니다. 이름은 공개 교육자료를 모은다는 뜻입니다. 원본의 이용과 재배포 권한은 자료별 라이선스와 [원저작자 고지](reference/third-party-notices.md)를 따릅니다.
