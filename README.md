@@ -38,6 +38,8 @@ Software Foundations는 세 서울대 수업이 연결한 **2026-08 현재 교�
 
 ## 자료 찾기
 
+- [로그인 없이 열리는 강의자료·과제 확인](catalog/public-access.md)
+
 - [영상·PDF·웹 노트와 과제 형식별 보기](catalog/formats.md)
 - [POSTECH 데이터공학 2025 가을 · 1~19강 PDF](catalog/postech.md#postech-p004)
 - [세종대 조사 근거와 원본 범위](reference/sejong-research-2026-12-06.md)
