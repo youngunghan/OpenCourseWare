@@ -75,6 +75,12 @@
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://github.com/sejongresearch/2026.AI",
+        "kind": "anonymous_login_gate",
+        "checked_date": "2026-12-06",
+        "result": "수업표의 eCampus 녹화 11개는 로그인 화면으로 연결됐다. 로그인하지 않고 리디렉션을 확인했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -82,7 +88,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다. 수업표의 eCampus 녹화 11개는 로그인 화면으로 연결됐다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -280,6 +286,12 @@
         "checked_date": "2026-12-06",
         "kind": "material_sample",
         "result": "익명 GET HTTP 200, PDF 헤더와 앞부분 본문 표본 확인"
+      },
+      {
+        "url": "https://github.com/sejongresearch/2025.AI",
+        "kind": "anonymous_login_gate",
+        "checked_date": "2026-12-06",
+        "result": "수업표의 eCampus 녹화 8개는 로그인 화면으로 연결됐다. 로그인하지 않고 리디렉션을 확인했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -287,7 +299,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 전체 파일·학기 완비 및 코드 실행은 미검증이다. 수업표의 eCampus 녹화 8개는 로그인 화면으로 연결됐다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -618,6 +630,12 @@
         "checked_date": "2026-12-06",
         "kind": "video_metadata",
         "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=y_7ROFzkS7E",
+        "kind": "anonymous_playback",
+        "checked_date": "2026-12-06",
+        "result": "새 Chrome 임시 프로필에서 로그아웃 상태와 영상 ID 일치를 확인했다. 광고가 아닌 실제 프레임이 표시됐고 재생 시간이 8초 이상 진행했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -625,7 +643,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": false,
     "classification_label": "강의자료만",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본을 확인했다."
   },
   {
@@ -876,6 +894,12 @@
         "checked_date": "2026-12-06",
         "kind": "video_metadata",
         "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rNg_qtaMFyQ",
+        "kind": "anonymous_playback",
+        "checked_date": "2026-12-06",
+        "result": "새 Chrome 임시 프로필에서 로그아웃 상태와 영상 ID 일치를 확인했다. 광고가 아닌 실제 프레임이 표시됐고 재생 시간이 8초 이상 진행했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -883,7 +907,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -984,6 +1008,12 @@
         "checked_date": "2026-12-06",
         "kind": "video_metadata",
         "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=j6ALcv08DuE",
+        "kind": "anonymous_playback",
+        "checked_date": "2026-12-06",
+        "result": "새 Chrome 임시 프로필에서 로그아웃 상태와 영상 ID 일치를 확인했다. 광고가 아닌 실제 프레임이 표시됐고 재생 시간이 8초 이상 진행했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -991,7 +1021,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1092,6 +1122,12 @@
         "checked_date": "2026-12-06",
         "kind": "video_metadata",
         "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=89J4xj5wMfY",
+        "kind": "anonymous_playback",
+        "checked_date": "2026-12-06",
+        "result": "새 Chrome 임시 프로필에서 로그아웃 상태와 영상 ID 일치를 확인했다. 광고가 아닌 실제 프레임이 표시됐고 재생 시간이 8초 이상 진행했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -1099,7 +1135,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1189,6 +1225,12 @@
         "kind": "material_sample",
         "checked_date": "2026-12-06",
         "result": "익명 GET HTTP 200, 2021년 과제 명세의 문제 발굴·Kaggle 리더보드·베이스라인 조건 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=fXXvBmpQ0Aw",
+        "kind": "anonymous_playback",
+        "checked_date": "2026-12-06",
+        "result": "새 Chrome 임시 프로필에서 로그아웃 상태와 영상 ID 일치를 확인했다. 광고가 아닌 실제 프레임이 표시됐고 재생 시간이 8초 이상 진행했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -1196,7 +1238,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1286,6 +1328,12 @@
         "kind": "material_sample",
         "checked_date": "2026-12-06",
         "result": "익명 GET HTTP 200, 데이터 분석 보고서·시각화·분류 실습 지시 본문 확인"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=WOufbS6LUoE",
+        "kind": "anonymous_playback",
+        "checked_date": "2026-12-06",
+        "result": "새 Chrome 임시 프로필에서 로그아웃 상태와 영상 ID 일치를 확인했다. 광고가 아닌 실제 프레임이 표시됐고 재생 시간이 8초 이상 진행했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -1293,7 +1341,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1383,6 +1431,12 @@
         "checked_date": "2026-12-06",
         "kind": "video_metadata",
         "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Q44g-lZwjzU",
+        "kind": "anonymous_playback",
+        "checked_date": "2026-12-06",
+        "result": "새 Chrome 임시 프로필에서 로그아웃 상태와 영상 ID 일치를 확인했다. 광고가 아닌 실제 프레임이 표시됐고 재생 시간이 8초 이상 진행했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -1390,7 +1444,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1480,6 +1534,12 @@
         "checked_date": "2026-12-06",
         "kind": "video_metadata",
         "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jgLW_MVMD24",
+        "kind": "anonymous_playback",
+        "checked_date": "2026-12-06",
+        "result": "새 Chrome 임시 프로필에서 로그아웃 상태와 영상 ID 일치를 확인했다. 광고가 아닌 실제 프레임이 표시됐고 재생 시간이 8초 이상 진행했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -1487,7 +1547,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
@@ -1685,6 +1745,12 @@
         "checked_date": "2026-12-06",
         "kind": "video_metadata",
         "result": "익명 YouTube oEmbed 제목·영상 ID 및 공개 플레이어의 동일 ID·스트리밍 정보 확인. 연속 재생 미검증"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M7KTlDgHUHI",
+        "kind": "anonymous_playback",
+        "checked_date": "2026-12-06",
+        "result": "새 Chrome 임시 프로필에서 로그아웃 상태와 영상 ID 일치를 확인했다. 광고가 아닌 실제 프레임이 표시됐고 재생 시간이 8초 이상 진행했다."
       }
     ],
     "redistribution": "permission_unconfirmed",
@@ -1692,7 +1758,7 @@
     "lecture_confirmed": true,
     "assignment_material_confirmed": true,
     "classification_label": "강의·과제 함께",
-    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 영상은 YouTube oEmbed 및 플레이어 메타데이터를 대조했고 연속 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
+    "access_state": "익명 공개 접근으로 직접 연결한 자료의 본문 표본을 확인했다. 확인일에 로그아웃한 Chrome에서 연결한 강의 영상의 시작 구간 8초 이상 재생을 확인했다. 영상 전체 재생은 미검증이다. 전체 파일·학기 완비 및 코드 실행은 미검증이다.",
     "classification_reason": "연결한 강의 표본과 과제 표본을 확인했다."
   },
   {
