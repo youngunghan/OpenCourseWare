@@ -139,8 +139,17 @@ jobs:
                   command.extend(["--paginate", "--slurp"])
               answer = subprocess.run(command, input=json.dumps(data) if data is not None else None,
                                       capture_output=True, text=True, check=True, timeout=60)
+              if method == "PUT" and not answer.stdout.strip():
+                  return None
               response = json.loads(answer.stdout)
               return [item for page in response for item in page] if paginate else response
+
+
+          def lock_issue(endpoint):
+              try:
+                  api(f"{endpoint}/lock", "PUT", data={"lock_reason": "off-topic"})
+              except (OSError, ValueError, subprocess.SubprocessError):
+                  sys.exit("점검 이슈 대화를 잠그지 못했습니다.")
 
 
           def eligible_issue(issue):
@@ -209,9 +218,10 @@ jobs:
                           "description": "주간 링크 점검에서 확인이 필요한 주소를 관리합니다.",
                       })
                       label_name = LABEL
-                  api(f"{repo}/issues", "POST", data={
+                  created = api(f"{repo}/issues", "POST", data={
                       "title": "주간 링크 점검: 확인이 필요한 주소", "body": body, "labels": [label_name],
                   })
+                  lock_issue(f"{repo}/issues/{created['number']}")
                   return
 
               issue = matches[0]
@@ -219,6 +229,8 @@ jobs:
               if issue["number"] != previous["number"] or digest != previous["digest"]:
                   raise ValueError("Issue changed")
               endpoint = f"{repo}/issues/{issue['number']}"
+              if not issue.get("locked"):
+                  lock_issue(endpoint)
               if added or recovered or removed:
                   comment = format_comment(added, recovered, removed, close)
                   # Keep a retry after a failed body update from repeating the comment.

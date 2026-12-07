@@ -55,6 +55,13 @@ OUTCOME_LABELS = {
     "inconclusive_only": "응답을 확인하지 못한 주소 있음",
     "incomplete": "시간 제한으로 일부 주소 미점검",
 }
+STATE_ERRORS = {
+    "issue_lookup": "기존 점검 이슈 조회 실패",
+    "multiple_issues": "열려 있는 점검 봇 이슈가 여러 개입니다",
+    "comments_lookup": "기존 점검 이슈의 댓글 조회 실패",
+    "snapshot_read": "기존 점검 이슈 조회 파일 읽기 실패",
+    "snapshot_parse": "기존 점검 이슈 조회 파일 또는 이슈 본문 형식 오류",
+}
 
 
 def is_control(char):
@@ -353,6 +360,9 @@ def render_report(result):
         "total": "전체", "checked": "점검", **STATUS_LABELS, "unattempted": "미점검",
     }
     lines = ["# 주간 링크 점검", "", f"결과 · {OUTCOME_LABELS[result['outcome']]}", ""]
+    if result.get("previous_state") == "unavailable":
+        cause = STATE_ERRORS.get(result.get("previous_state_cause"), "기존 점검 이슈 상태 확인 실패")
+        lines.extend([f"이전 이슈 상태를 읽지 못했습니다({cause}). 이번 실행은 이슈를 갱신하지 않습니다.", ""])
     lines.extend(f"- {label}: {counts[key]}" for key, label in headings.items())
     if counts["unattempted"]:
         lines.extend(["", "시간 제한으로 점검하지 못한 주소는 이후 실행에서 다시 확인합니다."])

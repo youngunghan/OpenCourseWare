@@ -121,7 +121,7 @@ def issue_reader():
 
 def issue(body, **overrides):
     return {
-        "number": 7, "body": body, "state": "open",
+        "number": 7, "body": body, "state": "open", "locked": True,
         "user": {"login": BOT}, "labels": [{"name": "link-check"}],
     } | overrides
 
@@ -610,13 +610,13 @@ class IssueTests(unittest.TestCase):
             directory = Path(name)
             path = directory / "previous.json"
             for contents, cause, message in (
-                (None, "snapshot_read", "조회 파일 읽기 실패"),
-                ("{", "snapshot_parse", "이슈 본문 형식 오류"),
+                (None, "snapshot_read", "기존 점검 이슈 조회 파일 읽기 실패"),
+                ("{", "snapshot_parse", "기존 점검 이슈 조회 파일 또는 이슈 본문 형식 오류"),
                 (json.dumps({"issue": issue("invalid body"), "comments": []}),
-                 "snapshot_parse", "이슈 본문 형식 오류"),
-                ('{"error": "multiple_issues"}', "multiple_issues", "봇 이슈가 여러 개"),
-                ('{"error": "issue_lookup"}', "issue_lookup", "이슈 조회 실패"),
-                ('{"error": "comments_lookup"}', "comments_lookup", "댓글 조회 실패"),
+                 "snapshot_parse", "기존 점검 이슈 조회 파일 또는 이슈 본문 형식 오류"),
+                ('{"error": "multiple_issues"}', "multiple_issues", "열려 있는 점검 봇 이슈가 여러 개입니다"),
+                ('{"error": "issue_lookup"}', "issue_lookup", "기존 점검 이슈 조회 실패"),
+                ('{"error": "comments_lookup"}', "comments_lookup", "기존 점검 이슈의 댓글 조회 실패"),
             ):
                 with self.subTest(cause=cause):
                     if contents is not None:
@@ -628,6 +628,9 @@ class IssueTests(unittest.TestCase):
                     self.assertEqual(result["previous_state_cause"], cause)
                     self.assertIsNone(result["previous"])
                     self.assertEqual(result["results"], {PAGE: "broken", SECOND: "broken"})
+                    report = (directory / "report.md").read_text(encoding="utf-8")
+                    self.assertIn(f"이전 이슈 상태를 읽지 못했습니다({message}). 이번 실행은 이슈를 갱신하지 않습니다.",
+                                  report.splitlines())
                     with self.assertRaisesRegex(SystemExit, message):
                         module["publish"](result, "owner/catalog")
         api.assert_not_called()
@@ -671,12 +674,55 @@ class IssueTests(unittest.TestCase):
 
     def test_publisher_reuses_case_insensitive_label(self):
         module = publisher()
-        module["api"] = api = Mock(side_effect=[[], [{"name": "Link-Check"}], {}])
+        module["api"] = api = Mock(side_effect=[[], [{"name": "Link-Check"}], {"number": 7}, None])
         module["publish"]({"previous_state": "available", "previous": None, "results": {PAGE: "broken"}},
                           "owner/catalog")
-        self.assertEqual(api.call_count, 3)
-        self.assertEqual(api.call_args.args, ("repos/owner/catalog/issues", "POST"))
-        self.assertEqual(api.call_args.kwargs["data"]["labels"], ["Link-Check"])
+        self.assertEqual(api.call_count, 4)
+        create = api.call_args_list[2]
+        self.assertEqual(create.args, ("repos/owner/catalog/issues", "POST"))
+        self.assertEqual(create.kwargs["data"]["labels"], ["Link-Check"])
+
+    def test_publisher_locks_new_issue_and_exits_if_lock_fails(self):
+        publish = publisher()["publish"]
+        result = {"previous": None, "results": {PAGE: "broken"}}
+        for lock_fails, lock_response in (
+            (False, Mock(stdout="")),
+            (True, subprocess.CalledProcessError(1, ["gh"])),
+        ):
+            responses = [Mock(stdout="[[]]"), Mock(stdout='[[{"name": "link-check"}]]'),
+                         Mock(stdout='{"number": 11}'), lock_response]
+            with self.subTest(lock_fails=lock_fails), patch.object(subprocess, "run", side_effect=responses) as gh:
+                if lock_fails:
+                    with self.assertRaisesRegex(SystemExit, "점검 이슈 대화를 잠그지 못했습니다"):
+                        publish(result, "owner/catalog")
+                else:
+                    publish(result, "owner/catalog")
+                self.assertEqual(gh.call_count, 4)
+                self.assertEqual(gh.call_args_list[2].args[0],
+                                 ["gh", "api", "repos/owner/catalog/issues", "--method", "POST", "--input", "-"])
+                self.assertEqual(gh.call_args.args[0],
+                                 ["gh", "api", "repos/owner/catalog/issues/11/lock", "--method", "PUT", "--input", "-"])
+                self.assertEqual(json.loads(gh.call_args.kwargs["input"]), {"lock_reason": "off-topic"})
+
+    def test_publisher_locks_existing_unlocked_issue_before_updating(self):
+        module = publisher()
+        body = module["format_body"]({PAGE: "broken"})
+        result = {"previous": previous(body), "results": {PAGE: "needs_check"}}
+        for locked in (False, True):
+            responses = {
+                "repos/owner/catalog/issues?state=open&labels=link-check&per_page=100":
+                    json.dumps([[issue(body, locked=locked)]]),
+                "repos/owner/catalog/issues/7/lock": "",
+                "repos/owner/catalog/issues/7": "{}",
+            }
+            with self.subTest(locked=locked), patch.object(subprocess, "run") as gh:
+                gh.side_effect = lambda command, **kwargs: Mock(stdout=responses[command[2]])
+                module["publish"](result, "owner/catalog")
+                commands = [request.args[0][2:5] for request in gh.call_args_list[1:]]
+                expected = [["repos/owner/catalog/issues/7", "--method", "PATCH"]]
+                if not locked:
+                    expected.insert(0, ["repos/owner/catalog/issues/7/lock", "--method", "PUT"])
+                self.assertEqual(commands, expected)
 
     def test_publisher_uses_snapshot_comment_after_reverifying_raw_issue(self):
         module = publisher()
@@ -734,7 +780,7 @@ class IssueTests(unittest.TestCase):
     def test_publisher_only_creates_for_findings_and_skips_human_issue(self):
         module = publisher()
         human = issue("human text", user={"login": "maintainer"})
-        module["api"] = api = Mock(side_effect=[[human], [], {}, {}])
+        module["api"] = api = Mock(side_effect=[[human], [], {}, {"number": 7}, None])
         module["publish"]({"previous": None, "results": {PAGE: "inconclusive"}}, "owner/catalog")
         api.assert_not_called()
         module["publish"]({"previous": None, "results": {PAGE: "needs_check"}}, "owner/catalog")
@@ -749,6 +795,7 @@ class IssueTests(unittest.TestCase):
                 "title": "주간 링크 점검: 확인이 필요한 주소",
                 "body": module["format_body"]({PAGE: "needs_check"}), "labels": ["link-check"],
             }),
+            call("repos/owner/catalog/issues/7/lock", "PUT", data={"lock_reason": "off-topic"}),
         ])
 
     def test_publisher_rejects_changed_or_ineligible_issue(self):
@@ -828,6 +875,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(upload["with"]["path"], download["with"]["path"])
         self.assertIn('cat "$report_dir/report.md" >> "$GITHUB_STEP_SUMMARY"', run["run"])
         self.assertIn('>> "$GITHUB_OUTPUT"', run["run"])
+        self.assertIs(read_issue.get("continue-on-error"), True)
         self.assertIn('["gh", "api", "--paginate", "--slurp", endpoint]', read_issue["run"])
         self.assertIn('"$RUNNER_TEMP/link-check-previous.json"', read_issue["run"])
         self.assertEqual(re.findall(r"(?m)^.*python3 tools/check_links\.py[^\n]*$", run["run"].replace("\\\n", "")),
