@@ -2,7 +2,7 @@
 
 [첫 화면](../../README.md) · [자료 중심 목록](../../catalog/materials-only.md)
 
-공개 강의 영상 15개
+공개 강의 영상 16개
 
 - ▶ 표본 회차를 로그인 없이 짧게(수 초 이상) 재생했습니다.
 - 🔗 로그인 없이 영상 파일·목록 응답을 확인했습니다. 재생은 하지 않았습니다.
@@ -21,6 +21,12 @@
 - <a id="postech-v001"></a>POSTECH · Introduction to Probability and Random Processes (undergrad) · 조준호 (Joon Ho Cho) · 2026 봄 · YouTube · ▶ · 로그인 없이 무료 · [CM01v260223M](https://www.youtube.com/watch?v=pKGHDpjls2g) / [CM02v260225W](https://www.youtube.com/watch?v=vVZZCNYienY) / [CM03v260304W](https://www.youtube.com/watch?v=fzrxWqTESws) / [재생목록](https://www.youtube.com/playlist?list=PL2fxOURY4wI5ltDH19vfJuffIYJKpO8aH)
 - <a id="postech-v014"></a>POSTECH · 통계적신호처리 (Statistical Signal Processing, grad) · 조준호 (Joon Ho Cho) · 2012 가을 · YouTube · ▶ · 로그인 없이 무료 · [01 (대학원) 통계적 신호처리](https://www.youtube.com/watch?v=rV92DgoOkjs) / [02 (대학원) 통계적 신호처리](https://www.youtube.com/watch?v=61y6uz8qIY8) / [03 (대학원) 통계적 신호처리](https://www.youtube.com/watch?v=1MqTwAKP-uk) / [재생목록](https://www.youtube.com/playlist?list=PL2fxOURY4wI6Ys7foXrSiOHexU1FgI6xw)
 - <a id="postech-v012"></a>POSTECH · 확률 및 랜덤 프로세스 (undergrad) · 조준호 (Joon Ho Cho) · 2021 봄 · YouTube · ▶ · 로그인 없이 무료 · [01 (학부) 확률 및 랜덤 프로세스](https://www.youtube.com/watch?v=g5RR80y2HGo) / [02 (학부) 확률 및 랜덤 프로세스](https://www.youtube.com/watch?v=pMQlLup9rrE) / [03 (학부) 확률 및 랜덤 프로세스](https://www.youtube.com/watch?v=NNbqUC07hbI) / [재생목록](https://www.youtube.com/playlist?list=PL2fxOURY4wI6TM69huwpSfmVxasTWRWdt)
+
+## 자연과학·생명
+
+### POSTECH
+
+- <a id="postech-v015"></a>POSTECH · 일반화학II (General Chemistry II) · 강의자 미상 · 2023 가을 · YouTube · ▶ · 로그인 없이 무료 · [2023 2학기 일반화학II Week1-1](https://www.youtube.com/watch?v=LYpzG9ZqBLQ) / [2023 2학기 일반화학II Week2-1](https://www.youtube.com/watch?v=Oc39B-O3dgI) / [2023 2학기 일반화학II Week2-2](https://www.youtube.com/watch?v=bkoVxl6T6po) / [재생목록](https://www.youtube.com/playlist?list=PLC9vUC6ZR-1kLYvePSX5dopIE1BseP34-)
 
 ## 공학·기술
 

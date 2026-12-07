@@ -1,5 +1,5 @@
 {
-  "manifest_sha256": "d82c40814c027ddb7b722a9e54824dd3d24c4e78ae9fa15ea98dc5c72cda8248",
+  "manifest_sha256": "cbcdf981c5ea9544772827f152f1e14a29d0ce91e3f3c5d2d8e5ee531e664a1f",
   "records": [
     {
       "ref": "b2a-001",
@@ -1224,8 +1224,8 @@
       "ref": "b2b-016",
       "school": "HANYANG",
       "course": "기기분석1",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2016-2",
       "urls": [
@@ -1235,14 +1235,14 @@
         "https://www.youtube.com/watch?v=NMzmz2_0JCc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V027"
     },
     {
       "ref": "b2b-017",
       "school": "HANYANG",
       "course": "고분자재료화학특강",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2016-2",
       "urls": [
@@ -1252,7 +1252,7 @@
         "https://www.youtube.com/watch?v=pMz0Qu1AnhM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V028"
     },
     {
       "ref": "b2b-018",
@@ -1275,7 +1275,7 @@
         "https://www.youtube.com/watch?v=ZaCFWajfqg0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V027"
+      "destination_id": "HANYANG-V029"
     },
     {
       "ref": "b2b-019",
@@ -1303,7 +1303,7 @@
         "https://www.youtube.com/watch?v=kbO2MJSj4Rk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V028"
+      "destination_id": "HANYANG-V030"
     },
     {
       "ref": "b2b-020",
@@ -1329,7 +1329,7 @@
         "https://www.youtube.com/watch?v=lP6m5WmrYu0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V029"
+      "destination_id": "HANYANG-V031"
     },
     {
       "ref": "b2b-021",
@@ -1363,7 +1363,7 @@
         "https://www.youtube.com/watch?v=jlajVgntLXI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V030"
+      "destination_id": "HANYANG-V032"
     },
     {
       "ref": "b2b-022",
@@ -1396,7 +1396,7 @@
         "https://www.youtube.com/watch?v=_TxcTW2v9_U"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V031"
+      "destination_id": "HANYANG-V033"
     },
     {
       "ref": "b2b-023",
@@ -1421,7 +1421,7 @@
         "https://www.youtube.com/watch?v=cHTm7liGggQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V032"
+      "destination_id": "HANYANG-V034"
     },
     {
       "ref": "b2b-024",
@@ -1458,7 +1458,7 @@
         "https://www.youtube.com/watch?v=lksg2ehDdQI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V033"
+      "destination_id": "HANYANG-V035"
     },
     {
       "ref": "b2b-025",
@@ -1493,7 +1493,7 @@
         "https://www.youtube.com/watch?v=g0fCjciD5RI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V034"
+      "destination_id": "HANYANG-V036"
     },
     {
       "ref": "b2b-026",
@@ -1518,7 +1518,7 @@
         "https://www.youtube.com/watch?v=jZQXSTphEOc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V035"
+      "destination_id": "HANYANG-V037"
     },
     {
       "ref": "b2b-027",
@@ -1553,14 +1553,14 @@
         "https://www.youtube.com/watch?v=_TFbz4NS6Vw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V036"
+      "destination_id": "HANYANG-V038"
     },
     {
       "ref": "b2b-028",
       "school": "HANYANG",
       "course": "전달현상론2",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2016-2",
       "urls": [
@@ -1570,7 +1570,7 @@
         "https://www.youtube.com/watch?v=BXkJ0McvdXI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V039"
     },
     {
       "ref": "b2b-029",
@@ -1595,7 +1595,7 @@
         "https://www.youtube.com/watch?v=w1pAWs7v1qo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V037"
+      "destination_id": "HANYANG-V040"
     },
     {
       "ref": "b2b-030",
@@ -1623,7 +1623,7 @@
         "https://www.youtube.com/watch?v=XNTKw7ExjSE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V038"
+      "destination_id": "HANYANG-V041"
     },
     {
       "ref": "b2b-031",
@@ -1653,7 +1653,7 @@
         "https://www.youtube.com/watch?v=aKw2HY5mcj4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V039"
+      "destination_id": "HANYANG-V042"
     },
     {
       "ref": "b2b-032",
@@ -1694,7 +1694,7 @@
         "https://www.youtube.com/watch?v=UdS-q8WwZKo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V040"
+      "destination_id": "HANYANG-V043"
     },
     {
       "ref": "b2b-033",
@@ -1718,7 +1718,7 @@
         "https://www.youtube.com/watch?v=w3SN3f880Ug"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V041"
+      "destination_id": "HANYANG-V044"
     },
     {
       "ref": "b2b-034",
@@ -1755,7 +1755,7 @@
         "https://www.youtube.com/watch?v=_pL-hY532bM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V042"
+      "destination_id": "HANYANG-V045"
     },
     {
       "ref": "b2b-035",
@@ -1779,7 +1779,7 @@
         "https://www.youtube.com/watch?v=yGptyH7nmyY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V043"
+      "destination_id": "HANYANG-V046"
     },
     {
       "ref": "b2b-036",
@@ -1817,7 +1817,7 @@
         "https://www.youtube.com/watch?v=GFrgCgmgKFo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V044"
+      "destination_id": "HANYANG-V047"
     },
     {
       "ref": "b2b-037",
@@ -1851,7 +1851,7 @@
         "https://www.youtube.com/watch?v=4HoXmJ7ZECw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V045"
+      "destination_id": "HANYANG-V048"
     },
     {
       "ref": "b2b-038",
@@ -1888,14 +1888,14 @@
         "https://www.youtube.com/watch?v=FenGsJoqDqU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V046"
+      "destination_id": "HANYANG-V049"
     },
     {
       "ref": "b2b-039",
       "school": "HANYANG",
       "course": "전자기학1",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2015-2",
       "urls": [
@@ -1905,14 +1905,14 @@
         "https://www.youtube.com/watch?v=Xf6TBm5S8oI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V050"
     },
     {
       "ref": "b2b-040",
       "school": "HANYANG",
       "course": "사회적기업가정신",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2016-1",
       "urls": [
@@ -1922,7 +1922,7 @@
         "https://www.youtube.com/watch?v=wEODj3jlx8s"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V051"
     },
     {
       "ref": "b2b-041",
@@ -1959,7 +1959,7 @@
         "https://www.youtube.com/watch?v=Llh_whvmeBc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V047"
+      "destination_id": "HANYANG-V052"
     },
     {
       "ref": "b2b-042",
@@ -1985,7 +1985,7 @@
         "https://www.youtube.com/watch?v=WhzXGzB11CQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V048"
+      "destination_id": "HANYANG-V053"
     },
     {
       "ref": "b2b-043",
@@ -2021,7 +2021,7 @@
         "https://www.youtube.com/watch?v=XMnJk4OrMgU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V049"
+      "destination_id": "HANYANG-V054"
     },
     {
       "ref": "b2b-044",
@@ -2057,7 +2057,7 @@
         "https://www.youtube.com/watch?v=utQ84FkgthA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V050"
+      "destination_id": "HANYANG-V055"
     },
     {
       "ref": "b2b-045",
@@ -2082,7 +2082,7 @@
         "https://www.youtube.com/watch?v=jdikwSdezNs"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V051"
+      "destination_id": "HANYANG-V056"
     },
     {
       "ref": "b2b-046",
@@ -2116,14 +2116,14 @@
         "https://www.youtube.com/watch?v=0B4LPup8Jt8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V052"
+      "destination_id": "HANYANG-V057"
     },
     {
       "ref": "b2b-047",
       "school": "HANYANG",
       "course": "건물유체 및 열역학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2015-2",
       "urls": [
@@ -2133,7 +2133,7 @@
         "https://www.youtube.com/watch?v=G5BTu0y5PXk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V058"
     },
     {
       "ref": "b2b-048",
@@ -2170,7 +2170,7 @@
         "https://www.youtube.com/watch?v=dMxwgAYDW3Q"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V053"
+      "destination_id": "HANYANG-V059"
     },
     {
       "ref": "b2b-049",
@@ -2200,14 +2200,14 @@
         "https://www.youtube.com/watch?v=J0WnAn4RdoQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V054"
+      "destination_id": "HANYANG-V060"
     },
     {
       "ref": "b2b-050",
       "school": "HANYANG",
       "course": "국제관계이론",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2015-2",
       "urls": [
@@ -2217,7 +2217,7 @@
         "https://www.youtube.com/watch?v=nD-l4LRscsk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V061"
     },
     {
       "ref": "b2b-051",
@@ -2251,7 +2251,7 @@
         "https://www.youtube.com/watch?v=oStRepE3JFc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V055"
+      "destination_id": "HANYANG-V062"
     },
     {
       "ref": "b2b-052",
@@ -2288,7 +2288,7 @@
         "https://www.youtube.com/watch?v=MoCVaXQobSU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V056"
+      "destination_id": "HANYANG-V063"
     },
     {
       "ref": "b2b-053",
@@ -2323,7 +2323,7 @@
         "https://www.youtube.com/watch?v=owo9_5aleUA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V057"
+      "destination_id": "HANYANG-V064"
     },
     {
       "ref": "b2b-054",
@@ -2348,7 +2348,7 @@
         "https://www.youtube.com/watch?v=eIv7vXLOQTw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V058"
+      "destination_id": "HANYANG-V065"
     },
     {
       "ref": "b2b-055",
@@ -2385,7 +2385,7 @@
         "https://www.youtube.com/watch?v=ScNT4GAXCdo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V059"
+      "destination_id": "HANYANG-V066"
     },
     {
       "ref": "b2b-056",
@@ -2420,7 +2420,7 @@
         "https://www.youtube.com/watch?v=UgId6WJ-Yqg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V060"
+      "destination_id": "HANYANG-V067"
     },
     {
       "ref": "b2b-057",
@@ -2448,7 +2448,7 @@
         "https://www.youtube.com/watch?v=V0SAa8ATvEM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V061"
+      "destination_id": "HANYANG-V068"
     },
     {
       "ref": "b2b-058",
@@ -2484,7 +2484,7 @@
         "https://www.youtube.com/watch?v=GHlEa2YK2gc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V062"
+      "destination_id": "HANYANG-V069"
     },
     {
       "ref": "b2b-059",
@@ -2509,7 +2509,7 @@
         "https://www.youtube.com/watch?v=QUfpk5T1ReM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V063"
+      "destination_id": "HANYANG-V070"
     },
     {
       "ref": "b2b-060",
@@ -2533,7 +2533,7 @@
         "https://www.youtube.com/watch?v=hCy3plXGuGw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V064"
+      "destination_id": "HANYANG-V071"
     },
     {
       "ref": "b2b-061",
@@ -2568,7 +2568,7 @@
         "https://www.youtube.com/watch?v=5eC4pcwkRF0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V065"
+      "destination_id": "HANYANG-V072"
     },
     {
       "ref": "b2b-062",
@@ -2594,7 +2594,7 @@
         "https://www.youtube.com/watch?v=f4m3gA5x04g"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V066"
+      "destination_id": "HANYANG-V073"
     },
     {
       "ref": "b2b-063",
@@ -2620,7 +2620,7 @@
         "https://www.youtube.com/watch?v=EUJCAdJ9wWc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V067"
+      "destination_id": "HANYANG-V074"
     },
     {
       "ref": "b2b-064",
@@ -2645,7 +2645,7 @@
         "https://www.youtube.com/watch?v=AfeH4VWwQl8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V068"
+      "destination_id": "HANYANG-V075"
     },
     {
       "ref": "b2b-065",
@@ -2686,7 +2686,7 @@
         "https://www.youtube.com/watch?v=EY_xnl2DXN0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V069"
+      "destination_id": "HANYANG-V076"
     },
     {
       "ref": "b2b-066",
@@ -2724,7 +2724,7 @@
         "https://www.youtube.com/watch?v=QWVCzDKAFwM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V070"
+      "destination_id": "HANYANG-V077"
     },
     {
       "ref": "b2b-067",
@@ -2761,7 +2761,7 @@
         "https://www.youtube.com/watch?v=DH-ebocAvPI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V071"
+      "destination_id": "HANYANG-V078"
     },
     {
       "ref": "b2b-068",
@@ -2798,7 +2798,7 @@
         "https://www.youtube.com/watch?v=BU6uD48DwsY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V072"
+      "destination_id": "HANYANG-V079"
     },
     {
       "ref": "b2b-069",
@@ -2827,7 +2827,7 @@
         "https://www.youtube.com/watch?v=9junLp2PE5s"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V073"
+      "destination_id": "HANYANG-V080"
     },
     {
       "ref": "b2b-070",
@@ -2850,7 +2850,7 @@
         "https://www.youtube.com/watch?v=syxrm8m94XM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V074"
+      "destination_id": "HANYANG-V081"
     },
     {
       "ref": "b2b-071",
@@ -2888,7 +2888,7 @@
         "https://www.youtube.com/watch?v=8DL4jTZ2QYk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V075"
+      "destination_id": "HANYANG-V082"
     },
     {
       "ref": "b2b-073",
@@ -2914,7 +2914,7 @@
         "https://www.youtube.com/watch?v=EsmB93vQ8Es"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V076"
+      "destination_id": "HANYANG-V083"
     },
     {
       "ref": "b2b-074",
@@ -2939,7 +2939,7 @@
         "https://www.youtube.com/watch?v=w78gbSknoQA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V077"
+      "destination_id": "HANYANG-V084"
     },
     {
       "ref": "b2b-075",
@@ -2972,7 +2972,7 @@
         "https://www.youtube.com/watch?v=nWidjqLQ_qM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V078"
+      "destination_id": "HANYANG-V085"
     },
     {
       "ref": "b2b-076",
@@ -3004,7 +3004,7 @@
         "https://www.youtube.com/watch?v=EAONCAmmfL8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V079"
+      "destination_id": "HANYANG-V086"
     },
     {
       "ref": "b2b-077",
@@ -3034,7 +3034,7 @@
         "https://www.youtube.com/watch?v=pZU8PJB0w5U"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V080"
+      "destination_id": "HANYANG-V087"
     },
     {
       "ref": "b2b-078",
@@ -3061,7 +3061,7 @@
         "https://www.youtube.com/watch?v=WKwEPdWAeB4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V081"
+      "destination_id": "HANYANG-V088"
     },
     {
       "ref": "b2b-079",
@@ -3088,7 +3088,7 @@
         "https://www.youtube.com/watch?v=J8kK7w9Fpws"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V082"
+      "destination_id": "HANYANG-V089"
     },
     {
       "ref": "b2b-080",
@@ -3123,7 +3123,7 @@
         "https://www.youtube.com/watch?v=NJdEl_cv4KA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V083"
+      "destination_id": "HANYANG-V090"
     },
     {
       "ref": "b2b-081",
@@ -3151,7 +3151,7 @@
         "https://www.youtube.com/watch?v=pqOF9IwVALA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V084"
+      "destination_id": "HANYANG-V091"
     },
     {
       "ref": "b2b-082",
@@ -3189,7 +3189,7 @@
         "https://www.youtube.com/watch?v=g6jxEqLg6CY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V085"
+      "destination_id": "HANYANG-V092"
     },
     {
       "ref": "b2b-083",
@@ -3228,7 +3228,7 @@
         "https://www.youtube.com/watch?v=SErLRRAeVb8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V086"
+      "destination_id": "HANYANG-V093"
     },
     {
       "ref": "b2b-084",
@@ -3255,7 +3255,7 @@
         "https://www.youtube.com/watch?v=xqFJvaVSCqo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V087"
+      "destination_id": "HANYANG-V094"
     },
     {
       "ref": "b2b-085",
@@ -3291,7 +3291,7 @@
         "https://www.youtube.com/watch?v=DJViHtZXKRg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V088"
+      "destination_id": "HANYANG-V095"
     },
     {
       "ref": "b2b-086",
@@ -3327,14 +3327,14 @@
         "https://www.youtube.com/watch?v=ZZkcnnjH6vk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V089"
+      "destination_id": "HANYANG-V096"
     },
     {
       "ref": "b2b-087",
       "school": "HANYANG",
       "course": "민사법실무1",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2015-1",
       "urls": [
@@ -3344,7 +3344,7 @@
         "https://www.youtube.com/watch?v=8D1r-5cx6ys"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V097"
     },
     {
       "ref": "b2b-088",
@@ -3382,7 +3382,7 @@
         "https://www.youtube.com/watch?v=cV788Ff82lU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V090"
+      "destination_id": "HANYANG-V098"
     },
     {
       "ref": "b2b-089",
@@ -3406,7 +3406,7 @@
         "https://www.youtube.com/watch?v=7GbFOT9lk6Y"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V091"
+      "destination_id": "HANYANG-V099"
     },
     {
       "ref": "b2b-090",
@@ -3428,7 +3428,7 @@
         "https://www.youtube.com/watch?v=NiQFWI8o2H4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V092"
+      "destination_id": "HANYANG-V100"
     },
     {
       "ref": "b2b-091",
@@ -3464,7 +3464,7 @@
         "https://www.youtube.com/watch?v=GMHAOqmOD2g"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V093"
+      "destination_id": "HANYANG-V101"
     },
     {
       "ref": "b2b-092",
@@ -3504,7 +3504,7 @@
         "https://www.youtube.com/watch?v=zE7eEBzH-Sw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V094"
+      "destination_id": "HANYANG-V102"
     },
     {
       "ref": "b2b-093",
@@ -3542,7 +3542,7 @@
         "https://www.youtube.com/watch?v=ahM6NQugENI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V095"
+      "destination_id": "HANYANG-V103"
     },
     {
       "ref": "b2b-094",
@@ -3574,7 +3574,7 @@
         "https://www.youtube.com/watch?v=rFHwjg7xbSk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V096"
+      "destination_id": "HANYANG-V104"
     },
     {
       "ref": "b2b-095",
@@ -3600,14 +3600,14 @@
         "https://www.youtube.com/watch?v=adsQUOCdXs0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V097"
+      "destination_id": "HANYANG-V105"
     },
     {
       "ref": "b2b-096",
       "school": "HANYANG",
       "course": "로맨틱소설",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3617,14 +3617,14 @@
         "https://www.youtube.com/watch?v=01dKe3x70_0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V106"
     },
     {
       "ref": "b2b-097",
       "school": "HANYANG",
       "course": "청정에너지분리막기술",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3634,14 +3634,14 @@
         "https://www.youtube.com/watch?v=rMjPCZhlZ04"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V107"
     },
     {
       "ref": "b2b-098",
       "school": "HANYANG",
       "course": "프로스포츠산업연구",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3651,14 +3651,14 @@
         "https://www.youtube.com/watch?v=SufNFIfIV54"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V108"
     },
     {
       "ref": "b2b-099",
       "school": "HANYANG",
       "course": "CAD 및 그래픽스Ⅱ",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3668,14 +3668,14 @@
         "https://www.youtube.com/watch?v=4562WwiyQi4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V109"
     },
     {
       "ref": "b2b-100",
       "school": "HANYANG",
       "course": "시스템감리론",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3685,14 +3685,14 @@
         "https://www.youtube.com/watch?v=-3CXGZKsPaw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V110"
     },
     {
       "ref": "b2b-101",
       "school": "HANYANG",
       "course": "영어학 개론",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3702,14 +3702,14 @@
         "https://www.youtube.com/watch?v=G8DVu9GxCck"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V111"
     },
     {
       "ref": "b2b-102",
       "school": "HANYANG",
       "course": "17-18세기 영시",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3719,14 +3719,14 @@
         "https://www.youtube.com/watch?v=W8l6wmOGJGE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V112"
     },
     {
       "ref": "b2b-103",
       "school": "HANYANG",
       "course": "물권법",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3736,14 +3736,14 @@
         "https://www.youtube.com/watch?v=b3EYlFpeVHQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V113"
     },
     {
       "ref": "b2b-104",
       "school": "HANYANG",
       "course": "기초스페인어",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3753,14 +3753,14 @@
         "https://www.youtube.com/watch?v=wtvf1ObbIvw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V114"
     },
     {
       "ref": "b2b-105",
       "school": "HANYANG",
       "course": "건설경제학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3770,14 +3770,14 @@
         "https://www.youtube.com/watch?v=lv-xhCKbGdA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V115"
     },
     {
       "ref": "b2b-106",
       "school": "HANYANG",
       "course": "공업역학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3787,14 +3787,14 @@
         "https://www.youtube.com/watch?v=RbhcJxq1PH4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V116"
     },
     {
       "ref": "b2b-107",
       "school": "HANYANG",
       "course": "재무금융컨설팅",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3804,7 +3804,7 @@
         "https://www.youtube.com/watch?v=rRDtcN2WX7I"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V117"
     },
     {
       "ref": "b2b-108",
@@ -3842,7 +3842,7 @@
         "https://www.youtube.com/watch?v=VvPhoqoCAmk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V098"
+      "destination_id": "HANYANG-V118"
     },
     {
       "ref": "b2b-109",
@@ -3879,14 +3879,14 @@
         "https://www.youtube.com/watch?v=7slGkeg0pfA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V099"
+      "destination_id": "HANYANG-V119"
     },
     {
       "ref": "b2b-110",
       "school": "HANYANG",
       "course": "국제금융시장과 국제투자",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3896,14 +3896,14 @@
         "https://www.youtube.com/watch?v=GdCKVjJ1tuc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V120"
     },
     {
       "ref": "b2b-111",
       "school": "HANYANG",
       "course": "디스플레이 설계 및 공정",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3913,14 +3913,14 @@
         "https://www.youtube.com/watch?v=Bc5GHxbEYYc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V121"
     },
     {
       "ref": "b2b-112",
       "school": "HANYANG",
       "course": "상하수도공학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3930,14 +3930,14 @@
         "https://www.youtube.com/watch?v=zLbg84UZr3A"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V122"
     },
     {
       "ref": "b2b-113",
       "school": "HANYANG",
       "course": "대기환경",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3947,14 +3947,14 @@
         "https://www.youtube.com/watch?v=EZjri8W8VIw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V123"
     },
     {
       "ref": "b2b-114",
       "school": "HANYANG",
       "course": "컴퓨터파이낸스",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-2",
       "urls": [
@@ -3964,7 +3964,7 @@
         "https://www.youtube.com/watch?v=xz3T3tDYoyo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V124"
     },
     {
       "ref": "b2b-115",
@@ -4002,7 +4002,7 @@
         "https://www.youtube.com/watch?v=xwTDccTqp7g"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V100"
+      "destination_id": "HANYANG-V125"
     },
     {
       "ref": "b2b-116",
@@ -4043,7 +4043,7 @@
         "https://www.youtube.com/watch?v=lS6JGJ6-00A"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V101"
+      "destination_id": "HANYANG-V126"
     },
     {
       "ref": "b2b-117",
@@ -4078,7 +4078,7 @@
         "https://www.youtube.com/watch?v=j-XBhRfhEBM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V102"
+      "destination_id": "HANYANG-V127"
     },
     {
       "ref": "b2b-118",
@@ -4103,14 +4103,14 @@
         "https://www.youtube.com/watch?v=SInirfROkLg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V103"
+      "destination_id": "HANYANG-V128"
     },
     {
       "ref": "b2b-119",
       "school": "HANYANG",
       "course": "19,20세기 영미시",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-1",
       "urls": [
@@ -4120,7 +4120,7 @@
         "https://www.youtube.com/watch?v=ApwWeOgfDaY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V129"
     },
     {
       "ref": "b2b-120",
@@ -4147,7 +4147,7 @@
         "https://www.youtube.com/watch?v=STU3TdSWxwo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V104"
+      "destination_id": "HANYANG-V130"
     },
     {
       "ref": "b2b-121",
@@ -4172,7 +4172,7 @@
         "https://www.youtube.com/watch?v=PXGwi-92--E"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V105"
+      "destination_id": "HANYANG-V131"
     },
     {
       "ref": "b2b-122",
@@ -4207,7 +4207,7 @@
         "https://www.youtube.com/watch?v=-vzAWzwZIMo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V106"
+      "destination_id": "HANYANG-V132"
     },
     {
       "ref": "b2b-123",
@@ -4234,7 +4234,7 @@
         "https://www.youtube.com/watch?v=Wq37Q5Zb0qY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V107"
+      "destination_id": "HANYANG-V133"
     },
     {
       "ref": "b2b-124",
@@ -4269,7 +4269,7 @@
         "https://www.youtube.com/watch?v=W8pBkpwTgUQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V108"
+      "destination_id": "HANYANG-V134"
     },
     {
       "ref": "b2b-125",
@@ -4304,7 +4304,7 @@
         "https://www.youtube.com/watch?v=El8RMaZcIOY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V109"
+      "destination_id": "HANYANG-V135"
     },
     {
       "ref": "b2b-126",
@@ -4338,7 +4338,7 @@
         "https://www.youtube.com/watch?v=8UqdULVJjs0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V110"
+      "destination_id": "HANYANG-V136"
     },
     {
       "ref": "b2b-127",
@@ -4375,7 +4375,7 @@
         "https://www.youtube.com/watch?v=8CW-UTSKvb0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V111"
+      "destination_id": "HANYANG-V137"
     },
     {
       "ref": "b2b-128",
@@ -4410,14 +4410,14 @@
         "https://www.youtube.com/watch?v=toIs-rfTspQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V112"
+      "destination_id": "HANYANG-V138"
     },
     {
       "ref": "b2b-129",
       "school": "HANYANG",
       "course": "고분자화학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-1",
       "urls": [
@@ -4427,14 +4427,14 @@
         "https://www.youtube.com/watch?v=OYhWkDarmrE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V139"
     },
     {
       "ref": "b2b-130",
       "school": "HANYANG",
       "course": "재무경제",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2014-1",
       "urls": [
@@ -4444,7 +4444,7 @@
         "https://www.youtube.com/watch?v=p8ZTTUJDO7Y"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V140"
     },
     {
       "ref": "b2b-131",
@@ -4471,7 +4471,7 @@
         "https://www.youtube.com/watch?v=OEAZk2BUbnk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V113"
+      "destination_id": "HANYANG-V141"
     },
     {
       "ref": "b2b-132",
@@ -4513,7 +4513,7 @@
         "https://www.youtube.com/watch?v=23jjSLEOtp8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V114"
+      "destination_id": "HANYANG-V142"
     },
     {
       "ref": "b2b-133",
@@ -4543,7 +4543,7 @@
         "https://www.youtube.com/watch?v=b9liq_rLz98"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V115"
+      "destination_id": "HANYANG-V143"
     },
     {
       "ref": "b2b-134",
@@ -4578,7 +4578,7 @@
         "https://www.youtube.com/watch?v=E2C70TjzmeQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V116"
+      "destination_id": "HANYANG-V144"
     },
     {
       "ref": "b2b-135",
@@ -4613,7 +4613,7 @@
         "https://www.youtube.com/watch?v=9-g0T6NPDXI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V117"
+      "destination_id": "HANYANG-V145"
     },
     {
       "ref": "b2b-136",
@@ -4641,7 +4641,7 @@
         "https://www.youtube.com/watch?v=ApaGnoRJHYk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V118"
+      "destination_id": "HANYANG-V146"
     },
     {
       "ref": "b2b-137",
@@ -4675,7 +4675,7 @@
         "https://www.youtube.com/watch?v=NM-sn0836Ag"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V119"
+      "destination_id": "HANYANG-V147"
     },
     {
       "ref": "b2b-138",
@@ -4709,7 +4709,7 @@
         "https://www.youtube.com/watch?v=G1li-6a6DhM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V120"
+      "destination_id": "HANYANG-V148"
     },
     {
       "ref": "b2b-139",
@@ -4734,7 +4734,7 @@
         "https://www.youtube.com/watch?v=8KuSmnA7zBs"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V121"
+      "destination_id": "HANYANG-V149"
     },
     {
       "ref": "b2b-140",
@@ -4786,7 +4786,7 @@
         "https://www.youtube.com/watch?v=5OnOm0yeovw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V122"
+      "destination_id": "HANYANG-V150"
     },
     {
       "ref": "b2b-142",
@@ -4815,7 +4815,7 @@
         "https://www.youtube.com/watch?v=G6CpGmFqaNM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V123"
+      "destination_id": "HANYANG-V151"
     },
     {
       "ref": "b2b-143",
@@ -4846,14 +4846,14 @@
         "https://www.youtube.com/watch?v=AwUD6kA9i5c"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V124"
+      "destination_id": "HANYANG-V152"
     },
     {
       "ref": "b2b-144",
       "school": "HANYANG",
       "course": "유체역학2",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -4863,14 +4863,14 @@
         "https://www.youtube.com/watch?v=POBB9ihzJgw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V153"
     },
     {
       "ref": "b2b-145",
       "school": "HANYANG",
       "course": "경제통계분석",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-winter",
       "urls": [
@@ -4880,7 +4880,7 @@
         "https://www.youtube.com/watch?v=7WYBHiet8gA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V154"
     },
     {
       "ref": "b2b-146",
@@ -4903,7 +4903,7 @@
         "https://www.youtube.com/watch?v=SoXBUCcbkx8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V125"
+      "destination_id": "HANYANG-V155"
     },
     {
       "ref": "b2b-147",
@@ -4940,7 +4940,7 @@
         "https://www.youtube.com/watch?v=mydjmvVRU-A"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V126"
+      "destination_id": "HANYANG-V156"
     },
     {
       "ref": "b2b-148",
@@ -4975,14 +4975,14 @@
         "https://www.youtube.com/watch?v=9wEO-Ms6kWU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V127"
+      "destination_id": "HANYANG-V157"
     },
     {
       "ref": "b2b-149",
       "school": "HANYANG",
       "course": "유체역학1",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-1",
       "urls": [
@@ -4992,7 +4992,7 @@
         "https://www.youtube.com/watch?v=rlINJRGkPuA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V158"
     },
     {
       "ref": "b2b-150",
@@ -5026,7 +5026,7 @@
         "https://www.youtube.com/watch?v=RgMFqIaNlU8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V128"
+      "destination_id": "HANYANG-V159"
     },
     {
       "ref": "b2b-151",
@@ -5049,8 +5049,8 @@
       "ref": "b2b-152",
       "school": "HANYANG",
       "course": "재무금융시계열 예측",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5060,14 +5060,14 @@
         "https://www.youtube.com/watch?v=qDdUpIvzNbQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V160"
     },
     {
       "ref": "b2b-153",
       "school": "HANYANG",
       "course": "조성화성의 이론 및 기법",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5077,14 +5077,14 @@
         "https://www.youtube.com/watch?v=lrme_4YcC80"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V161"
     },
     {
       "ref": "b2b-154",
       "school": "HANYANG",
       "course": "산업공학 개론",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5094,14 +5094,14 @@
         "https://www.youtube.com/watch?v=QMi7XVtCp3w"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V162"
     },
     {
       "ref": "b2b-155",
       "school": "HANYANG",
       "course": "행정법1",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5111,14 +5111,14 @@
         "https://www.youtube.com/watch?v=1la5GqPAtcE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V163"
     },
     {
       "ref": "b2b-156",
       "school": "HANYANG",
       "course": "국제정치",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5128,14 +5128,14 @@
         "https://www.youtube.com/watch?v=XLi262eumyE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V164"
     },
     {
       "ref": "b2b-157",
       "school": "HANYANG",
       "course": "공공경제 2",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5145,14 +5145,14 @@
         "https://www.youtube.com/watch?v=6FS9dY6Nnko"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V165"
     },
     {
       "ref": "b2b-158",
       "school": "HANYANG",
       "course": "행정학이론2",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5162,14 +5162,14 @@
         "https://www.youtube.com/watch?v=i05Lym7J-c8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V166"
     },
     {
       "ref": "b2b-159",
       "school": "HANYANG",
       "course": "관광경제학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5179,14 +5179,14 @@
         "https://www.youtube.com/watch?v=UntHY6-WAiA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V167"
     },
     {
       "ref": "b2b-160",
       "school": "HANYANG",
       "course": "스포츠산업조직관리",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5196,14 +5196,14 @@
         "https://www.youtube.com/watch?v=o4rKfhilASs"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V168"
     },
     {
       "ref": "b2b-161",
       "school": "HANYANG",
       "course": "현대미술사",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5213,14 +5213,14 @@
         "https://www.youtube.com/watch?v=4eDGvvkfFlA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V169"
     },
     {
       "ref": "b2b-162",
       "school": "HANYANG",
       "course": "상상력과 과학기술",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5230,14 +5230,14 @@
         "https://www.youtube.com/watch?v=tqVZCxo3wEg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V170"
     },
     {
       "ref": "b2b-163",
       "school": "HANYANG",
       "course": "생명과학입문",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5247,14 +5247,14 @@
         "https://www.youtube.com/watch?v=68i_qctGy6U"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V171"
     },
     {
       "ref": "b2b-164",
       "school": "HANYANG",
       "course": "양자물리학2",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5264,14 +5264,14 @@
         "https://www.youtube.com/watch?v=qPhg-SNH_po"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V172"
     },
     {
       "ref": "b2b-165",
       "school": "HANYANG",
       "course": "스포츠소비자행동론",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5281,14 +5281,14 @@
         "https://www.youtube.com/watch?v=kvNucL5rk5Q"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V173"
     },
     {
       "ref": "b2b-166",
       "school": "HANYANG",
       "course": "생활속에서 만나는 생물학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5298,14 +5298,14 @@
         "https://www.youtube.com/watch?v=sO_eEeCM_9g"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V174"
     },
     {
       "ref": "b2b-167",
       "school": "HANYANG",
       "course": "실내디자인 CAD 2",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5315,14 +5315,14 @@
         "https://www.youtube.com/watch?v=pApOWFKzZg4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V175"
     },
     {
       "ref": "b2b-168",
       "school": "HANYANG",
       "course": "중국민간가요와 대중문화",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5332,7 +5332,7 @@
         "https://www.youtube.com/watch?v=xxQeBfewiQc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V176"
     },
     {
       "ref": "b2b-169",
@@ -5357,8 +5357,8 @@
       "ref": "b2b-170",
       "school": "HANYANG",
       "course": "경제학 원리",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5368,14 +5368,14 @@
         "https://www.youtube.com/watch?v=qOBlTrQX5as"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V177"
     },
     {
       "ref": "b2b-171",
       "school": "HANYANG",
       "course": "천체와 우주",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5385,14 +5385,14 @@
         "https://www.youtube.com/watch?v=-XC7bbLElEc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V178"
     },
     {
       "ref": "b2b-172",
       "school": "HANYANG",
       "course": "정책학개론",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5402,14 +5402,14 @@
         "https://www.youtube.com/watch?v=-Me-YS5ZJbU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V179"
     },
     {
       "ref": "b2b-173",
       "school": "HANYANG",
       "course": "구조동역학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5419,14 +5419,14 @@
         "https://www.youtube.com/watch?v=QYDmpxP37TQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V180"
     },
     {
       "ref": "b2b-174",
       "school": "HANYANG",
       "course": "방송론",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5436,14 +5436,14 @@
         "https://www.youtube.com/watch?v=_PvpUBZ0HcE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V181"
     },
     {
       "ref": "b2b-175",
       "school": "HANYANG",
       "course": "암반공학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5453,14 +5453,14 @@
         "https://www.youtube.com/watch?v=EKld8jGoi1A"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V182"
     },
     {
       "ref": "b2b-176",
       "school": "HANYANG",
       "course": "자연환경시스템",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5470,14 +5470,14 @@
         "https://www.youtube.com/watch?v=qqsImrqdgo0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V183"
     },
     {
       "ref": "b2b-177",
       "school": "HANYANG",
       "course": "지속가능한개발을 위한 과학기술",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-2",
       "urls": [
@@ -5487,14 +5487,14 @@
         "https://www.youtube.com/watch?v=U8YNdkcZxSg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V184"
     },
     {
       "ref": "b2b-178",
       "school": "HANYANG",
       "course": "경제원론1",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2013-1",
       "urls": [
@@ -5504,14 +5504,14 @@
         "https://www.youtube.com/watch?v=MsYRSElbFTc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V185"
     },
     {
       "ref": "b2b-179",
       "school": "HANYANG",
       "course": "전자기학(Electromagnetics)",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2012-winter",
       "urls": [
@@ -5521,14 +5521,14 @@
         "https://www.youtube.com/watch?v=sRi_CDOZE5Q"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V186"
     },
     {
       "ref": "b2b-180",
       "school": "HANYANG",
       "course": "거시경제학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2012-winter",
       "urls": [
@@ -5538,7 +5538,7 @@
         "https://www.youtube.com/watch?v=EvMGFwuEqD0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V187"
     },
     {
       "ref": "b2b-181",
@@ -5555,7 +5555,7 @@
         "https://www.youtube.com/watch?v=jpCO7CaL-90"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V129"
+      "destination_id": "HANYANG-V188"
     },
     {
       "ref": "b2b-182",
@@ -5572,14 +5572,14 @@
         "https://www.youtube.com/watch?v=I1hI0nFh0GU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V130"
+      "destination_id": "HANYANG-V189"
     },
     {
       "ref": "b2b-183",
       "school": "HANYANG",
       "course": "세상을 움직이는 커뮤니케이션",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2011-2",
       "urls": [
@@ -5589,14 +5589,14 @@
         "https://www.youtube.com/watch?v=ALBRJsny5Rk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V190"
     },
     {
       "ref": "b2b-184",
       "school": "HANYANG",
       "course": "철근콘크리트공학",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2012-1",
       "urls": [
@@ -5606,14 +5606,14 @@
         "https://www.youtube.com/watch?v=OY8c4eP3htc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V191"
     },
     {
       "ref": "b2b-185",
       "school": "HANYANG",
       "course": "스포츠산업개론",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2012-1",
       "urls": [
@@ -5623,7 +5623,7 @@
         "https://www.youtube.com/watch?v=S7aWlkIUEo4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V192"
     },
     {
       "ref": "b2b-186",
@@ -5640,14 +5640,14 @@
         "https://www.youtube.com/watch?v=oi7iBVoRSzI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V131"
+      "destination_id": "HANYANG-V193"
     },
     {
       "ref": "b2b-187",
       "school": "HANYANG",
       "course": "재미있는 유비쿼터스 시대",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2012-1",
       "urls": [
@@ -5657,14 +5657,14 @@
         "https://www.youtube.com/watch?v=3e0nkM5bxmk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V194"
     },
     {
       "ref": "b2b-188",
       "school": "HANYANG",
       "course": "수리물리학1",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2012-1",
       "urls": [
@@ -5674,14 +5674,14 @@
         "https://www.youtube.com/watch?v=2FbctfGFOg8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V195"
     },
     {
       "ref": "b2b-189",
       "school": "HANYANG",
       "course": "투자론(영어 강의)",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2011-1",
       "urls": [
@@ -5691,14 +5691,14 @@
         "https://www.youtube.com/watch?v=RziIPbNDCBc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V196"
     },
     {
       "ref": "b2b-190",
       "school": "HANYANG",
       "course": "전문학술영어",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2011-2",
       "urls": [
@@ -5708,7 +5708,7 @@
         "https://www.youtube.com/watch?v=ttzAUHgHOKA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V197"
     },
     {
       "ref": "b2b-191",
@@ -5731,7 +5731,7 @@
         "https://www.youtube.com/watch?v=ddopa4SubvQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V132"
+      "destination_id": "HANYANG-V198"
     },
     {
       "ref": "b2b-192",
@@ -5752,14 +5752,14 @@
         "https://www.youtube.com/watch?v=esQSl-1nRmk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V133"
+      "destination_id": "HANYANG-V199"
     },
     {
       "ref": "b2b-193",
       "school": "HANYANG",
       "course": "고급 일반물리학 2",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2011-2",
       "urls": [
@@ -5769,7 +5769,7 @@
         "https://www.youtube.com/watch?v=AUdyEjhsd-M"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V200"
     },
     {
       "ref": "b2b-194",
@@ -5806,7 +5806,7 @@
         "https://www.youtube.com/watch?v=WiLSho5F6NA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V134"
+      "destination_id": "HANYANG-V201"
     },
     {
       "ref": "b2b-195",
@@ -5830,7 +5830,7 @@
         "https://www.youtube.com/watch?v=UJaLsqM1mBw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V135"
+      "destination_id": "HANYANG-V202"
     },
     {
       "ref": "b2b-196",
@@ -5850,7 +5850,7 @@
         "https://www.youtube.com/watch?v=Od-taC-I1kg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V136"
+      "destination_id": "HANYANG-V203"
     },
     {
       "ref": "b2b-197",
@@ -5876,7 +5876,7 @@
         "https://www.youtube.com/watch?v=Jk-IyHusWAM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V137"
+      "destination_id": "HANYANG-V204"
     },
     {
       "ref": "b2b-198",
@@ -5893,14 +5893,14 @@
         "https://www.youtube.com/watch?v=xSu-2NSh0NA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V138"
+      "destination_id": "HANYANG-V205"
     },
     {
       "ref": "b2b-199",
       "school": "HANYANG",
       "course": "고급 일반물리학 1",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2011-1",
       "urls": [
@@ -5910,7 +5910,7 @@
         "https://www.youtube.com/watch?v=S-sSJKSpnFQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "HANYANG-V206"
     },
     {
       "ref": "b2b-200",
@@ -5977,7 +5977,7 @@
         "https://www.youtube.com/watch?v=71Arjo0m7qQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V139"
+      "destination_id": "HANYANG-V207"
     },
     {
       "ref": "b2b-204",
@@ -6314,7 +6314,7 @@
         "https://www.youtube.com/watch?v=bcTiLBKZmJ8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V140"
+      "destination_id": "HANYANG-V208"
     },
     {
       "ref": "b2b-227",
@@ -6638,7 +6638,7 @@
         "https://www.youtube.com/watch?v=2fKSrBAIN38"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V141"
+      "destination_id": "HANYANG-V209"
     },
     {
       "ref": "b2b-249",
@@ -6768,7 +6768,7 @@
         "https://www.youtube.com/watch?v=8NAMwthhn6o"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V142"
+      "destination_id": "HANYANG-V210"
     },
     {
       "ref": "b2b-257",
@@ -6857,7 +6857,7 @@
         "http://hcms.hanyang.ac.kr/em/584a13a16398e"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V143"
+      "destination_id": "HANYANG-V211"
     },
     {
       "ref": "b2b-263",
@@ -7243,7 +7243,7 @@
         "https://www.youtube.com/watch?v=0zq_ZtGbdrI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V144"
+      "destination_id": "HANYANG-V212"
     },
     {
       "ref": "b2b-289",
@@ -7290,7 +7290,7 @@
         "http://hcms.hanyang.ac.kr/em/5aa8c796b39e0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V145"
+      "destination_id": "HANYANG-V213"
     },
     {
       "ref": "b2b-292",
@@ -7382,7 +7382,7 @@
         "https://www.youtube.com/watch?v=Anj18upmcRg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V146"
+      "destination_id": "HANYANG-V214"
     },
     {
       "ref": "b2b-297",
@@ -7407,7 +7407,7 @@
         "https://www.youtube.com/watch?v=mkGEKTkRQXo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V147"
+      "destination_id": "HANYANG-V215"
     },
     {
       "ref": "b2b-298",
@@ -7666,8 +7666,8 @@
       "ref": "b2b-314",
       "school": "KAIST",
       "course": "EE599(B) AX 창업가를 위한 인공지능 기초",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2026-2",
       "urls": [
@@ -7678,7 +7678,7 @@
         "https://ee.kaist.ac.kr/wp-content/uploads/2025/03/2024-%EC%A0%84%EA%B8%B0%EB%B0%8F%EC%A0%84%EC%9E%90%EC%97%B0%EA%B5%AC%EC%8B%A4%EC%86%8C%EA%B0%9C-%EC%B1%85%EC%9E%90.pdf"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "KAIST-V002"
     },
     {
       "ref": "b2b-315",
@@ -7867,7 +7867,7 @@
         "https://sgvr.kaist.ac.kr/~sungeui/cg/"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "KAIST-V002"
+      "destination_id": "KAIST-V003"
     },
     {
       "ref": "b2b-326",
@@ -8021,7 +8021,7 @@
         "http://tera.kaist.ac.kr/youtube-lectures/signal-integrity-lectures"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "KAIST-V003"
+      "destination_id": "KAIST-V004"
     },
     {
       "ref": "b2b-335",
@@ -8039,14 +8039,14 @@
         "http://tera.kaist.ac.kr/resources/ee847-generative-ai-and-engineering-applications"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "KAIST-V004"
+      "destination_id": "KAIST-V005"
     },
     {
       "ref": "b2b-336",
       "school": "POSTECH",
       "course": "일반화학II (General Chemistry II)",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "playback_verified",
       "recording_term": "2023-2",
       "urls": [
@@ -8058,7 +8058,7 @@
         "https://ytchang.postech.ac.kr/postechmember.md"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "POSTECH-V015"
     },
     {
       "ref": "b2c-001",
@@ -8308,8 +8308,8 @@
       "ref": "b2c-013",
       "school": "SOGANG",
       "course": "불교와 그리스도교의 만남 (REL3035)",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "media_reachable",
       "recording_term": "2018-2",
       "urls": [
@@ -8322,7 +8322,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=12277"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "SOGANG-V061"
     },
     {
       "ref": "b2c-014",
@@ -8342,7 +8342,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11787"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V061"
+      "destination_id": "SOGANG-V062"
     },
     {
       "ref": "b2c-015",
@@ -8363,7 +8363,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11297"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V062"
+      "destination_id": "SOGANG-V063"
     },
     {
       "ref": "b2c-016",
@@ -8403,7 +8403,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11056"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V063"
+      "destination_id": "SOGANG-V064"
     },
     {
       "ref": "b2c-018",
@@ -8424,7 +8424,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10267"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V064"
+      "destination_id": "SOGANG-V065"
     },
     {
       "ref": "b2c-019",
@@ -8445,7 +8445,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10091"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V065"
+      "destination_id": "SOGANG-V066"
     },
     {
       "ref": "b2c-020",
@@ -8466,7 +8466,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10136"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V066"
+      "destination_id": "SOGANG-V067"
     },
     {
       "ref": "b2c-021",
@@ -8488,7 +8488,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10156"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V067"
+      "destination_id": "SOGANG-V068"
     },
     {
       "ref": "b2c-022",
@@ -8508,7 +8508,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10144"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V068"
+      "destination_id": "SOGANG-V069"
     },
     {
       "ref": "b2c-023",
@@ -8528,7 +8528,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9931"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V069"
+      "destination_id": "SOGANG-V070"
     },
     {
       "ref": "b2c-024",
@@ -8549,7 +8549,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9843"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V070"
+      "destination_id": "SOGANG-V071"
     },
     {
       "ref": "b2c-025",
@@ -8572,7 +8572,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8430"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V071"
+      "destination_id": "SOGANG-V072"
     },
     {
       "ref": "b2c-026",
@@ -8595,7 +8595,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8711"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V072"
+      "destination_id": "SOGANG-V073"
     },
     {
       "ref": "b2c-027",
@@ -8638,7 +8638,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=7369"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V073"
+      "destination_id": "SOGANG-V074"
     },
     {
       "ref": "b2c-029",
@@ -8662,7 +8662,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6665"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V074"
+      "destination_id": "SOGANG-V075"
     },
     {
       "ref": "b2c-030",
@@ -8685,7 +8685,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6639"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V075"
+      "destination_id": "SOGANG-V076"
     },
     {
       "ref": "b2c-031",
@@ -8708,7 +8708,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6629"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V076"
+      "destination_id": "SOGANG-V077"
     },
     {
       "ref": "b2c-032",
@@ -8727,7 +8727,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6195"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V077"
+      "destination_id": "SOGANG-V078"
     },
     {
       "ref": "b2c-033",
@@ -8751,7 +8751,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5857"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V078"
+      "destination_id": "SOGANG-V079"
     },
     {
       "ref": "b2c-034",
@@ -8775,7 +8775,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5933"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V079"
+      "destination_id": "SOGANG-V080"
     },
     {
       "ref": "b2c-035",
@@ -8796,7 +8796,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3557"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V080"
+      "destination_id": "SOGANG-V081"
     },
     {
       "ref": "b2c-036",
@@ -8816,7 +8816,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3569"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V081"
+      "destination_id": "SOGANG-V082"
     },
     {
       "ref": "b2c-037",
@@ -8836,7 +8836,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4161"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V082"
+      "destination_id": "SOGANG-V083"
     },
     {
       "ref": "b2c-038",
@@ -8855,7 +8855,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2686"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V083"
+      "destination_id": "SOGANG-V084"
     },
     {
       "ref": "b2c-039",
@@ -8875,7 +8875,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2884"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V084"
+      "destination_id": "SOGANG-V085"
     },
     {
       "ref": "b2c-040",
@@ -8895,7 +8895,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2660"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V085"
+      "destination_id": "SOGANG-V086"
     },
     {
       "ref": "b2c-041",
@@ -8914,7 +8914,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2979"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V086"
+      "destination_id": "SOGANG-V087"
     },
     {
       "ref": "b2c-042",
@@ -8933,7 +8933,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1618"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V087"
+      "destination_id": "SOGANG-V088"
     },
     {
       "ref": "b2c-043",
@@ -8952,7 +8952,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4099"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V088"
+      "destination_id": "SOGANG-V089"
     },
     {
       "ref": "b2c-044",
@@ -8972,7 +8972,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=952"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V089"
+      "destination_id": "SOGANG-V090"
     },
     {
       "ref": "b2c-045",
@@ -8991,7 +8991,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=902"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V090"
+      "destination_id": "SOGANG-V091"
     },
     {
       "ref": "b2c-046",
@@ -9008,7 +9008,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=698"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V091"
+      "destination_id": "SOGANG-V092"
     },
     {
       "ref": "b2c-047",
@@ -9028,7 +9028,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=622"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V092"
+      "destination_id": "SOGANG-V093"
     },
     {
       "ref": "b2c-048",
@@ -9047,7 +9047,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=613"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V093"
+      "destination_id": "SOGANG-V094"
     },
     {
       "ref": "b2c-049",
@@ -9067,7 +9067,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14431"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V094"
+      "destination_id": "SOGANG-V095"
     },
     {
       "ref": "b2c-050",
@@ -9088,7 +9088,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13921"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V095"
+      "destination_id": "SOGANG-V096"
     },
     {
       "ref": "b2c-051",
@@ -9108,14 +9108,14 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13061"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V096"
+      "destination_id": "SOGANG-V097"
     },
     {
       "ref": "b2c-052",
       "school": "SOGANG",
       "course": "기본영어 (LCU4103)",
-      "outcome": "held",
-      "reason": "held_identity_ambiguous",
+      "outcome": "admitted_new",
+      "reason": "admitted",
       "evidence_level": "media_reachable",
       "recording_term": "2018-2",
       "urls": [
@@ -9128,7 +9128,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11742"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": null
+      "destination_id": "SOGANG-V098"
     },
     {
       "ref": "b2c-053",
@@ -9148,7 +9148,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10917"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V097"
+      "destination_id": "SOGANG-V099"
     },
     {
       "ref": "b2c-054",
@@ -9171,7 +9171,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9770"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V098"
+      "destination_id": "SOGANG-V100"
     },
     {
       "ref": "b2c-055",
@@ -9194,7 +9194,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5888"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V099"
+      "destination_id": "SOGANG-V101"
     },
     {
       "ref": "b2c-056",
@@ -9217,7 +9217,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4917"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V100"
+      "destination_id": "SOGANG-V102"
     },
     {
       "ref": "b2c-057",
@@ -9240,7 +9240,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5107"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V101"
+      "destination_id": "SOGANG-V103"
     },
     {
       "ref": "b2c-058",
@@ -9263,7 +9263,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4927"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V102"
+      "destination_id": "SOGANG-V104"
     },
     {
       "ref": "b2c-059",
@@ -9284,7 +9284,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3579"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V103"
+      "destination_id": "SOGANG-V105"
     },
     {
       "ref": "b2c-060",
@@ -9304,7 +9304,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3565"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V104"
+      "destination_id": "SOGANG-V106"
     },
     {
       "ref": "b2c-061",
@@ -9323,7 +9323,7 @@
         "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1636"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "SOGANG-V105"
+      "destination_id": "SOGANG-V107"
     },
     {
       "ref": "b2c-062",

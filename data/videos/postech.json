@@ -956,5 +956,75 @@
       "2012-2",
       "조준호"
     ]
+  },
+  {
+    "id": "POSTECH-V015",
+    "school": "POSTECH",
+    "department": "화학과 (Department of Chemistry) (inferred)",
+    "course": "일반화학II (General Chemistry II)",
+    "instructor": null,
+    "year": 2023,
+    "semester": 2,
+    "term": "2023-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLC9vUC6ZR-1kLYvePSX5dopIE1BseP34-",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLC9vUC6ZR-1kLYvePSX5dopIE1BseP34-",
+    "episodes": [
+      {
+        "label": "2023 2학기 일반화학II Week1-1",
+        "url": "https://www.youtube.com/watch?v=LYpzG9ZqBLQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-336"
+      },
+      {
+        "label": "2023 2학기 일반화학II Week2-1",
+        "url": "https://www.youtube.com/watch?v=Oc39B-O3dgI",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-336"
+      },
+      {
+        "label": "2023 2학기 일반화학II Week2-2",
+        "url": "https://www.youtube.com/watch?v=bkoVxl6T6po",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-336"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLC9vUC6ZR-1kLYvePSX5dopIE1BseP34-",
+      "https://www.youtube.com/watch?v=LYpzG9ZqBLQ",
+      "https://www.youtube.com/watch?v=Oc39B-O3dgI",
+      "https://www.youtube.com/watch?v=bkoVxl6T6po"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2b-336",
+    "offering_key": [
+      "POSTECH",
+      "일반화학iigeneralchemistryii",
+      "2023-2",
+      "PLC9vUC6ZR-1kLYvePSX5dopIE1BseP34-"
+    ]
   }
 ]

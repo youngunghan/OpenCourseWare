@@ -1,5 +1,6 @@
 """Acceptance, evidence replay, and generated catalog controls."""
 
+from collections import defaultdict
 from copy import deepcopy
 import json
 from pathlib import Path
@@ -303,7 +304,7 @@ class VideoCatalogTests(unittest.TestCase):
             "b2b-304": "held_school_sample_gate",
             "b2b-315": "excluded_crosscheck_reject",
             "b2c-003": "held_crosscheck_unknown",
-            "b2c-013": "held_identity_ambiguous",
+            "b2c-016": "held_identity_ambiguous",
             "b2c-027": "excluded_not_regular_course",
         }.items():
             with self.subTest(ref=ref):
@@ -323,6 +324,115 @@ class VideoCatalogTests(unittest.TestCase):
         for ref in ("b2b-262", "b2b-291", "b2c-025", "b2c-043"):
             self.assertEqual(published[ref]["host"], "university_host")
             self.assertTrue(all(link["evidence_level"] == "media_reachable" for link in published[ref]["episodes"]))
+
+    def test_e8_admits_null_instructor_and_renders_both_views(self):
+        ref, no_playlist = "b2b-039", "b2c-025"
+        _, candidates, evidence, failures = ingest.load_batch2(INBOX_B2)
+        cards = {ref: candidates[ref], no_playlist: candidates[no_playlist] | {"instructor": None}}
+        videos = defaultdict(list)
+        rows = ingest.admit_batch2({}, videos, cards, evidence, failures, ingest.release_registry(ROOT))
+        self.assertEqual([row["outcome"] for row in rows], ["admitted_new", "admitted_new"])
+        [playlist_record], [page_record] = videos["HANYANG"], videos["SOGANG"]
+        self.assertIsNone(page_record["playlist_url"])
+        playlist_id = ingest.youtube_identity(playlist_record["playlist_url"])[1]
+        for record, locator in ((playlist_record, playlist_id), (page_record, page_record["course_url"])):
+            with self.subTest(ref=record["source_ref"]):
+                self.assertIsNone(record["instructor"])
+                self.assertEqual(record["offering_key"], [record["school"], ingest.title_key(record["course"]),
+                                                         record["term"], locator])
+        views = build.generate([], [playlist_record, page_record])
+        self.assertEqual(views["catalog/videos.md"].count("강의자 미상"), 2)
+        for school in ("hanyang", "sogang"):
+            self.assertEqual(views[f"catalog/videos/{school}.md"].count("강의자 미상"), 1)
+
+    def test_e8_holds_same_school_course_and_term(self):
+        ref, other = "b2b-039", "b2b-168"
+        _, candidates, evidence, failures = ingest.load_batch2(INBOX_B2)
+        raw = candidates[ref]
+        another = candidates[other] | {"course": raw["course"] + "!", "instructor": "강의자"}
+        another["term"] = raw["term"]
+        evidence.checks[other] = evidence.checks.get(other, {}) | {
+            "verdict": "accept", "school_ok": True, "regular_course_ok": True, "access_ok": True,
+            "term": raw["term"], "evidence_urls": [],
+        }
+        current, _ = ingest.candidate_record(other, another, evidence, failures, {})
+        item = material("HANYANG-H001", status="held") | {
+            "school": "HANYANG", "course": another["course"], "year": current["year"],
+            "semester": current["semester"], "provider": "강의자",
+        }
+        item["lecture_video"]["recording_term"] = "unknown"
+        registry = ingest.release_registry(ROOT)
+        for source, items, released, batch2 in (
+            ("existing item", {item["id"]: item}, [], {}),
+            ("released video", {}, [{"id": "HANYANG-V001", **current}], {}),
+            ("later named candidate", {}, [], {other: another}),
+        ):
+            with self.subTest(source=source):
+                videos = defaultdict(list, HANYANG=released)
+                rows = ingest.admit_batch2(items, videos, {ref: raw, **batch2}, evidence, failures, registry)
+                self.assertEqual(rows[0]["reason"], "held_identity_ambiguous")
+                self.assertIsNone(rows[0]["destination_id"])
+                if batch2:
+                    self.assertEqual(rows[1]["outcome"], "admitted_new")
+
+        evidence.checks[other]["term"] = candidates[other]["term"]
+        videos = defaultdict(list)
+        rows = ingest.admit_batch2({}, videos, {ref: raw, other: another}, evidence, failures, registry)
+        self.assertEqual([row["outcome"] for row in rows], ["admitted_new", "admitted_new"])
+
+    def test_e8_holds_shared_video_or_playlist(self):
+        ref, other = "b2b-039", "b2b-168"
+        _, candidates, evidence, failures = ingest.load_batch2(INBOX_B2)
+        record, _ = ingest.candidate_record(ref, candidates[ref], evidence, failures, {})
+        released, _ = ingest.candidate_record(other, candidates[other] | {"instructor": "강의자"},
+                                              evidence, failures, {})
+        registry = ingest.release_registry(ROOT)
+        for overlap in ({"episodes": record["episodes"][:1]}, {"playlist_url": record["playlist_url"]}):
+            with self.subTest(overlap=tuple(overlap)):
+                existing = released | overlap | {"id": "HANYANG-V001"}
+                videos = defaultdict(list, HANYANG=[existing])
+                [row] = ingest.admit_batch2({}, videos, {ref: candidates[ref]}, evidence, failures, registry)
+                self.assertEqual(row["reason"], "held_identity_ambiguous")
+                self.assertIsNone(row["destination_id"])
+
+        page_ref = "b2c-025"
+        raw = candidates[page_ref] | {"instructor": None}
+        page_record, _ = ingest.candidate_record(page_ref, raw, evidence, failures, {})
+        self.assertNotIn(page_record["course_url"], {link["url"] for link in page_record["episodes"]})
+        existing = released | {"id": "HANYANG-V001", "course_url": page_record["course_url"]}
+        videos = defaultdict(list, HANYANG=[existing])
+        [row] = ingest.admit_batch2({}, videos, {page_ref: raw}, evidence, failures, registry)
+        self.assertEqual(row["outcome"], "admitted_new")
+
+    def test_e8_leaves_batch1_missing_instructor_held(self):
+        ref = "a-118"
+        _, candidates, _, evidence, failures = ingest.load_inputs(INBOX, ROOT, ingest.BASE)
+        named, _ = ingest.candidate_record(ref, candidates[ref], evidence, failures, {})
+        self.assertIsNotNone(named)
+        missing, row = ingest.candidate_record(ref, candidates[ref] | {"instructor": None},
+                                               evidence, failures, {})
+        self.assertIsNone(missing)
+        self.assertEqual((row["outcome"], row["reason"]), ("held", "held_identity_ambiguous"))
+
+    def test_r2i_applies_found_instructors_departments_and_notes(self):
+        outputs = ingest.ingest(INBOX, inbox_b2=INBOX_B2)
+        published = {row["source_ref"]: row for path, payload in outputs.items()
+                     if path.startswith("data/videos/") for row in json.loads(payload)}
+        _, candidates, _, _ = ingest.load_batch2(INBOX_B2)
+        research = json.loads((INBOX_B2 / "instructor-fill.json").read_bytes())["records"]
+        found = [row for row in research if row["status"] == "found"]
+        self.assertEqual(len(found), 11)
+        for fill in found:
+            ref = fill["ref"]
+            with self.subTest(ref=ref):
+                self.assertEqual(published[ref]["instructor"], fill["instructor"])
+                self.assertEqual(published[ref]["department"], fill["department"] or candidates[ref]["department"])
+        for ref, note in {"b2b-039": "(삭제예정)", "b2b-168": "권리자가 비공개를 요청",
+                          "b2b-183": "비지니스 커뮤니케이션", "b2b-199": "‘고급 일반물리학’"}.items():
+            with self.subTest(ref=ref):
+                self.assertIn(note, published[ref]["notes"])
+                self.assertIn(note, build.primary_entry(published[ref]))
+        self.assertEqual(published["b2b-199"]["course"], candidates["b2b-199"]["course"])
 
     def test_playback_observations_are_scoped_and_conflicts_fail(self):
         video = "P" * 11

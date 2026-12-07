@@ -59,6 +59,50 @@
   {
     "id": "KAIST-V002",
     "school": "KAIST",
+    "department": "전기및전자공학부 (School of Electrical Engineering)",
+    "course": "EE599(B) AX 창업가를 위한 인공지능 기초",
+    "instructor": null,
+    "year": 2026,
+    "semester": 2,
+    "term": "2026-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLF03AQdaoAnQ",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLF03AQdaoAnQ",
+    "episodes": [
+      {
+        "label": "KAIST 2026F EE599 2026.09.30.",
+        "url": "https://www.youtube.com/watch?v=i13GS3kdZeI",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-314"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLF03AQdaoAnQ",
+      "https://www.youtube.com/watch?v=i13GS3kdZeI"
+    ],
+    "notes": "공개 회차는 18개입니다. 재생목록에서 숨겨진 4개는 제외했습니다.",
+    "reason": "admitted",
+    "source_ref": "b2b-314",
+    "offering_key": [
+      "KAIST",
+      "ee599bax창업가를위한인공지능기초",
+      "2026-2",
+      "PLF03AQdaoAnQ"
+    ]
+  },
+  {
+    "id": "KAIST-V003",
+    "school": "KAIST",
     "department": "전산학부 (School of Computing)",
     "course": "CS380 Introduction to Computer Graphics",
     "instructor": "Sung-eui Yoon (윤성의)",
@@ -101,7 +145,7 @@
     ]
   },
   {
-    "id": "KAIST-V003",
+    "id": "KAIST-V004",
     "school": "KAIST",
     "department": "전기및전자공학부 (School of Electrical Engineering)",
     "course": "Signal Integrity (class lectures)",
@@ -170,7 +214,7 @@
     ]
   },
   {
-    "id": "KAIST-V004",
+    "id": "KAIST-V005",
     "school": "KAIST",
     "department": "전기및전자공학부 (School of Electrical Engineering)",
     "course": "EE847 생성형 인공지능 및 엔지니어링 응용 (Generative AI and Engineering Applications; Chat GPT-X and Generative Models for EM Systems Design)",

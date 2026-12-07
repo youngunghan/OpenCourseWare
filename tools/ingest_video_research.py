@@ -33,7 +33,7 @@ REMOVALS = "reference/video-removals.json"
 RELEASE_CHANGES = "reference/video-release-changes.json"
 NOTICE_URL = "https://www.kocw.net/home/notice/noticeView.do?nt=1&noticeId=15032"
 MANIFEST = "67741d2aa03791adbdd248a00d42e5674b5cd1699bc39aabb4333e48b0e539d3"
-MANIFEST_B2 = "d82c40814c027ddb7b722a9e54824dd3d24c4e78ae9fa15ea98dc5c72cda8248"
+MANIFEST_B2 = "cbcdf981c5ea9544772827f152f1e14a29d0ce91e3f3c5d2d8e5ee531e664a1f"
 INPUTS = {
     *(f"L0-plan-v{revision}.md" for revision in range(2, 10)),
     *(f"videos-{group}.json" for group in "abc"),
@@ -42,10 +42,11 @@ INPUTS = {
     "redraw.json", "ref-survey.md",
 }
 INPUTS_B2 = {
-    *(f"B2-L0-plan-v{revision}.md" for revision in range(1, 8)),
+    *(f"B2-L0-plan-v{revision}.md" for revision in range(1, 9)),
     *(f"videos-{group}.{extension}" for group in "abc" for extension in ("json", "md")),
     "BRIEF-common.md", "BRIEF-r2r.md", "BRIEF-r2x.md", "canon-rules-b2.md",
     "chains.json", "crosscheck-1.json", "crosscheck-2.json", "host-check.json",
+    "instructor-fill.json", "instructor-todo.json",
     "kocw-resolve-1.json", "kocw-resolve-2.json", "linkcheck-calibration.json",
     "playback.json", "sample.json",
 }
@@ -169,6 +170,10 @@ B2_NOTES = {
                "회차 표시는 실제 영상 제목을 따릅니다.",
     "b2a-030": "중복을 제외한 21개 녹화입니다. 공개 목록은 3주차부터 시작합니다.",
     "b2a-032": "KOCW에 표시된 학기는 게시 시점입니다. 녹화 학기는 회차 제목을 따릅니다.",
+    "b2b-039": "재생목록 제목에 ‘(삭제예정)’ 표시가 있습니다.",
+    "b2b-168": "권리자가 비공개를 요청한 이력이 있으며 현재 공개 상태입니다.",
+    "b2b-183": "옴니버스 과목의 비지니스 커뮤니케이션 분담 강의자입니다.",
+    "b2b-199": "강의 소개에는 ‘고급 일반물리학’으로 표기됩니다.",
     "b2b-305": "2020년 가을 당시 과목 코드는 CS492C입니다. 다른 과목의 설정 안내 영상은 제외했습니다.",
     "b2b-314": "공개 회차는 18개입니다. 재생목록에서 숨겨진 4개는 제외했습니다.",
     "b2b-325": "재생목록에서 반복된 회차를 제외하면 서로 다른 영상은 15개입니다.",
@@ -360,6 +365,10 @@ def base_term(item):
 
 def title_key(value):
     return "".join(character for character in value.casefold() if character.isalnum())
+
+
+def course_term_key(school, course, term):
+    return school, title_key(course), term
 
 
 def offering_key(school, course, term, instructor):
@@ -562,6 +571,7 @@ class Evidence:
     watch: dict
     batch: int = 1
     scoped_playback: dict | None = None
+    instructor_fills: dict | None = None
 
     def live(self, url):
         chain = self.chains.get(url)
@@ -723,7 +733,10 @@ def load_batch2(inbox):
             or hosts.keys() - candidates.keys()):
         raise ValueError("Batch 2 media evidence references the wrong inventory")
     failures = verify_batch2_sample(bundle["sample.json"], candidates, checks, resolutions)
-    return digest, candidates, Evidence(checks, resolutions, {}, hosts, chains, {}, 2, playback), failures
+    fills = unique_observations(bundle["instructor-fill.json"]["records"], lambda row: row["ref"])
+    if fills.keys() != set(bundle["instructor-todo.json"]) or fills.keys() - candidates.keys():
+        raise ValueError("Batch 2 instructor evidence references the wrong inventory")
+    return digest, candidates, Evidence(checks, resolutions, {}, hosts, chains, {}, 2, playback, fills), failures
 
 
 def record_link(url, label, term, level, ref, relation="own_course", date=DATE, format_note=None):
@@ -818,6 +831,10 @@ def batch2_urls(ref, raw, resolution, check):
 def candidate_record(ref, raw, evidence, failures, items):
     if evidence.batch == 2:
         raw = batch2_card(ref, raw)
+        fill = (evidence.instructor_fills or {}).get(ref, {})
+        if fill.get("status") == "found":
+            raw["instructor"] = public_text(fill["instructor"], "instructor")
+            raw["department"] = fill["department"] or raw["department"]
     school, course = raw["school"], raw["course"]
     check = evidence.checks.get(ref, {})
     resolution = evidence.resolutions.get(ref, {})
@@ -861,19 +878,21 @@ def candidate_record(ref, raw, evidence, failures, items):
             reason = "held_playback_unconfirmed" if host == "youtube" else "held_host_unverified"
 
     instructor = raw["instructor"]
+    unknown_instructor = evidence.batch == 2 and instructor is None
     key = offering_key(school, course, term, instructor)
     identity = check.get("identity", "")
     matched = [item for item in items.values() if item["school"] == school
                and offering_key(school, item["course"], base_term(item),
                                 existing_instructor(item))[1] == key[1]]
     related = sorted({*raw["match"]["ids"], *(item["id"] for item in matched)})
-    exact = [item["id"] for item in matched if offering_key(
+    exact = [item["id"] for item in matched if not unknown_instructor and offering_key(
         school, item["course"], base_term(item), existing_instructor(item)
     ) == key and (term != "unknown" or identity == item["id"])]
     if reason is None:
-        if (not key[1] or not key[3] or len(exact) > 1
-                or (raw["match"]["state"] != "new" and not exact
-                    and not re.match(r"^new(?: |$)", identity))
+        uncertain_match = (not unknown_instructor and key[3] and raw["match"]["state"] != "new"
+                           and not exact and not re.match(r"^new(?: |$)", identity))
+        if (not key[1] or len(exact) > 1
+                or (not unknown_instructor and not key[3]) or uncertain_match
                 or (not exact and "-" not in term)):
             reason = "held_identity_ambiguous"
     if reason:
@@ -891,6 +910,9 @@ def candidate_record(ref, raw, evidence, failures, items):
     if host == "youtube":
         course_url = next((url for url in urls if evidence.youtube_listing(ref, url)), course_url)
     course_url = course_url or links[0]["url"]
+    if unknown_instructor:
+        key = [*course_term_key(school, public_text(course, "course"), term),
+               youtube_identity(playlist)[1] if playlist else course_url]
     year, semester = term.split("-", 1) if "-" in term else (None, None)
     notes = {
         "a-117": "2020년 고려대 녹화 표본. 이후 실습 영상은 제외했습니다.",
@@ -1144,27 +1166,48 @@ def attachment_disposition(before, record, ref):
     }
 
 
+def published_media_urls(record):
+    return {link["url"] for link in record["episodes"]} | {
+        url for url in (record["course_url"], record["playlist_url"]) if url and youtube_identity(url)
+    }
+
+
 def admit_batch2(items, videos, candidates, evidence, failures, registry):
-    export, pending = [], {}
+    export, eligible, pending = [], [], {}
     current = [row for group in videos.values() for row in group]
     keys = {tuple(row["offering_key"]) for row in current}
-    occupied = {link["url"] for row in current for link in row["episodes"]}
-    occupied.update(url for row in current for url in (row["course_url"], row["playlist_url"]) if url)
+    course_terms = {course_term_key(row["school"], row["course"], row["term"]) for row in current}
+    occupied_media = {url for row in current for url in published_media_urls(row)}
     for item in items.values():
         video = item["lecture_video"]
+        term = video["recording_term"]
+        if term in {"unknown", "mixed"}:
+            term = base_term(item)
+        course_terms.add(course_term_key(item["school"], item["course"], term))
         if video["status"] == "public_video":
             keys.add(tuple(video["offering_key"]))
-        occupied.update(link["url"] for link in video["links"])
+        occupied_media.update(link["url"] for link in video["links"])
+    occupied = occupied_media | {row["course_url"] for row in current if row["course_url"]}
 
     for ref, raw in sorted(candidates.items()):
         record, row = candidate_record(ref, raw, evidence, failures, items)
         export.append(row)
-        if record is None:
-            continue
+        if record is not None:
+            eligible.append((record, row))
+
+    # Resolve named offerings first so E8 cannot shadow a named admit that sorts later.
+    for record, row in sorted(eligible, key=lambda pair: pair[0]["instructor"] is None):
+        ref = row["ref"]
         key = tuple(record["offering_key"])
+        course_term = course_term_key(record["school"], record["course"], record["term"])
         target = row["destination_id"]
         urls = set(record["evidence"])
-        if key in keys or occupied & urls:
+        media_urls = published_media_urls(record)
+        if record["instructor"] is None:
+            collision = course_term in course_terms or bool(occupied_media & media_urls)
+        else:
+            collision = bool(occupied & urls)
+        if key in keys or collision:
             row.update(outcome="held", reason="held_identity_ambiguous", destination_id=None)
             continue
         if target:
@@ -1174,10 +1217,12 @@ def admit_batch2(items, videos, candidates, evidence, failures, registry):
         else:
             pending[ref] = (record, row)
         keys.add(key)
+        course_terms.add(course_term)
+        occupied_media.update(media_urls)
         occupied.update(urls)
 
     ids = allocate_batch2_ids({ref: record["school"] for ref, (record, _) in pending.items()}, registry)
-    for ref, (record, row) in pending.items():
+    for ref, (record, row) in sorted(pending.items()):
         identifier = ids[ref]
         row["destination_id"] = identifier
         videos[record["school"]].append({"id": identifier, **record})
@@ -1195,16 +1240,21 @@ B2_REASON_LABELS = {
     "excluded_login_or_hidden": "공개 접근 불가",
     "held_playback_unconfirmed": "로그인 없이 재생 미확인",
     "held_host_unverified": "게시 가능한 영상 호스트 미확인",
-    "held_identity_ambiguous": "녹화 학기·개설 건·강의자 근거 부족 또는 중복 가능성",
+    "held_identity_ambiguous": "녹화 학기·개설 건 근거 부족 또는 중복 가능성",
     "held_crosscheck_unknown": "독립 검토 근거 부족",
     "held_school_sample_gate": "학교별 표본에서 오류 기준 초과",
     "held_signed_url": "만료되지 않는 시청 링크 미확인",
 }
 
 
-def batch2_summary(digest, rows):
+def batch2_summary(digest, rows, videos, fills):
     outcomes = Counter(row["outcome"] for row in rows)
     reasons = Counter(row["reason"] for row in rows)
+    admitted = {row["ref"] for row in rows if row["outcome"] in {"admitted_new", "attached_existing"}}
+    e8 = Counter(row["school"] for group in videos.values() for row in group
+                 if row["source_ref"] in admitted and row["instructor"] is None)
+    e8_schools = " · ".join(f"{SCHOOLS[school]} {e8[school]}건" for school in SCHOOLS if e8[school])
+    found = {ref: row for ref, row in fills.items() if row["status"] == "found"}
     totals = {"admitted_new": "신규 공개 강의 영상 과목", "attached_existing": "기존 자료 항목에 영상 연결",
               "held": "보류", "excluded": "제외"}
     return "\n".join([
@@ -1229,6 +1279,14 @@ def batch2_summary(digest, rows):
         "KAIST 표본 8건 중 2건이 불수용으로 판정되어 오류율 25%가 기준 15%를 넘었습니다. "
         "KAIST의 미검토 후보 24건은 보류했습니다. KOCW와 다른 호스트가 섞인 후보도 보류했습니다. "
         "1차 보류 후보 24건은 이번에 재검토하지 않아 보류 상태를 유지합니다.", "",
+        "## 강의자 확인", "",
+        f"사용자 결정 E8에 따라 강의자 근거 없이 나머지 수용 기준을 충족한 {e8.total()}건"
+        f"({e8_schools})을 ‘강의자 미상’으로 공개했습니다. 같은 대학·과목·녹화 학기의 기록 또는 "
+        "같은 영상·재생목록이 있으면 보류했습니다.", "",
+        f"추가 조사 R2i에서 {len(fills)}건 중 {len(found)}건의 강의자를 확인했고 "
+        f"{len(fills) - len(found)}건은 확인하지 못했습니다. 강의자를 확인한 후보 가운데 "
+        f"{len(admitted & found.keys())}건을 공개했으며, "
+        f"학과 근거가 있는 {sum(bool(row['department']) for row in found.values())}건은 학과도 반영했습니다.", "",
         "## 확인 범위", "",
         "- YouTube는 로그인 없이 짧게 재생한 회차만 게시했습니다. 검사 중 YouTube의 요청 제한으로 "
         "일부 회차는 재생을 확인하지 못했습니다. 영상 전체의 재생과 다른 지역에서의 재생은 확인 범위 밖입니다.",
@@ -1258,7 +1316,8 @@ def replay_batches(root, base, first, second):
     outputs.update({f"data/videos/{school.lower()}.json": json_text(records)
                     for school, records in videos.items() if records})
     outputs.update({EXPORT: json_text(historical), EXPORT_B2: json_text(current),
-                    SUMMARY_B2: batch2_summary(digest, rows), REGISTRY: json_text(registry),
+                    SUMMARY_B2: batch2_summary(digest, rows, videos, evidence.instructor_fills),
+                    REGISTRY: json_text(registry),
                     RELEASE_CHANGES: json_text(changes)})
     return outputs
 

@@ -147,7 +147,7 @@ def primary_entry(row):
     if row.get("campus"):
         school += f'({row["campus"]})'
     heads = [
-        school, escape(row["course"]), escape(row.get("instructor") or "강의자 미확인"),
+        school, escape(row["course"]), escape(row.get("instructor") or "강의자 미상"),
         print_term(term), " / ".join(dict.fromkeys(HOSTS[link["host"]] for link in verified)),
         " / ".join(dict.fromkeys(ICONS[link["evidence_level"]] for link in verified)),
         " / ".join(dict.fromkeys(ACCESS[link["access"]] for link in verified)),
