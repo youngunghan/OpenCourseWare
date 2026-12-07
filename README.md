@@ -46,7 +46,7 @@
 
 실제 학기를 기준으로 최신순입니다. **279개 진입점**을 정리했으며, 공개 접근 확인 기준일은 **2026-12-06**입니다.
 
-| 학교 | 강의·과제 함께 | 강의만 | 과제만 | 혼합 | 안내·미확인 | 합계 |
+| 학교 | 강의자료·과제 함께 | 강의자료만 | 과제만 | 혼합 | 안내·미확인 | 합계 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [서울대](catalog/study/snu.md) | 24 | 51 | 42 | 3 | 4 | 124 |
 | [KAIST](catalog/study/kaist.md) | 23 | 20 | 8 | 3 | 2 | 56 |
@@ -66,7 +66,7 @@
 - [세종대 조사 근거와 원본 범위](reference/sejong-research-2026-12-06.md)
 - [5개 대학 확장 근거](reference/expansion-2026-12-06.md)
 - [원본 무결성과 추가 출처 재검토](reference/recheck-2026-11-06.md)
-- 종류별 [강의·과제 함께](catalog/both.md) · [강의만](catalog/lectures.md) · [과제만](catalog/assignments.md) · [여러 학기 혼합](catalog/mixed.md) · [안내·미확인](catalog/unconfirmed.md)
+- 종류별 [강의자료·과제 함께](catalog/both.md) · [강의자료만](catalog/lectures.md) · [과제만](catalog/assignments.md) · [여러 학기 혼합](catalog/mixed.md) · [안내·미확인](catalog/unconfirmed.md)
 - 순서·분야별 [전체 최신순](catalog/latest.md) · [학교·학과별](catalog/departments.md)
 - JSON 정본 [SNU](data/snu.json) · [KAIST](data/kaist.json) · [POSTECH](data/postech.json) · [YONSEI](data/yonsei.json) · [KOREA](data/korea.json) · [SOGANG](data/sogang.json) · [SKKU](data/skku.json) · [HANYANG](data/hanyang.json) · [SEJONG](data/sejong.json)
 - 조사 기록 [서울대](reference/snu-provenance.md) · [KAIST](reference/kaist-research.md) · [POSTECH](reference/postech-research.md) · [기존 두 학교 재검토](reference/recheck-2026-11-04.md)
@@ -89,7 +89,9 @@ Software Foundations는 세 서울대 수업이 연결한 **2026-08 현재 교�
 
 ## 분류를 읽는 방법
 
-**“강의·과제 함께”는 양쪽 일부가 확인됐다는 뜻입니다. 한 학기 전체 완비를 뜻하지 않으며 전체 학기 완비 검증은 현재 0개입니다.** 실제 문제, 코드 뼈대, 학생 구현·보고서, 과제 해설, 프로젝트 수행 지침을 상세 항목에서 구분합니다. 교수의 공식 자료와 학생 보관본도 따로 표시합니다. 학생 답안을 공식 정답으로 취급하지 않습니다.
+**“강의자료·과제 함께”는 슬라이드·노트 같은 강의자료와 과제 자료가 각각 일부 확인됐다는 뜻입니다. 공개 강의 영상의 확인 여부는 별도로 표시합니다. 한 학기 전체 완비를 뜻하지 않으며 전체 학기 완비 검증은 현재 0개입니다.** 실제 문제, 코드 뼈대, 학생 구현·보고서, 과제 해설, 프로젝트 수행 지침을 상세 항목에서 구분합니다. 교수의 공식 자료와 학생 보관본도 따로 표시합니다. 학생 답안을 공식 정답으로 취급하지 않습니다.
+
+데이터의 `classification_label`에는 기존 값 `강의·과제 함께`를 유지하며, 목록에는 “강의자료·과제 함께”로 표시합니다.
 
 POSTECH의 함께 3개는 데이터공학 2026 가을·2025 가을, Programming for AX 2026 봄의 공개 슬라이드와 팀 프로젝트 지침입니다. 학생 과제 보관본 18개와 비학점 AI 스터디 혼합 보관본 1개도 출처·한계를 표시했습니다. 자료구조의 이전 학기 슬라이드를 현재 2026년 수업 자료로 오표기하지 않았고, PLMS에만 연결된 숙제를 공개 과제로 세지 않았습니다.
 

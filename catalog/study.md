@@ -22,7 +22,7 @@
 | [한양대](study/hanyang.md) | 4 | 0 | [접근 확인](access/hanyang.md) |
 | [세종대](study/sejong.md) | 25 | 9 | [접근 확인](access/sejong.md) |
 
-[강의와 과제가 함께 있는 항목](both.md) · [강의만 있는 항목](lectures.md) · [과제만 있는 항목](assignments.md) · [학교·학과별](departments.md) · [전체 최신순](latest.md)
+[강의자료와 과제가 함께 있는 항목](both.md) · [강의자료만 있는 항목](lectures.md) · [과제만 있는 항목](assignments.md) · [학교·학과별](departments.md) · [전체 최신순](latest.md)
 
 ## 분야별로 시작하기
 

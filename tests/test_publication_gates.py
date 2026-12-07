@@ -482,6 +482,46 @@ class PublicationCliTests(unittest.TestCase):
         self.append_line(".gitattributes", "# 테스트")
         self.assert_gate_failure(self.publication(), "A8")
 
+    def test_cli_g14_requires_complete_relabel(self):
+        result = self.publication()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        path = self.root / "catalog/study.md"
+        clean = path.read_bytes()
+        missing = clean.replace("[강의자료만 있는 항목]".encode(), "[강의만 있는 항목]".encode(), 1)
+        self.assertNotEqual(missing, clean)
+        self.addCleanup(path.write_bytes, clean)
+        path.write_bytes(missing)
+        self.assert_gate_failure(self.publication(), "G14: worktree differs")
+
+    def test_cli_g14_rejects_uncommitted_extra_word_in_both_modes(self):
+        clean_head = gate.git(self.root, "rev-parse", "HEAD").decode().strip()
+        self.addCleanup(gate.git, self.root, "update-ref", "HEAD", clean_head)
+        temp_commit(self.root, "Publication relabel snapshot", parent=ingest.RELEASE)
+        modes = ((), ("--release", ingest.RELEASE))
+
+        for mode in modes:
+            result = self.command("check_publication", "--base", ingest.BASE, *mode)
+            self.assertEqual(result.returncode, 0, result.stderr)
+
+        path = self.root / "catalog/both.md"
+        clean = path.read_bytes()
+        modified = clean.replace("자료 분류입니다.".encode(), "자료 분류 기준입니다.".encode(), 1)
+        self.assertNotEqual(modified, clean)
+        self.addCleanup(path.write_bytes, clean)
+        path.write_bytes(modified)
+        for mode in modes:
+            with self.subTest(mode=mode):
+                result = self.command("check_publication", "--base", ingest.BASE, *mode)
+                self.assert_gate_failure(result, "G14: worktree differs")
+
+    def test_cli_a8_rejects_unlisted_catalog_edit(self):
+        self.append_line("catalog/assignments.md", "검증용 문장")
+        self.assert_gate_failure(self.publication(), "A8")
+
+    def test_cli_g14_rejects_legacy_label_outside_allowlist(self):
+        self.append_line("CONTRIBUTING.md", gate.LEGACY_BOTH_LABEL)
+        self.assert_gate_failure(self.publication(), "G14: legacy label outside the allowlist")
+
     def test_cli_g11_rejects_episode_without_playback_evidence(self):
         _, _, _, evidence, _ = ingest.load_inputs(INBOX, self.root, ingest.BASE)
         # Give G8 a complete chain so this control reaches G11.

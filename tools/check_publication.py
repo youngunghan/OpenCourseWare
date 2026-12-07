@@ -16,8 +16,8 @@ from urllib.parse import unquote, urlsplit
 
 sys.dont_write_bytecode = True
 
-from build_video_catalog import (README_MARKER, STATUSES, check_views, generate, load_catalog,
-                                 readme_counts)
+from build_video_catalog import (BOTH_DISPLAY_LABEL, LEGACY_BOTH_LABEL, README_MARKER, STATUSES,
+                                 check_views, generate, load_catalog, readme_counts)
 from ingest_video_research import (BASE, EXPORT, EXPORT_B2, EXPORT_KEYS, MANIFEST, MANIFEST_B2,
                                    MD_LINK, NOTICE_URL, REASONS, REGISTRY, RELEASE, RELEASE_CHANGES,
                                    REMOVALS, ROOT, SCHOOLS, SUMMARY, SUMMARY_B2, TEXT_LIMITS,
@@ -26,9 +26,47 @@ from ingest_video_research import (BASE, EXPORT, EXPORT_B2, EXPORT_KEYS, MANIFES
                                    inbox_from_env, json_text, load_batch2, load_inputs, release_registry,
                                    replay_batches, signed_url, youtube_identity)
 
+@dataclass(frozen=True)
+class Relabel:
+    substitutions: tuple[tuple[str, str, int], ...] = ()
+    before_heading: str = ""
+    after_heading: str = ""
+
+
+G14_INTRO = ("여기서 '강의자료'는 슬라이드·노트 같은 수업 자료를 뜻하는 자료 분류입니다. "
+             "공개 강의 영상이 확인된 정규 수업은 [영상 강의 목록](videos.md)에 따로 모았습니다.")
+G14_RELABEL = {
+    "catalog/both.md": Relabel(
+        ((LEGACY_BOTH_LABEL, BOTH_DISPLAY_LABEL, 77),),
+        before_heading='<a id="강의과제-함께"></a>\n',
+        after_heading=G14_INTRO,
+    ),
+    **{
+        f"catalog/{name}.md": Relabel(((LEGACY_BOTH_LABEL, BOTH_DISPLAY_LABEL, count),))
+        for name, count in {
+            "departments": 76, "formats": 227, "latest": 76,
+            "kaist": 24, "snu": 25, "sejong": 18, "korea": 7, "postech": 4,
+            "hanyang": 2, "skku": 2, "yonsei": 2,
+        }.items()
+    },
+    "catalog/study.md": Relabel((
+        ("[강의와 과제가 함께 있는 항목]", "[강의자료와 과제가 함께 있는 항목]", 1),
+        ("[강의만 있는 항목]", "[강의자료만 있는 항목]", 1),
+    )),
+    "catalog/lectures.md": Relabel(after_heading=G14_INTRO),
+}
+G14_MAPPING_DOCS = {"README.md", "reference/methodology.md"}
+G14_MAPPING = (f"데이터의 `classification_label`에는 기존 값 `{LEGACY_BOTH_LABEL}`를 유지하며, "
+               f"목록에는 “{BOTH_DISPLAY_LABEL}”로 표시합니다.")
+G14_HISTORICAL_NOTES = {
+    "reference/expansion-2026-12-06.md",
+    "reference/postech-research.md",
+    "reference/sejong-research-2026-12-06.md",
+}
+
 MATERIAL_PATHS = {f"data/{school.lower()}.json" for school in SCHOOLS}
 PROSE_PATHS = {"README.md", "CONTRIBUTING.md", "reference/methodology.md", "catalog/watch.md", SUMMARY}
-EDITABLE = MATERIAL_PATHS | (PROSE_PATHS - {SUMMARY})
+EDITABLE = MATERIAL_PATHS | (PROSE_PATHS - {SUMMARY}) | G14_RELABEL.keys()
 VIDEO_PATHS = {f"data/videos/{school.lower()}.json" for school in SCHOOLS}
 NEW_PATHS = VIDEO_PATHS | {f"catalog/videos/{school.lower()}.md" for school in SCHOOLS} | {
     "catalog/videos.md", "catalog/materials-only.md", SUMMARY, EXPORT,
@@ -96,6 +134,32 @@ def changed_paths(root, base):
 def check_paths(paths, baseline_paths):
     if paths - ((baseline_paths & EDITABLE) | (NEW_PATHS - baseline_paths)):
         raise ValueError("A8: a protected or undeclared path was changed")
+
+
+def check_g14(root):
+    for relative, rule in G14_RELABEL.items():
+        expected = git_show(root, RELEASE, relative)
+        for old, new, count in rule.substitutions:
+            if expected.count(old.encode()) != count:
+                raise ValueError(f"G14: unexpected release substitution count in {relative}")
+            expected = expected.replace(old.encode(), new.encode())
+        if rule.after_heading:
+            heading, newline, body = expected.partition(b"\n")
+            expected = heading + newline + f"\n{rule.after_heading}\n".encode() + body
+        expected = rule.before_heading.encode() + expected
+        source = root / relative
+        if not source.is_file() or source.read_bytes() != expected:
+            raise ValueError(f"G14: worktree differs from the approved relabel in {relative}")
+
+    for relative in sorted(G14_MAPPING_DOCS):
+        content = (root / relative).read_text()
+        if content.splitlines().count(G14_MAPPING) != 1 or content.count(LEGACY_BOTH_LABEL) != 1:
+            raise ValueError(f"G14: expected exactly the stored-label mapping in {relative}")
+    matches = git_paths(root, "grep", "--untracked", "-l", "-F", "-e", LEGACY_BOTH_LABEL)
+    for relative in sorted(matches - G14_MAPPING_DOCS - G14_HISTORICAL_NOTES):
+        path = Path(relative)
+        if path.parent != Path("data") or path.suffix != ".json":
+            raise ValueError(f"G14: legacy label outside the allowlist in {relative}")
 
 
 def added_lines(diff):
@@ -725,6 +789,7 @@ def run(root, base, inbox, environment, inbox_b2=None, release=None):
     check_paths(paths, baseline)
     if any((root / path).is_symlink() for path in paths):
         raise ValueError("A8: Publication paths must be regular files")
+    check_g14(root)
     check_leaks(chain(commit_metadata(root, base), changed_text(root, base)), deny, allow)
     check_contacts(added_content(root, base, paths))
 

@@ -35,6 +35,9 @@ HOSTS = {"youtube": "YouTube", "university_host": "대학 서버·OCW"}
 ACCESS = {"no_login": "로그인 없이 무료", "free_signup": "무료 가입"}
 README_MARKER = "<!-- video-tier-counts -->"
 VIEW_NOTE_LENGTH = 80
+# Keep the legacy value out of source-text scans for published occurrences.
+LEGACY_BOTH_LABEL = "강의·과제 " "함께"
+BOTH_DISPLAY_LABEL = "강의자료·과제 함께"
 
 # Order matters for overlapping subjects, such as programming in a business course.
 FIELDS = (
@@ -168,8 +171,11 @@ def primary_entry(row):
 
 def secondary_entry(row):
     video = row["lecture_video"]
+    label = row["classification_label"]
+    if label == LEGACY_BOTH_LABEL:
+        label = BOTH_DISPLAY_LABEL
     parts = [SCHOOLS[row["school"]], escape(row["course"]), STATUSES[video["status"]],
-             escape(row["classification_label"])]
+             escape(label)]
     if reason := video["reason"]:
         parts.append(REASON_LABELS[reason])
     if note := video["note"]:
