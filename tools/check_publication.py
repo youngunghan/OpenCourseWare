@@ -34,6 +34,9 @@ NEW_PATHS = VIDEO_PATHS | {f"catalog/videos/{school.lower()}.md" for school in S
     "tests/test_video_catalog.py", "tests/test_publication_gates.py",
     ".github/ISSUE_TEMPLATE/suggest-video-course.yml",
     ".github/ISSUE_TEMPLATE/broken-or-login-link.yml",
+    ".github/workflows/link-check.yml",
+    "tools/check_links.py",
+    "tests/test_check_links.py",
 }
 URL = re.compile(r"https?://[^\s<>\"'\x60\[\]{}]+", re.I)
 EXPLICIT_ANCHOR = re.compile(r'<a\s+(?:id|name)="([^"]+)">', re.I)
