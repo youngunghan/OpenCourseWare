@@ -13,7 +13,7 @@ import math
 from pathlib import Path
 import re
 import socket
-from threading import Thread
+from threading import Lock, Thread
 import time
 import unicodedata
 from urllib.parse import parse_qsl, quote, unquote, urlencode, urljoin, urlsplit, urlunsplit
@@ -26,6 +26,8 @@ HOST_DELAY = 0.2
 MAX_BYTES = 64 * 1024
 MAX_REDIRECTS = 5
 REDIRECTS = {301, 302, 303, 307, 308}
+REDIRECT_PORTS = {80, 443, 8080, 8443}
+AZURE_PLATFORM_IP = ipaddress.ip_address("168.63.129.16")
 TRACKING_KEYS = {"fbclid", "gclid", "mc_cid", "mc_eid"}
 YOUTUBE_HOSTS = {
     "youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com",
@@ -39,6 +41,7 @@ LOGIN_ROUTE = re.compile(
 ISSUE_HEADING = "## 확인이 필요한 주소"
 MARKER_BEGIN = "<!-- link-check:v1 -->"
 MARKER_END = "<!-- /link-check:v1 -->"
+COMMENT_MARKER = re.compile(r"<!-- link-check-update:[0-9a-f]{64} -->\Z")
 STATUS_LABELS = {
     "ok": "정상",
     "broken": "연결 끊김",
@@ -114,13 +117,16 @@ def canonical_url(url):
 def collect_urls(root):
     """Read the URL fields emitted by the primary catalog renderer."""
     data = root / "data"
+    paths = list(data.iterdir())
+    videos = data / "videos"
+    video_paths = videos.iterdir() if videos in paths else ()
     urls = set()
-    for path in sorted((data / "videos").glob("*.json")):
+    for path in sorted(path for path in video_paths if path.suffix == ".json"):
         for row in json.loads(path.read_bytes()):
             fields = [row.get("course_url"), row.get("playlist_url")]
             fields.extend(episode["url"] for episode in row["episodes"])
             urls.update(canonical_url(url) for url in fields if url)
-    for path in sorted(data.glob("*.json")):
+    for path in sorted(path for path in paths if path.suffix == ".json"):
         for row in json.loads(path.read_bytes()):
             video = row.get("lecture_video", {})
             if video.get("status") == "public_video":
@@ -132,7 +138,9 @@ def ordered_urls(urls, listed, week):
     def weekly_key(url):
         return sha256(f"{week}:{url}".encode()).digest(), url
 
-    return [*listed, *sorted(set(urls) - set(listed), key=weekly_key)]
+    urls = set(urls)
+    prioritized = [url for url in listed if url in urls]
+    return [*prioritized, *sorted(urls - set(prioritized), key=weekly_key)]
 
 
 @dataclass(frozen=True)
@@ -145,7 +153,7 @@ def is_public_ip(address):
     ip = ipaddress.ip_address(address)
     if isinstance(ip, ipaddress.IPv6Address) and ip.ipv4_mapped:
         ip = ip.ipv4_mapped
-    return (ip.is_global and not ip.is_multicast and not ip.is_reserved
+    return (ip != AZURE_PLATFORM_IP and ip.is_global and not ip.is_multicast and not ip.is_reserved
             and not ip.is_loopback and not ip.is_link_local and not ip.is_private
             and not ip.is_unspecified and not getattr(ip, "is_site_local", False))
 
@@ -200,38 +208,43 @@ class PublicTransport:
     """Send requests serially with a per-host delay and a wall-clock timeout."""
 
     def __init__(self):
-        self.pending = {}
+        self.host_locks = {}
         self.ready_at = {}
 
     def __call__(self, url, timeout):
         parts, host = split_http_url(url)
         deadline = time.monotonic() + timeout
-        if host in self.pending and not self.pending[host].done():
-            raise TimeoutError
-        delay = self.ready_at.get(host, 0) - time.monotonic()
-        if delay >= timeout:
-            raise TimeoutError
-        if delay > 0:
-            time.sleep(delay)
-        remaining = deadline - time.monotonic()
-        if remaining <= 0:
+        gate = self.host_locks.setdefault(host, Lock())
+        if not gate.acquire(timeout=timeout):
             raise TimeoutError
         future = Future()
-        self.pending[host] = future
 
         def request():
             try:
                 future.set_result(request_public(parts, host, remaining))
             except Exception as error:
                 future.set_exception(error)
+            finally:
+                self.ready_at[host] = time.monotonic() + HOST_DELAY
+                gate.release()
 
         # DNS and trickling peers can outlast socket timeouts. A stalled request
         # cannot hold up the report or start another request to the same host.
-        Thread(target=request, daemon=True).start()
         try:
-            return future.result(timeout=max(0, deadline - time.monotonic()))
-        finally:
-            self.ready_at[host] = time.monotonic() + HOST_DELAY
+            now = time.monotonic()
+            delay = self.ready_at.get(host, now) - now
+            if delay >= deadline - now:
+                raise TimeoutError
+            if delay > 0:
+                time.sleep(delay)
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                raise TimeoutError
+            Thread(target=request, daemon=True).start()
+        except Exception:
+            gate.release()
+            raise
+        return future.result(timeout=max(0, deadline - time.monotonic()))
 
 
 def login_url(url):
@@ -253,6 +266,10 @@ def check_url(url, transport=None, *, deadline=math.inf, clock=time.monotonic):
     try:
         for hop in range(MAX_REDIRECTS + 1):
             parts, host = split_http_url(target)
+            if host == "api.github.com":
+                return "inconclusive"
+            if hop and parts.port is not None and parts.port not in REDIRECT_PORTS:
+                return "inconclusive"
             if not oembed and host in YOUTUBE_HOSTS:
                 video = youtube_url(parts, host)
                 if video is None:
@@ -286,30 +303,43 @@ def scan(urls, *, listed=(), seconds=DEADLINE_SECONDS, week=None,
         week = datetime.now(timezone.utc).strftime("%G-W%V")
     if transport is None:
         transport = PublicTransport()
+    urls = set(urls)
+    listed = tuple(listed)
     order = ordered_urls(urls, listed, week)
     results = {}
-    expired = False
+    by_host = {}
     for url in order:
         if clock() >= deadline:
-            expired = True
             break
         results[url] = check_url(url, transport, deadline=deadline, clock=clock)
-        if clock() >= deadline:
-            expired = True
-            break
+        _, host = split_http_url(url)
+        by_host.setdefault(host, []).append(url)
 
+    anomalies = {}
+    for host, checked in sorted(by_host.items()):
+        attempted = len(checked)
+        statuses = Counter(results[url] for url in checked)
+        broken, needs_check = statuses["broken"], statuses["needs_check"]
+        if attempted >= 10 and 2 * (broken + needs_check) > attempted:
+            anomalies[host] = {"attempted": attempted, "broken": broken, "needs_check": needs_check}
+            for url in checked:
+                if results[url] in FINDINGS:
+                    results[url] = "inconclusive"
     tally = Counter(results.values())
     counts = {status: tally[status] for status in STATUS_LABELS}
     counts.update(total=len(order), checked=len(results), unattempted=len(order) - len(results))
     if any(counts[status] for status in FINDINGS):
         outcome = "findings"
-    elif expired:
+    elif counts["unattempted"]:
         outcome = "incomplete"
     elif counts["inconclusive"]:
         outcome = "inconclusive_only"
     else:
         outcome = "clean"
-    return {"outcome": outcome, "counts": counts, "results": results}
+    return {
+        "outcome": outcome, "counts": counts, "results": results,
+        "removed": sorted(set(listed) - urls), "host_anomalies": anomalies,
+    }
 
 
 def code_span(text):
@@ -326,6 +356,11 @@ def render_report(result):
     lines.extend(f"- {label}: {counts[key]}" for key, label in headings.items())
     if counts["unattempted"]:
         lines.extend(["", "시간 제한으로 점검하지 못한 주소는 이후 실행에서 다시 확인합니다."])
+    for host, anomaly in result.get("host_anomalies", {}).items():
+        lines.extend([
+            "", f"경고 · {code_span(host)} 호스트의 점검 {anomaly['attempted']}건 중 "
+            f"연결 끊김 {anomaly['broken']}건, 접근 확인 필요 {anomaly['needs_check']}건을 판정 보류로 변경했습니다.",
+        ])
     for status in (*FINDINGS, "inconclusive"):
         if counts[status]:
             lines.extend(["", f"## {STATUS_LABELS[status]}"])
@@ -334,7 +369,8 @@ def render_report(result):
 
 
 def parse_issue(body):
-    """Accept only the exact versioned list format emitted by the publishing job."""
+    """Accept the versioned list format with CRLF or trailing whitespace."""
+    body = "\n".join(line.rstrip() for line in body.replace("\r\n", "\n").split("\n")).rstrip() + "\n"
     prefix = f"{ISSUE_HEADING}\n\n{MARKER_BEGIN}\n"
     suffix = f"{MARKER_END}\n"
     if not body.startswith(prefix) or not body.endswith(suffix):
@@ -353,64 +389,72 @@ def parse_issue(body):
     return findings
 
 
+class MultipleBotIssues(ValueError):
+    pass
+
+
 def bot_issue(issues):
     matches = [
         issue for issue in issues
         if issue.get("state") == "open" and "pull_request" not in issue
         and (issue.get("user") or {}).get("login") == "github-actions[bot]"
-        and any(label["name"] == "link-check" for label in issue["labels"])
+        and any(label["name"].casefold() == "link-check" for label in issue["labels"])
     ]
     if len(matches) > 1:
-        raise ValueError("Multiple open bot issues")
+        raise MultipleBotIssues("Multiple open bot issues")
     return matches[0] if matches else None
 
 
-def public_issue(repository):
-    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
-        raise ValueError("Invalid repository")
-    issues = []
-    page = 1
-    connection = http.client.HTTPSConnection("api.github.com", timeout=REQUEST_SECONDS)
+def read_previous(path):
     try:
-        while True:
-            query = urlencode({"state": "open", "labels": "link-check", "per_page": 100, "page": page})
-            connection.request("GET", f"/repos/{repository}/issues?{query}", headers={
-                "Accept": "application/vnd.github+json", "User-Agent": "OpenCourseWare-Link-Check",
-                "Cache-Control": "no-cache",
-            })
-            with connection.getresponse() as response:
-                if response.status != 200:
-                    raise ValueError("Issue lookup failed")
-                batch = json.loads(response.read(8 * 1024 * 1024))
-            issues.extend(batch)
-            if len(batch) < 100:
-                break
-            page += 1
-    finally:
-        connection.close()
-    issue = bot_issue(issues)
-    if issue is None:
-        return None
-    body = issue.get("body") or ""
-    return {
-        "number": issue["number"], "digest": sha256(body.encode()).hexdigest(), "findings": parse_issue(body),
-    }
+        raw = path.read_bytes()
+    except OSError:
+        return None, "snapshot_read"
+    try:
+        snapshot = json.loads(raw)
+        if "error" in snapshot:
+            cause = snapshot["error"]
+            if cause in ("issue_lookup", "multiple_issues", "comments_lookup"):
+                return None, cause
+            raise ValueError("Invalid lookup failure")
+        issue, comments = snapshot["issue"], snapshot["comments"]
+        if not isinstance(comments, list):
+            raise ValueError("Invalid issue comments")
+        if issue is None and not comments:
+            return None, None
+        if bot_issue([issue]) is None or type(issue["number"]) is not int or issue["number"] < 1:
+            raise ValueError("Invalid issue")
+        body = issue["body"]
+        markers = {
+            match[0] for comment in comments
+            if (comment.get("user") or {}).get("login") == "github-actions[bot]"
+            and (match := COMMENT_MARKER.search(comment["body"]))
+        }
+        return {
+            "number": issue["number"], "digest": sha256(body.encode()).hexdigest(),
+            "findings": parse_issue(body), "comment_markers": sorted(markers),
+        }, None
+    except (AttributeError, ValueError, KeyError, TypeError):
+        return None, "snapshot_parse"
 
 
 def main():
     parser = argparse.ArgumentParser(description="공개 강의 영상 주소를 점검합니다.")
     parser.add_argument("--report", type=Path, required=True)
     parser.add_argument("--result", type=Path, required=True)
-    parser.add_argument("--repository", help="기존 점검 이슈를 조회할 공개 저장소")
+    parser.add_argument("--previous-state", type=Path, help="기존 점검 이슈 조회 결과 파일")
     parser.add_argument("--deadline-seconds", type=float, default=DEADLINE_SECONDS)
     args = parser.parse_args()
     if not math.isfinite(args.deadline_seconds) or args.deadline_seconds < 0:
         parser.exit(2, "점검 시간 제한은 0 이상의 유한한 수여야 합니다.\n")
     try:
-        previous = public_issue(args.repository) if args.repository else None
+        previous, cause = read_previous(args.previous_state) if args.previous_state else (None, None)
         result = scan(collect_urls(ROOT), listed=previous["findings"] if previous else (),
                       seconds=args.deadline_seconds)
         result["previous"] = previous
+        result["previous_state"] = "unavailable" if cause else "available"
+        if cause:
+            result["previous_state_cause"] = cause
         args.report.write_text(render_report(result), encoding="utf-8")
         args.result.write_text(json.dumps(result, ensure_ascii=False) + "\n", encoding="utf-8")
     except (OSError, ValueError, TypeError, KeyError, http.client.HTTPException):

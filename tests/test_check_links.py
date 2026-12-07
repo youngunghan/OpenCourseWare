@@ -3,14 +3,17 @@
 from functools import partial
 from hashlib import sha256
 import http.client
+from http.server import BaseHTTPRequestHandler
 import json
 from pathlib import Path
 import re
 import socket
+from socketserver import TCPServer
 import ssl
+import subprocess
 import sys
 from tempfile import TemporaryDirectory
-from threading import Event
+from threading import Event, Thread, Timer
 import unittest
 from unittest.mock import MagicMock, Mock, call, patch
 from urllib.parse import parse_qs, urlsplit
@@ -97,15 +100,23 @@ def workflow_yaml(source):
     return parsed
 
 
-def publisher():
-    run = workflow_yaml(WORKFLOW.read_text(encoding="utf-8"))["jobs"]["publish"]["steps"][1]["run"]
+def workflow_script(job, step, expected_launcher):
+    run = workflow_yaml(WORKFLOW.read_text(encoding="utf-8"))["jobs"][job]["steps"][step]["run"]
     launcher, _, script = run.partition("\n")
     source, delimiter, tail = script.rpartition("\nPY")
-    if launcher != 'python3 - "$RUNNER_TEMP/link-check/result.json" <<\'PY\'' or not delimiter or tail:
-        raise ValueError("Invalid publishing step")
-    namespace = {"__name__": "test_publisher"}
+    if launcher != expected_launcher or not delimiter or tail:
+        raise ValueError("Invalid workflow step")
+    namespace = {"__name__": "test_workflow_step"}
     exec(compile(source, str(WORKFLOW), "exec"), namespace)
     return namespace
+
+
+def publisher():
+    return workflow_script("publish", 1, 'python3 - "$RUNNER_TEMP/link-check/result.json" <<\'PY\'')
+
+
+def issue_reader():
+    return workflow_script("check", 1, 'python3 -B - "$RUNNER_TEMP/link-check-previous.json" <<\'PY\'')
 
 
 def issue(body, **overrides):
@@ -126,6 +137,14 @@ def write_json(path, rows):
 
 def address(ip, port=80):
     return socket.AF_INET, socket.SOCK_STREAM, socket.IPPROTO_TCP, "", (ip, port)
+
+
+def run_checker(directory, path):
+    report, result = directory / "report.md", directory / "result.json"
+    argv = ["check_links", "--previous-state", str(path), "--report", str(report), "--result", str(result)]
+    with patch.object(sys, "argv", argv):
+        links.main()
+    return json.loads(result.read_text(encoding="utf-8"))
 
 
 class LinkCheckerTests(unittest.TestCase):
@@ -256,6 +275,47 @@ class LinkCheckerTests(unittest.TestCase):
             reply.read.assert_not_called()
             connection.close.assert_called_once()
 
+    def test_real_http_connection_dials_vetted_address(self):
+        class Handler(BaseHTTPRequestHandler):
+            def do_GET(self):
+                self.server.received = (self.path, self.headers["Host"])
+                self.send_response_only(200)
+                self.end_headers()
+                self.wfile.write(b"ok")
+
+        with TCPServer(("127.0.0.1", 0), Handler) as server:
+            server.timeout = 2
+            port = server.server_address[1]
+            worker = Thread(target=server.handle_request, daemon=True)
+            worker.start()
+            try:
+                parts, host = links.split_http_url(f"http://courses.example.org:{port}/lecture")
+                with patch.object(socket, "getaddrinfo", return_value=[address("127.0.0.1", port)]) as resolve, \
+                        patch.object(links, "is_public_ip", return_value=True) as vetted, \
+                        patch.object(socket, "create_connection", side_effect=AssertionError("Unpinned connection")):
+                    self.assertEqual(links.request_public(parts, host, 1), links.Response(200))
+                resolve.assert_called_once_with("courses.example.org", port, type=socket.SOCK_STREAM)
+                vetted.assert_called_once_with("127.0.0.1")
+                self.assertEqual(server.received, ("/lecture", f"courses.example.org:{port}"))
+            finally:
+                worker.join(3)
+
+    def test_transport_denies_azure_platform_ip_and_mapped_form(self):
+        for ip in ("168.63.129.16", "::ffff:168.63.129.16"):
+            with self.subTest(ip=ip), patch.object(links.socket, "getaddrinfo", return_value=[address(ip)]), \
+                    patch.object(links.http.client, "HTTPConnection") as connection:
+                self.assertEqual(links.check_url("http://courses.example.org/"), "inconclusive")
+                connection.assert_not_called()
+
+    def test_redirect_ports_are_restricted(self):
+        for port in (80, 443, 8080, 8443, 22):
+            with self.subTest(port=port):
+                target = f"https://redirect.example.org:{port}/next"
+                transport = Mock(side_effect=[links.Response(302, target), links.Response(200)])
+                self.assertEqual(links.check_url(PAGE, transport), "inconclusive" if port == 22 else "ok")
+                self.assertEqual([step.args[0] for step in transport.call_args_list],
+                                 [PAGE] if port == 22 else [PAGE, target])
+
     def test_stalled_request_times_out_without_overlapping_same_host(self):
         release = Event()
         started = Event()
@@ -274,6 +334,30 @@ class LinkCheckerTests(unittest.TestCase):
                 with self.assertRaises(TimeoutError):
                     transport(SECOND, 0.4)
                 request.assert_called_once()
+            finally:
+                release.set()
+
+    def test_pending_request_wait_allows_next_request_to_finish(self):
+        release = Event()
+
+        def stalled(*args):
+            release.wait(2)
+            return links.Response(200)
+
+        responses = iter([stalled, lambda *args: links.Response(204)])
+        with patch.object(links, "request_public", side_effect=lambda *args: next(responses)(*args)) as request:
+            transport = links.PublicTransport()
+            try:
+                with self.assertRaises(TimeoutError):
+                    transport(PAGE, 0.02)
+                timer = Timer(0.1, release.set)
+                timer.start()
+                try:
+                    self.assertEqual(transport(SECOND, 1), links.Response(204))
+                    self.assertEqual(request.call_count, 2)
+                finally:
+                    timer.cancel()
+                    timer.join()
             finally:
                 release.set()
 
@@ -314,11 +398,11 @@ class LinkCheckerTests(unittest.TestCase):
         urls = [f"{PAGE}{index}" for index in range(12)]
         listed = [THIRD, urls[3]]
         order = links.ordered_urls(urls, listed, "2026-W50")
-        self.assertEqual(order[:2], listed)
-        self.assertEqual(set(order), {*listed, *urls})
-        self.assertEqual(len(order), 13)
+        self.assertEqual(order[0], listed[1])
+        self.assertEqual(set(order), set(urls))
+        self.assertEqual(len(order), 12)
         self.assertEqual(order, links.ordered_urls(reversed(urls), listed, "2026-W50"))
-        self.assertNotEqual(order[2:], links.ordered_urls(urls, listed, "2026-W51")[2:])
+        self.assertNotEqual(order[1:], links.ordered_urls(urls, listed, "2026-W51")[1:])
 
     def test_scan_outcomes_and_counts(self):
         for statuses, outcome, counts in (
@@ -344,7 +428,7 @@ class LinkCheckerTests(unittest.TestCase):
 
     def test_deadline_writes_partial_report_and_keeps_findings(self):
         now = 0
-        inventory = [PAGE, SECOND]
+        inventory = [PAGE, SECOND, THIRD]
         state = {"number": 7, "digest": "example", "findings": {THIRD: "broken"}}
 
         def transport(url, timeout):
@@ -359,8 +443,9 @@ class LinkCheckerTests(unittest.TestCase):
             report = Path(directory) / "report.md"
             result = Path(directory) / "result.json"
             with patch.object(sys, "argv", ["check_links", "--deadline-seconds", "1",
-                              "--repository", "owner/catalog", "--report", str(report), "--result", str(result)]), \
-                    patch.object(links, "public_issue", return_value=state), \
+                              "--previous-state", str(Path(directory) / "previous.json"),
+                              "--report", str(report), "--result", str(result)]), \
+                    patch.object(links, "read_previous", return_value=(state, None)), \
                     patch.object(links, "collect_urls", return_value=inventory), patch.object(links, "scan", scan):
                 links.main()
             saved = json.loads(result.read_text(encoding="utf-8"))
@@ -369,6 +454,40 @@ class LinkCheckerTests(unittest.TestCase):
             self.assertEqual(saved["results"], {THIRD: "broken"})
             self.assertEqual(saved["previous"], state)
             self.assertIn("- 미점검: 2", report.read_text(encoding="utf-8"))
+
+    def test_final_attempt_at_deadline_is_not_incomplete(self):
+        now = 0
+
+        def transport(url, timeout):
+            nonlocal now
+            now += timeout
+            return links.Response(200)
+
+        result = links.scan([PAGE], seconds=1, clock=lambda: now, transport=transport)
+        self.assertEqual(result["counts"]["unattempted"], 0)
+        self.assertEqual(result["outcome"], "clean")
+
+    def test_host_breaker_uses_attempted_count_and_strict_majority(self):
+        batches = {"courses": (10, 3, 3), "half": (10, 5, 0), "small": (9, 9, 0)}
+        outcomes = {
+            f"https://{host}.example.org/{index}": (
+                "broken" if index < broken else "needs_check" if index < broken + needs_check else "ok"
+            )
+            for host, (size, broken, needs_check) in batches.items()
+            for index in range(size)
+        }
+        with patch.object(links, "check_url", side_effect=lambda url, *args, **kwargs: outcomes[url]):
+            result = links.scan(outcomes)
+        self.assertEqual(result["host_anomalies"], {
+            "courses.example.org": {"attempted": 10, "broken": 3, "needs_check": 3},
+        })
+        self.assertEqual(result["results"], {
+            url: "inconclusive" if url.startswith(PAGE) and status != "ok" else status
+            for url, status in outcomes.items()
+        })
+        self.assertEqual(result["counts"]["inconclusive"], 6)
+        self.assertIn("경고 · `courses.example.org` 호스트의 점검 10건 중 연결 끊김 3건, 접근 확인 필요 3건",
+                      links.render_report(result))
 
     def test_markdown_escapes_untrusted_url_text(self):
         unsafe = PAGE + "`\r\n\u2028\x00<script>[click](x)"
@@ -404,25 +523,178 @@ class IssueTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     links.parse_issue(invalid)
 
-    def test_public_issue_ignores_humans_closed_issues_prs_and_other_labels(self):
+    def test_issue_snapshot_ignores_humans_closed_issues_prs_and_other_labels(self):
         body = publisher()["format_body"]({PAGE: "broken"})
         rows = [
             issue(body, user={"login": "maintainer"}),
             issue(body, state="closed"),
             issue(body, pull_request={}),
             issue(body, labels=[{"name": "another-label"}]),
-            issue(body),
+            issue(body, labels=[{"name": "Link-Check"}]),
         ]
-        with patch.object(http.client, "HTTPSConnection") as connection_type:
-            connection = connection_type.return_value
-            response = connection.getresponse.return_value.__enter__.return_value
-            response.status = 200
-            response.read.return_value = json.dumps(rows).encode()
-            self.assertEqual(links.public_issue("owner/catalog"), previous(body))
-            self.assertIn("state=open&labels=link-check", connection.request.call_args.args[1])
-            connection.close.assert_called_once()
+        reader = issue_reader()
+        with patch.object(subprocess, "run", side_effect=[
+            Mock(stdout=json.dumps([rows[:2], rows[2:]])), Mock(stdout="[[]]"),
+        ]) as gh:
+            snapshot = reader["snapshot"]("owner/catalog")
+        self.assertEqual(snapshot, {"issue": rows[-1], "comments": []})
+        self.assertEqual([step.args[0] for step in gh.call_args_list], [
+            ["gh", "api", "--paginate", "--slurp", "repos/owner/catalog/issues?state=open&labels=link-check&per_page=100"],
+            ["gh", "api", "--paginate", "--slurp", "repos/owner/catalog/issues/7/comments?per_page=100"],
+        ])
         with self.assertRaisesRegex(ValueError, "Multiple"):
             links.bot_issue([issue(body), issue(body, number=8)])
+
+    def test_gh_snapshot_records_lookup_failures_and_multiple_matches(self):
+        snapshot = issue_reader()["snapshot"]
+        current = issue("")
+        available = Mock(stdout=json.dumps([[current]]))
+        failure = subprocess.CalledProcessError(1, ["gh"])
+        for responses, expected in (
+            ([failure], {"error": "issue_lookup"}),
+            ([Mock(stdout='{"unexpected": true}')], {"error": "issue_lookup"}),
+            ([available, failure], {"error": "comments_lookup"}),
+            ([Mock(stdout=json.dumps([[current], [current | {"number": 8}]]))], {"error": "multiple_issues"}),
+            ([Mock(stdout="[[]]")], {"issue": None, "comments": []}),
+        ):
+            with self.subTest(expected=expected), patch.object(subprocess, "run", side_effect=responses) as gh:
+                self.assertEqual(snapshot("owner/catalog"), expected)
+                self.assertEqual(gh.call_count, len(responses))
+
+    def test_checker_consumes_snapshot_without_github_api_call(self):
+        body = publisher()["format_body"]({SECOND: "broken"})
+        transport = Mock(return_value=links.Response(200))
+        scan = partial(links.scan, transport=transport)
+        with TemporaryDirectory() as name, patch.object(links, "collect_urls", return_value={PAGE, SECOND}), \
+                patch.object(links, "scan", scan), patch.object(http.client, "HTTPSConnection") as connection, \
+                patch.object(socket, "getaddrinfo", side_effect=AssertionError("Unexpected DNS lookup")):
+            directory = Path(name)
+            path = directory / "previous.json"
+            write_json(path, {"issue": issue(body), "comments": []})
+            result = run_checker(directory, path)
+        connection.assert_not_called()
+        self.assertEqual(result["previous_state"], "available")
+        self.assertEqual(result["previous"], previous(body) | {"comment_markers": []})
+        self.assertEqual([step.args[0] for step in transport.call_args_list], [SECOND, PAGE])
+
+    def test_checker_blocks_direct_and_redirected_github_api_requests(self):
+        target = "https://API.github.com./repos/owner/catalog/issues"
+        transport = Mock(return_value=links.Response(302, target))
+        self.assertEqual(links.check_url(target, transport), "inconclusive")
+        transport.assert_not_called()
+        self.assertEqual(links.check_url(PAGE, transport), "inconclusive")
+        transport.assert_called_once()
+
+    def test_snapshot_accepts_crlf_and_whitespace_and_preserves_raw_digest(self):
+        body = publisher()["format_body"]({PAGE: "broken"})
+        raw_body = body.replace("\n", " \t\r\n") + "\t\r\n"
+        marker = f"<!-- link-check-update:{sha256(b'example').hexdigest()} -->"
+        other_marker = f"<!-- link-check-update:{sha256(b'other example').hexdigest()} -->"
+        with TemporaryDirectory() as name:
+            path = Path(name) / "previous.json"
+            write_json(path, {"issue": issue(raw_body), "comments": [
+                {"user": {"login": BOT}, "body": f"이전 댓글\n\n{marker}"},
+                {"user": {"login": "maintainer"}, "body": other_marker},
+            ]})
+            state, cause = links.read_previous(path)
+        self.assertIsNone(cause)
+        self.assertEqual(state, previous(body) | {
+            "digest": sha256(raw_body.encode()).hexdigest(), "comment_markers": [marker],
+        })
+        self.assertNotEqual(state["digest"], sha256(body.encode()).hexdigest())
+
+    def test_unavailable_snapshot_scans_full_inventory_and_refuses_publication(self):
+        module = publisher()
+        module["api"] = api = Mock()
+        with TemporaryDirectory() as name, patch.object(links, "collect_urls", return_value={PAGE, SECOND}):
+            directory = Path(name)
+            path = directory / "previous.json"
+            for contents, cause, message in (
+                (None, "snapshot_read", "조회 파일 읽기 실패"),
+                ("{", "snapshot_parse", "이슈 본문 형식 오류"),
+                (json.dumps({"issue": issue("invalid body"), "comments": []}),
+                 "snapshot_parse", "이슈 본문 형식 오류"),
+                ('{"error": "multiple_issues"}', "multiple_issues", "봇 이슈가 여러 개"),
+                ('{"error": "issue_lookup"}', "issue_lookup", "이슈 조회 실패"),
+                ('{"error": "comments_lookup"}', "comments_lookup", "댓글 조회 실패"),
+            ):
+                with self.subTest(cause=cause):
+                    if contents is not None:
+                        path.write_text(contents, encoding="utf-8")
+                    transport = Mock(return_value=links.Response(404))
+                    with patch.object(links, "scan", partial(links.scan, transport=transport)):
+                        result = run_checker(directory, path)
+                    self.assertEqual(result["previous_state"], "unavailable")
+                    self.assertEqual(result["previous_state_cause"], cause)
+                    self.assertIsNone(result["previous"])
+                    self.assertEqual(result["results"], {PAGE: "broken", SECOND: "broken"})
+                    with self.assertRaisesRegex(SystemExit, message):
+                        module["publish"](result, "owner/catalog")
+        api.assert_not_called()
+
+    def test_catalog_removal_resolves_listed_url_even_if_other_links_unattempted(self):
+        module = publisher()
+        body = module["format_body"]({PAGE: "broken", SECOND: "needs_check"})
+        transport = Mock()
+        partial_result = links.scan([SECOND, THIRD], listed=[PAGE, SECOND], seconds=0, transport=transport)
+        self.assertEqual(partial_result["removed"], [PAGE])
+        module["api"] = partial_api = Mock(side_effect=[[issue(body)], [], {}, {}])
+        module["publish"](partial_result | {"previous_state": "available", "previous": previous(body)},
+                          "owner/catalog")
+        self.assertEqual(links.parse_issue(partial_api.call_args.kwargs["data"]["body"]), {SECOND: "needs_check"})
+        self.assertNotIn("state", partial_api.call_args.kwargs["data"])
+
+        result = links.scan([THIRD], listed=[PAGE, SECOND], seconds=0, transport=transport)
+        transport.assert_not_called()
+        self.assertEqual(result["removed"], [PAGE, SECOND])
+        self.assertEqual(result["counts"]["unattempted"], 1)
+        module["api"] = api = Mock(side_effect=[[issue(body)], [], {}, {}])
+        module["publish"](result | {"previous_state": "available", "previous": previous(body)}, "owner/catalog")
+        update = api.call_args.kwargs["data"]
+        self.assertEqual(update["state"], "closed")
+        self.assertEqual(links.parse_issue(update["body"]), {})
+        comment = api.call_args_list[-2].kwargs["data"]["body"]
+        self.assertIn(f"카탈로그에서 제거됨\n\n- `{PAGE}`\n- `{SECOND}`", comment)
+
+    def test_failed_inventory_collection_produces_no_removal_result(self):
+        body = publisher()["format_body"]({PAGE: "broken"})
+        with TemporaryDirectory() as name:
+            directory = Path(name)
+            path = directory / "previous.json"
+            write_json(path, {"issue": issue(body), "comments": []})
+            with patch.object(links, "ROOT", directory), patch.object(links, "scan") as scan, \
+                    patch.object(sys.stderr, "write"), self.assertRaises(SystemExit) as error:
+                run_checker(directory, path)
+            self.assertEqual(error.exception.code, 1)
+            self.assertFalse((directory / "result.json").exists())
+        scan.assert_not_called()
+
+    def test_publisher_reuses_case_insensitive_label(self):
+        module = publisher()
+        module["api"] = api = Mock(side_effect=[[], [{"name": "Link-Check"}], {}])
+        module["publish"]({"previous_state": "available", "previous": None, "results": {PAGE: "broken"}},
+                          "owner/catalog")
+        self.assertEqual(api.call_count, 3)
+        self.assertEqual(api.call_args.args, ("repos/owner/catalog/issues", "POST"))
+        self.assertEqual(api.call_args.kwargs["data"]["labels"], ["Link-Check"])
+
+    def test_publisher_uses_snapshot_comment_after_reverifying_raw_issue(self):
+        module = publisher()
+        body = module["format_body"]({PAGE: "broken"}).replace("\n", "\r\n") + " "
+        previous_state = previous(body)
+        result = {"previous_state": "available", "previous": previous_state, "results": {PAGE: "ok"}}
+        module["api"] = first = Mock(side_effect=[[issue(body, labels=[{"name": "Link-Check"}])], [], {}, OSError])
+        with self.assertRaises(OSError):
+            module["publish"](result, "owner/catalog")
+        previous_state["comment_markers"] = [first.call_args_list[2].kwargs["data"]["body"].splitlines()[-1]]
+        module["api"] = retry = Mock(side_effect=[[issue(body)], {}])
+        module["publish"](result, "owner/catalog")
+        self.assertEqual(retry.call_count, 2)
+        self.assertEqual(retry.call_args.args, ("repos/owner/catalog/issues/7", "PATCH"))
+        module["api"] = changed = Mock(return_value=[issue(body.replace("\r\n", "\n"))])
+        with self.assertRaisesRegex(ValueError, "Issue changed"):
+            module["publish"](result, "owner/catalog")
+        changed.assert_called_once()
 
     def test_publisher_closes_after_all_listed_recover_even_when_incomplete(self):
         module = publisher()
@@ -526,7 +798,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(workflow["concurrency"], {"group": "link-check", "cancel-in-progress": False})
         self.assertEqual(set(workflow["jobs"]), {"check", "publish"})
         check, publish = (workflow["jobs"][job] for job in ("check", "publish"))
-        self.assertEqual(check["permissions"], {"contents": "read"})
+        self.assertEqual(check["permissions"], {"contents": "read", "issues": "read"})
         self.assertEqual(publish["permissions"], {"issues": "write"})
         for job in (check, publish):
             self.assertEqual(job["runs-on"], "ubuntu-24.04")
@@ -539,7 +811,7 @@ class WorkflowTests(unittest.TestCase):
                          "((github.event_name == 'workflow_dispatch' && inputs.publish_issue) || "
                          "(github.event_name == 'schedule' && vars.LINK_CHECK_PUBLISH == 'true'))")
 
-        checkout, run, upload = check["steps"]
+        checkout, read_issue, run, upload = check["steps"]
         download, issue_step = publish["steps"]
         actions = (
             (checkout, "checkout", "3d3c42e5aac5ba805825da76410c181273ba90b1", "v7.0.1"),
@@ -556,12 +828,16 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(upload["with"]["path"], download["with"]["path"])
         self.assertIn('cat "$report_dir/report.md" >> "$GITHUB_STEP_SUMMARY"', run["run"])
         self.assertIn('>> "$GITHUB_OUTPUT"', run["run"])
+        self.assertIn('["gh", "api", "--paginate", "--slurp", endpoint]', read_issue["run"])
+        self.assertIn('"$RUNNER_TEMP/link-check-previous.json"', read_issue["run"])
         self.assertEqual(re.findall(r"(?m)^.*python3 tools/check_links\.py[^\n]*$", run["run"].replace("\\\n", "")),
-                         ['python3 tools/check_links.py --repository "$GITHUB_REPOSITORY" '
+                         ['python3 tools/check_links.py --previous-state "$RUNNER_TEMP/link-check-previous.json" '
                           '  --report "$report_dir/report.md" --result "$report_dir/result.json"'])
-        for step in (checkout, run, upload, download, issue_step):
+        for step in (checkout, read_issue, run, upload, download, issue_step):
             self.assertNotIn("${{", step.get("run", ""))
-            self.assertEqual(step.get("env"), {"GH_TOKEN": "${{ github.token }}"} if step is issue_step else None)
+            self.assertEqual(step.get("env"), {"GH_TOKEN": "${{ github.token }}"}
+                             if step in (read_issue, issue_step) else None)
+        self.assertEqual(source.count("GH_TOKEN"), 2)
         self.assertNotIn("env", workflow)
         self.assertNotIn("uses", issue_step)
         self.assertNotRegex(source, r"(?i)\btest[_-]transport\b|--transport\b")
