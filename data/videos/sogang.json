@@ -2732,7 +2732,7 @@
   {
     "id": "SOGANG-V050",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "역사학입문 (HIS2006)",
     "instructor": "계승범",
     "year": 2025,
@@ -2802,7 +2802,7 @@
   {
     "id": "SOGANG-V051",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "문학으로 바라본 현대사회 (SSC2002)",
     "instructor": "우찬제",
     "year": 2025,
@@ -3012,7 +3012,7 @@
   {
     "id": "SOGANG-V054",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "현대세계와 윤리문제 (ETS2001)",
     "instructor": "하유진",
     "year": 2021,
@@ -3222,7 +3222,7 @@
   {
     "id": "SOGANG-V057",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "그리스도교 윤리 (HFS2003)",
     "instructor": "강영옥",
     "year": 2020,
@@ -3292,7 +3292,7 @@
   {
     "id": "SOGANG-V058",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "독어학의 신세계 (EUR3216)",
     "instructor": "김형민",
     "year": 2020,
@@ -3362,7 +3362,7 @@
   {
     "id": "SOGANG-V059",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "독일어 단어 형성의 이해 (EUR3215)",
     "instructor": "김형민",
     "year": 2020,
@@ -3432,7 +3432,7 @@
   {
     "id": "SOGANG-V060",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "민족주의와제국주의의시대사 (HIS3026)",
     "instructor": "이종훈",
     "year": 2018,
@@ -3502,7 +3502,7 @@
   {
     "id": "SOGANG-V061",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "불교와 그리스도교의 만남 (REL3035)",
     "instructor": "서명원",
     "year": 2018,
@@ -3572,77 +3572,7 @@
   {
     "id": "SOGANG-V062",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
-    "course": "서양고대사 (HIS3021)",
-    "instructor": "오흥식",
-    "year": 2018,
-    "semester": 2,
-    "term": "2018-2",
-    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
-    "kind": "course_recording",
-    "host": "university_host",
-    "access": "no_login",
-    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1286&cate_type=depart",
-    "playlist_url": null,
-    "episodes": [
-      {
-        "label": "확인 회차 1",
-        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11775",
-        "platform": "university_ocw",
-        "host": "university_host",
-        "access": "no_login",
-        "recording_term": "2018-2",
-        "evidence_level": "media_reachable",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2c-014"
-      },
-      {
-        "label": "확인 회차 2",
-        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11787",
-        "platform": "university_ocw",
-        "host": "university_host",
-        "access": "no_login",
-        "recording_term": "2018-2",
-        "evidence_level": "media_reachable",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2c-014"
-      },
-      {
-        "label": "확인 회차 3",
-        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11805",
-        "platform": "university_ocw",
-        "host": "university_host",
-        "access": "no_login",
-        "recording_term": "2018-2",
-        "evidence_level": "media_reachable",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2c-014"
-      }
-    ],
-    "related_ids": [],
-    "evidence": [
-      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1286&cate_type=depart",
-      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11775",
-      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11787",
-      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11805"
-    ],
-    "notes": "",
-    "reason": "admitted",
-    "source_ref": "b2c-014",
-    "offering_key": [
-      "SOGANG",
-      "his3021",
-      "2018-2",
-      "오흥식"
-    ]
-  },
-  {
-    "id": "SOGANG-V063",
-    "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "철학개론 (PHI2001)",
     "instructor": "김영건",
     "year": 2018,
@@ -3710,7 +3640,7 @@
     ]
   },
   {
-    "id": "SOGANG-V064",
+    "id": "SOGANG-V063",
     "school": "SOGANG",
     "department": "국제인문학부",
     "course": "한국문화와역사 (CHS2001)",
@@ -3780,9 +3710,9 @@
     ]
   },
   {
-    "id": "SOGANG-V065",
+    "id": "SOGANG-V064",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "한국현대사 (HIS3005)",
     "instructor": "정일영",
     "year": 2017,
@@ -3850,9 +3780,9 @@
     ]
   },
   {
-    "id": "SOGANG-V066",
+    "id": "SOGANG-V065",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "국어의 문장구조 (KOR3003)",
     "instructor": "이정훈",
     "year": 2017,
@@ -3920,9 +3850,9 @@
     ]
   },
   {
-    "id": "SOGANG-V067",
+    "id": "SOGANG-V066",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "조선시대사 (HIS3003)",
     "instructor": "계승범",
     "year": 2017,
@@ -3990,9 +3920,9 @@
     ]
   },
   {
-    "id": "SOGANG-V068",
+    "id": "SOGANG-V067",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "현대영국희곡 (ENG 3103)",
     "instructor": "Claire Maria Chambers",
     "year": 2017,
@@ -4060,9 +3990,9 @@
     ]
   },
   {
-    "id": "SOGANG-V069",
+    "id": "SOGANG-V068",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "모더니즘과포스트모더니즘 (ENG 3204)",
     "instructor": "Claire Maria Chambers",
     "year": 2017,
@@ -4130,9 +4060,9 @@
     ]
   },
   {
-    "id": "SOGANG-V070",
+    "id": "SOGANG-V069",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "논리학개론 (PHI2005)",
     "instructor": "석기용",
     "year": 2017,
@@ -4200,9 +4130,9 @@
     ]
   },
   {
-    "id": "SOGANG-V071",
+    "id": "SOGANG-V070",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "담화분석개론 (ENG3310)",
     "instructor": "이요안",
     "year": 2017,
@@ -4270,9 +4200,9 @@
     ]
   },
   {
-    "id": "SOGANG-V072",
+    "id": "SOGANG-V071",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "언어와인지 (ENG3309)",
     "instructor": "조숙환",
     "year": 2016,
@@ -4340,9 +4270,9 @@
     ]
   },
   {
-    "id": "SOGANG-V073",
+    "id": "SOGANG-V072",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "한국미술의역사와감상 (LAU 4014)",
     "instructor": "최경화",
     "year": 2016,
@@ -4410,9 +4340,9 @@
     ]
   },
   {
-    "id": "SOGANG-V074",
+    "id": "SOGANG-V073",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "현대세계와 윤리문제 (ETS2001)",
     "instructor": "박혜순",
     "year": 2015,
@@ -4480,9 +4410,9 @@
     ]
   },
   {
-    "id": "SOGANG-V075",
+    "id": "SOGANG-V074",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "오늘의중국,중국인 (CHI2006)",
     "instructor": "홍지순",
     "year": 2014,
@@ -4550,9 +4480,9 @@
     ]
   },
   {
-    "id": "SOGANG-V076",
+    "id": "SOGANG-V075",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "조선시대사 (HIS3003)",
     "instructor": "계승범",
     "year": 2014,
@@ -4620,9 +4550,9 @@
     ]
   },
   {
-    "id": "SOGANG-V077",
+    "id": "SOGANG-V076",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "작문과수사학 (ENG 2103)",
     "instructor": "이요안",
     "year": 2014,
@@ -4690,9 +4620,9 @@
     ]
   },
   {
-    "id": "SOGANG-V078",
+    "id": "SOGANG-V077",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "영국문화사 (ENG2005)",
     "instructor": "안선재 Brother Anthony",
     "year": 2014,
@@ -4760,9 +4690,9 @@
     ]
   },
   {
-    "id": "SOGANG-V079",
+    "id": "SOGANG-V078",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "일본문화특강1 (JPN2014)",
     "instructor": "신혜경",
     "year": 2014,
@@ -4830,9 +4760,9 @@
     ]
   },
   {
-    "id": "SOGANG-V080",
+    "id": "SOGANG-V079",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "한국사강독Ⅱ (HIS4006)",
     "instructor": "계승범",
     "year": 2014,
@@ -4900,9 +4830,9 @@
     ]
   },
   {
-    "id": "SOGANG-V081",
+    "id": "SOGANG-V080",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "영작문연습 (ENG2107)",
     "instructor": "Yo-An Lee",
     "year": 2013,
@@ -4970,9 +4900,9 @@
     ]
   },
   {
-    "id": "SOGANG-V082",
+    "id": "SOGANG-V081",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "삶과 진리 (SHU4055)",
     "instructor": "김형효",
     "year": 2013,
@@ -5040,9 +4970,9 @@
     ]
   },
   {
-    "id": "SOGANG-V083",
+    "id": "SOGANG-V082",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "영화를 통해 보는 박물관 현상학 (SHU 4055)",
     "instructor": "이보아",
     "year": 2013,
@@ -5110,9 +5040,9 @@
     ]
   },
   {
-    "id": "SOGANG-V084",
+    "id": "SOGANG-V083",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "Introduction to Education (교육학 개론) (EDU2001)",
     "instructor": "이예경",
     "year": 2012,
@@ -5180,7 +5110,7 @@
     ]
   },
   {
-    "id": "SOGANG-V085",
+    "id": "SOGANG-V084",
     "school": "SOGANG",
     "department": "서강대학교 영미어문전공",
     "course": "영어음성학 (ENG3301)",
@@ -5250,9 +5180,9 @@
     ]
   },
   {
-    "id": "SOGANG-V086",
+    "id": "SOGANG-V085",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "담화분석개론 (ENG3310)",
     "instructor": "이요안",
     "year": 2012,
@@ -5320,9 +5250,9 @@
     ]
   },
   {
-    "id": "SOGANG-V087",
+    "id": "SOGANG-V086",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "심리언어학 (ENG3308)",
     "instructor": "조숙환",
     "year": 2012,
@@ -5390,9 +5320,9 @@
     ]
   },
   {
-    "id": "SOGANG-V088",
+    "id": "SOGANG-V087",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "영어음운론 (ENG3304)",
     "instructor": "정인기, Inkie Chung",
     "year": 2012,
@@ -5460,9 +5390,9 @@
     ]
   },
   {
-    "id": "SOGANG-V089",
+    "id": "SOGANG-V088",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "언어와 인지 (ENG3309)",
     "instructor": "조숙환",
     "year": 2012,
@@ -5530,9 +5460,9 @@
     ]
   },
   {
-    "id": "SOGANG-V090",
+    "id": "SOGANG-V089",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "중국철학사Ⅱ",
     "instructor": "정인재",
     "year": 2010,
@@ -5600,9 +5530,9 @@
     ]
   },
   {
-    "id": "SOGANG-V091",
+    "id": "SOGANG-V090",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "중국철학사Ⅰ",
     "instructor": "정인재",
     "year": 2011,
@@ -5670,9 +5600,9 @@
     ]
   },
   {
-    "id": "SOGANG-V092",
+    "id": "SOGANG-V091",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "삶과 교육 (SHU4019)",
     "instructor": "김재웅",
     "year": 2011,
@@ -5740,9 +5670,9 @@
     ]
   },
   {
-    "id": "SOGANG-V093",
+    "id": "SOGANG-V092",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "제자백가연습 (PHI6107)",
     "instructor": "정재현",
     "year": 2011,
@@ -5810,9 +5740,9 @@
     ]
   },
   {
-    "id": "SOGANG-V094",
+    "id": "SOGANG-V093",
     "school": "SOGANG",
-    "department": "Sogang OCW category: Humanities",
+    "department": "서강대 OCW 인문",
     "course": "국어학입문",
     "instructor": "이정훈",
     "year": 2011,
@@ -5880,9 +5810,9 @@
     ]
   },
   {
-    "id": "SOGANG-V095",
+    "id": "SOGANG-V094",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "신학적 인간학 (HFS2002)",
     "instructor": "최우혁",
     "year": 2020,
@@ -5950,9 +5880,9 @@
     ]
   },
   {
-    "id": "SOGANG-V096",
+    "id": "SOGANG-V095",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "자연계 글쓰기",
     "instructor": "권미란",
     "year": 2020,
@@ -6020,9 +5950,9 @@
     ]
   },
   {
-    "id": "SOGANG-V097",
+    "id": "SOGANG-V096",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "한국제도사 (HIS3044)",
     "instructor": "장준호",
     "year": 2019,
@@ -6090,9 +6020,9 @@
     ]
   },
   {
-    "id": "SOGANG-V098",
+    "id": "SOGANG-V097",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "기본영어 (LCU4103)",
     "instructor": "이주영",
     "year": 2018,
@@ -6160,9 +6090,9 @@
     ]
   },
   {
-    "id": "SOGANG-V099",
+    "id": "SOGANG-V098",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "읽기와 쓰기 (COR1001)",
     "instructor": "권미란",
     "year": 2018,
@@ -6230,9 +6160,9 @@
     ]
   },
   {
-    "id": "SOGANG-V100",
+    "id": "SOGANG-V099",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "논리와비판적사고 (ETS2002)",
     "instructor": "김영건",
     "year": 2017,
@@ -6300,9 +6230,9 @@
     ]
   },
   {
-    "id": "SOGANG-V101",
+    "id": "SOGANG-V100",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "필드골프Ⅰ (SPM3104)",
     "instructor": "최희남",
     "year": 2014,
@@ -6370,9 +6300,9 @@
     ]
   },
   {
-    "id": "SOGANG-V102",
+    "id": "SOGANG-V101",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "교육철학 및 교육사 (EDU2002)",
     "instructor": "한석훈",
     "year": 2013,
@@ -6440,9 +6370,9 @@
     ]
   },
   {
-    "id": "SOGANG-V103",
+    "id": "SOGANG-V102",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "라켓볼 (SPM3110)",
     "instructor": "Choi Daihyuk",
     "year": 2013,
@@ -6510,9 +6440,9 @@
     ]
   },
   {
-    "id": "SOGANG-V104",
+    "id": "SOGANG-V103",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "이탈리아사회와문화 (LCU4029)",
     "instructor": "Maria Adorno",
     "year": 2013,
@@ -6580,9 +6510,9 @@
     ]
   },
   {
-    "id": "SOGANG-V105",
+    "id": "SOGANG-V104",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "인간성장론 (SHU 4055)",
     "instructor": "정유성",
     "year": 2013,
@@ -6650,9 +6580,9 @@
     ]
   },
   {
-    "id": "SOGANG-V106",
+    "id": "SOGANG-V105",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "세계대전의 이해 (SHU 4052)",
     "instructor": "이근욱",
     "year": 2013,
@@ -6720,9 +6650,9 @@
     ]
   },
   {
-    "id": "SOGANG-V107",
+    "id": "SOGANG-V106",
     "school": "SOGANG",
-    "department": "Sogang OCW category: General Education",
+    "department": "서강대 OCW 교양",
     "course": "인간과 인성",
     "instructor": "이재성",
     "year": 2011,

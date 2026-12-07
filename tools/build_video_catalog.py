@@ -10,7 +10,8 @@ import sys
 
 sys.dont_write_bytecode = True
 
-from ingest_video_research import (ROOT, SCHOOLS, VERIFIED, print_term, youtube_identity)
+from ingest_video_research import (RESEARCH_ANNOTATION, ROOT, SCHOOLS, VERIFIED, print_term,
+                                   youtube_identity)
 
 
 STATUSES = {
@@ -33,7 +34,7 @@ ICONS = {"playback_verified": "▶", "media_reachable": "🔗"}
 HOSTS = {"youtube": "YouTube", "university_host": "대학 서버·OCW"}
 ACCESS = {"no_login": "로그인 없이 무료", "free_signup": "무료 가입"}
 README_MARKER = "<!-- video-tier-counts -->"
-VIEW_NOTE_LENGTH = 40
+VIEW_NOTE_LENGTH = 80
 
 # Order matters for overlapping subjects, such as programming in a business course.
 FIELDS = (
@@ -124,7 +125,8 @@ def escape(label):
 
 def display_note(note):
     if len(note) > VIEW_NOTE_LENGTH:
-        note = note[:VIEW_NOTE_LENGTH - 1].rstrip() + "…"
+        boundary = re.match(rf"(?s)^.{{1,{VIEW_NOTE_LENGTH - 1}}}(?=\s)", note)
+        note = (boundary[0].rstrip() if boundary else "") + "…"
     return escape(note)
 
 
@@ -232,6 +234,10 @@ def secondary_view(records):
 def generate(materials, videos):
     primary, secondary = partition(materials, videos)
     check_identity(primary, secondary)
+    for row in primary + secondary:
+        for field in ("instructor", "department", "course"):
+            if RESEARCH_ANNOTATION.search(row.get(field) or ""):
+                raise ValueError(f"Research annotation in {field} on {row['id']}")
     outputs = {"catalog/videos.md": primary_view(primary),
                "catalog/materials-only.md": secondary_view(secondary)}
     for school in SCHOOLS:

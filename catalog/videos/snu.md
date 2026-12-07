@@ -21,4 +21,4 @@
 
 ### 서울대
 
-- <a id="snu-c094"></a>서울대 · 다변량분석 및 실습 · 정성규 · 2021 가을 · YouTube · ▶ · 로그인 없이 무료 · [1강 다변량 자료 탐색](https://www.youtube.com/watch?v=UdiIolIT3HU) / [2강 다변량 자료 변환 I](https://www.youtube.com/watch?v=ax0mdXuW1gM) / [재생목록](https://www.youtube.com/playlist?list=PLXgVK0KVZjzMMnCZmZR6DmPsp5ResfZxg) · 영상의 정확한 촬영 학기는 인덱스에서 분리 확인되지 않음. Pitt 시…
+- <a id="snu-c094"></a>서울대 · 다변량분석 및 실습 · 정성규 · 2021 가을 · YouTube · ▶ · 로그인 없이 무료 · [1강 다변량 자료 탐색](https://www.youtube.com/watch?v=UdiIolIT3HU) / [2강 다변량 자료 변환 I](https://www.youtube.com/watch?v=ax0mdXuW1gM) / [재생목록](https://www.youtube.com/playlist?list=PLXgVK0KVZjzMMnCZmZR6DmPsp5ResfZxg) · 영상의 정확한 촬영 학기는 인덱스에서 분리 확인되지 않음. Pitt 시절 과목은 제외.

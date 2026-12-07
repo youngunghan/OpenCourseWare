@@ -2203,13 +2203,13 @@
   {
     "id": "KOREA-V040",
     "school": "KOREA",
-    "department": "인문과학 >인문과학기타 >심리학",
+    "department": null,
     "course": "기억심리학",
     "instructor": "남기춘",
     "year": 2021,
     "semester": 1,
     "term": "2021-1",
-    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2247,7 +2247,7 @@
       "https://www.youtube.com/watch?v=JvW3eW6bKQA",
       "https://www.youtube.com/watch?v=v-u3ZkfZlgs"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-001",
     "offering_key": [
@@ -2260,13 +2260,13 @@
   {
     "id": "KOREA-V041",
     "school": "KOREA",
-    "department": "인문과학 >인문과학기타 >인문학",
+    "department": null,
     "course": "인문융합세미나",
     "instructor": "박대재",
     "year": 2021,
     "semester": 2,
     "term": "2021-2",
-    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2304,7 +2304,7 @@
       "https://www.youtube.com/watch?v=5wWAoN5fWy0",
       "https://www.youtube.com/watch?v=Wx-anw4jkWI"
     ],
-    "notes": "고려대 열린강좌에서 중복을 제외한 8개 녹화를 확인했습니다. 회차 표시는 실제 영상 제목을 따릅니다.",
+    "notes": "고려대 열린강좌에서 중복을 제외한 8개 녹화를 확인했습니다. 회차 표시는 실제 영상 제목을 따릅니다. · 녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-002",
     "offering_key": [
@@ -2317,13 +2317,13 @@
   {
     "id": "KOREA-V042",
     "school": "KOREA",
-    "department": "인문과학 >언어ㆍ문학 >러시아어문학",
+    "department": null,
     "course": "러시아문학사 I",
     "instructor": "최정현",
     "year": 2021,
     "semester": 1,
     "term": "2021-1",
-    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2361,7 +2361,7 @@
       "https://www.youtube.com/watch?v=igmv11Q4GCs",
       "https://www.youtube.com/watch?v=Qg6OfpAvsjE"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-003",
     "offering_key": [
@@ -2374,13 +2374,13 @@
   {
     "id": "KOREA-V043",
     "school": "KOREA",
-    "department": "사회과학 >사회과학기타 >사회학",
+    "department": null,
     "course": "사회심리학",
     "instructor": "윤인진",
     "year": 2020,
     "semester": 1,
     "term": "2020-1",
-    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2419,7 +2419,7 @@
       "https://www.youtube.com/watch?v=2K4jb4vSQIc",
       "https://www.youtube.com/watch?v=nG8AlL6AFDA"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-005",
     "offering_key": [
@@ -2432,13 +2432,13 @@
   {
     "id": "KOREA-V044",
     "school": "KOREA",
-    "department": "사회과학 >사회과학기타 >사회학",
+    "department": null,
     "course": "국제이주와 다문화사회",
     "instructor": "윤인진",
     "year": 2020,
     "semester": 2,
     "term": "2020-2",
-    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2476,7 +2476,7 @@
       "https://www.youtube.com/watch?v=EukQeia6lS8",
       "https://www.youtube.com/watch?v=999I0vdKYCE"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-008",
     "offering_key": [
@@ -2489,13 +2489,13 @@
   {
     "id": "KOREA-V045",
     "school": "KOREA",
-    "department": "사회과학 >사회과학기타 >사회학",
+    "department": null,
     "course": "환경사회학",
     "instructor": "장신옥",
     "year": 2017,
     "semester": 1,
     "term": "2017-1",
-    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2533,7 +2533,7 @@
       "https://www.youtube.com/watch?v=1u91_5XACEI",
       "https://www.youtube.com/watch?v=9s466umrCfQ"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-015",
     "offering_key": [
@@ -2546,13 +2546,13 @@
   {
     "id": "KOREA-V046",
     "school": "KOREA",
-    "department": "사회과학 >사회과학기타 >사회학",
+    "department": null,
     "course": "세계의 디아스포라",
     "instructor": "윤인진",
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2590,7 +2590,7 @@
       "https://www.youtube.com/watch?v=wR2RJ8kRXQM",
       "https://www.youtube.com/watch?v=C7oBp4HpDQ0"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-016",
     "offering_key": [
@@ -2603,13 +2603,13 @@
   {
     "id": "KOREA-V047",
     "school": "KOREA",
-    "department": "사회과학 >법률 >국제법학",
+    "department": null,
     "course": "국제영문계약실무",
     "instructor": "박경신, 전상민",
     "year": 2014,
     "semester": 2,
     "term": "2014-2",
-    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2647,7 +2647,7 @@
       "https://www.youtube.com/watch?v=aBg6mHNrwss",
       "https://www.youtube.com/watch?v=UzMuSFGTlKA"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-026",
     "offering_key": [
@@ -2660,13 +2660,13 @@
   {
     "id": "KOREA-V048",
     "school": "KOREA",
-    "department": "사회과학 >사회과학기타 >사회학",
+    "department": null,
     "course": "사회심리학",
     "instructor": "윤인진",
     "year": 2014,
     "semester": 2,
     "term": "2014-2",
-    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2704,7 +2704,7 @@
       "https://www.youtube.com/watch?v=gFBGKszQ_c8",
       "https://www.youtube.com/watch?v=irv_w3HUKxo"
     ],
-    "notes": "중복을 제외한 21개 녹화입니다. 공개 목록은 3주차부터 시작합니다.",
+    "notes": "중복을 제외한 21개 녹화입니다. 공개 목록은 3주차부터 시작합니다. · 녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-030",
     "offering_key": [
@@ -2717,13 +2717,13 @@
   {
     "id": "KOREA-V049",
     "school": "KOREA",
-    "department": "인문과학 >언어ㆍ문학 >한문학",
+    "department": null,
     "course": "생활한자",
     "instructor": "백진우",
     "year": 2014,
     "semester": 2,
     "term": "2014-2",
-    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2761,7 +2761,7 @@
       "https://www.youtube.com/watch?v=o-x99uu-2QU",
       "https://www.youtube.com/watch?v=1H5eaP3_t24"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-031",
     "offering_key": [
@@ -2774,13 +2774,13 @@
   {
     "id": "KOREA-V050",
     "school": "KOREA",
-    "department": "사회과학 >법률 >사회법학",
+    "department": null,
     "course": "사회적 이슈와 인권",
     "instructor": "이준일",
     "year": 2013,
     "semester": 2,
     "term": "2013-2",
-    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2818,7 +2818,7 @@
       "https://www.youtube.com/watch?v=N6NZgBZMWlw",
       "https://www.youtube.com/watch?v=nEFq6jhVAfs"
     ],
-    "notes": "KOCW에 표시된 학기는 게시 시점입니다. 녹화 학기는 회차 제목을 따릅니다.",
+    "notes": "KOCW에 표시된 학기는 게시 시점입니다. 녹화 학기는 회차 제목을 따릅니다. · 녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-032",
     "offering_key": [
@@ -2831,13 +2831,151 @@
   {
     "id": "KOREA-V051",
     "school": "KOREA",
+    "department": null,
+    "course": "러시아 명작의 이해",
+    "instructor": null,
+    "year": 2026,
+    "semester": 1,
+    "term": "2026-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/watch?v=PxrFVbqV73s",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "러시아 명작의 이해 2주차 1차시",
+        "url": "https://www.youtube.com/watch?v=PxrFVbqV73s",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2a-033"
+      },
+      {
+        "label": "러시아 명작의 이해 2주차 2차시",
+        "url": "https://www.youtube.com/watch?v=ZiIX2YZ2Kfc",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2a-033"
+      },
+      {
+        "label": "러시아 명작의 이해 3주차 1차시",
+        "url": "https://www.youtube.com/watch?v=ZT7Ir5wPxjc",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2a-033"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/watch?v=PxrFVbqV73s",
+      "https://www.youtube.com/watch?v=ZiIX2YZ2Kfc",
+      "https://www.youtube.com/watch?v=ZT7Ir5wPxjc"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2a-033",
+    "offering_key": [
+      "KOREA",
+      "러시아명작의이해",
+      "2026-1",
+      "https://www.youtube.com/watch?v=PxrFVbqV73s"
+    ]
+  },
+  {
+    "id": "KOREA-V052",
+    "school": "KOREA",
+    "department": null,
+    "course": "부모되기교육",
+    "instructor": null,
+    "year": 2026,
+    "semester": 1,
+    "term": "2026-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/watch?v=2zl4cQKYHFo",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "부모되기교육 2주차 1차시",
+        "url": "https://www.youtube.com/watch?v=2zl4cQKYHFo",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2a-034"
+      },
+      {
+        "label": "부모되기교육 2주차 2차시",
+        "url": "https://www.youtube.com/watch?v=M8b9j-lr-MQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2a-034"
+      },
+      {
+        "label": "부모되기교육 3주차 1차시",
+        "url": "https://www.youtube.com/watch?v=hV3i2cxdoX0",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2026-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2a-034"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/watch?v=2zl4cQKYHFo",
+      "https://www.youtube.com/watch?v=M8b9j-lr-MQ",
+      "https://www.youtube.com/watch?v=hV3i2cxdoX0"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2a-034",
+    "offering_key": [
+      "KOREA",
+      "부모되기교육",
+      "2026-1",
+      "https://www.youtube.com/watch?v=2zl4cQKYHFo"
+    ]
+  },
+  {
+    "id": "KOREA-V053",
+    "school": "KOREA",
     "department": "물리학과",
     "course": "일반물리학및연습2",
-    "instructor": "최춘곤 (as written on k-class; the YouTube title and other KU physics courses give 최준곤)",
+    "instructor": "최준곤",
     "year": 2023,
     "semester": 2,
     "term": "2023-2",
-    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2887,18 +3025,18 @@
       "https://www.youtube.com/watch?v=XUWD5sJ5ceA",
       "https://www.youtube.com/watch?v=YbPe3IjQVkk"
     ],
-    "notes": "",
+    "notes": "k-class 표기: 최춘곤 · 녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-035",
     "offering_key": [
       "KOREA",
       "일반물리학및연습2",
       "2023-2",
-      "최춘곤"
+      "최준곤"
     ]
   },
   {
-    "id": "KOREA-V052",
+    "id": "KOREA-V054",
     "school": "KOREA",
     "department": "영어영문학과",
     "course": "근대영문학의흐름",
@@ -2968,7 +3106,7 @@
     ]
   },
   {
-    "id": "KOREA-V053",
+    "id": "KOREA-V055",
     "school": "KOREA",
     "department": "물리학과",
     "course": "양자역학II",
@@ -3038,15 +3176,15 @@
     ]
   },
   {
-    "id": "KOREA-V054",
+    "id": "KOREA-V056",
     "school": "KOREA",
-    "department": "(not stated; k-class category 자연과학)",
+    "department": null,
     "course": "일반 역학",
     "instructor": "최준곤",
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "university_host",
     "access": "no_login",
@@ -3097,7 +3235,7 @@
       "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=b7ef48e6-0391-4fdb-9fb7-f8cd24c56f88",
       "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=62c7ea59-0aa1-4427-89a6-8d3cb5675364"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-038",
     "offering_key": [
@@ -3108,7 +3246,7 @@
     ]
   },
   {
-    "id": "KOREA-V055",
+    "id": "KOREA-V057",
     "school": "KOREA",
     "department": "물리학과",
     "course": "양자역학 2",
@@ -3178,7 +3316,7 @@
     ]
   },
   {
-    "id": "KOREA-V056",
+    "id": "KOREA-V058",
     "school": "KOREA",
     "department": "법학전문대학원",
     "course": "민법 일반 이론 (과학기술과 법)",
@@ -3186,7 +3324,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "recording_term_evidence": "녹화 날짜 기준",
     "kind": "course_recording",
     "host": "university_host",
     "access": "no_login",
@@ -3237,7 +3375,7 @@
       "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=0192d094-4fc7-48db-b5fc-6c87fa734910",
       "https://k-class.korea.ac.kr/mod/vod/embeded.php?uuid=1489eb7c-9ec3-483f-be60-39898954ad26"
     ],
-    "notes": "",
+    "notes": "녹화 날짜 기준",
     "reason": "admitted",
     "source_ref": "b2a-040",
     "offering_key": [

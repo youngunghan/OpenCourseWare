@@ -149,7 +149,7 @@
     "school": "KAIST",
     "department": "전기및전자공학부 (School of Electrical Engineering)",
     "course": "Signal Integrity (class lectures)",
-    "instructor": "Joungho Kim (김정호) (inferred from TERA lab channel)",
+    "instructor": null,
     "year": 2022,
     "semester": 1,
     "term": "2022-1",
@@ -210,7 +210,7 @@
       "KAIST",
       "signalintegrityclasslectures",
       "2022-1",
-      "jounghokim"
+      "https://www.youtube.com/watch?v=7pYQN6MW2Ns"
     ]
   },
   {
