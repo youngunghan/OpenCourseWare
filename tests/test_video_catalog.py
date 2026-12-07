@@ -642,10 +642,11 @@ class VideoCatalogTests(unittest.TestCase):
         self.assertEqual(build.display_note("가" * 75 + " 가나다라 다음 단어"), "가" * 75 + "…")
         self.assertEqual(build.display_note("가" * 80), "가" * 80)
 
-    def test_v10_manifest_includes_both_addenda(self):
+    def test_v11_manifest_includes_all_three_addenda(self):
         digest, _, _, _ = ingest.load_batch2(INBOX_B2)
-        self.assertEqual(digest, "0ddd93a71b6488159a4f674e28b92fc485d6ade317b18fac4319765d2ee7bf31")
-        self.assertLessEqual({"B2-L0-plan-v9.md", "B2-L0-plan-v10.md"}, ingest.INPUTS_B2)
+        self.assertEqual(digest, "c33c27b9e875d316f7104e0fc1d581b02022e5eda794468c89f5d1801ad8954f")
+        self.assertLessEqual({"B2-L0-plan-v9.md", "B2-L0-plan-v10.md", "B2-L0-plan-v11.md"},
+                             ingest.INPUTS_B2)
 
     def test_v10_explicit_season_label_uses_recording_window(self):
         evidence = ingest.Evidence({}, {}, {}, {}, {}, {}, batch=2)
@@ -663,34 +664,52 @@ class VideoCatalogTests(unittest.TestCase):
                 term, _, unclear = ingest.batch2_recording_term("test", raw, evidence, [])
                 self.assertEqual((term, unclear), (expected, False))
 
-    def test_v10_unlabeled_boundary_dates_require_support_for_card_term(self):
+    def test_v11_unlabeled_boundary_dates_support_regular_terms(self):
         ref = "test"
         accepted = {"verdict": "accept", "school_ok": True, "regular_course_ok": True, "access_ok": True}
         evidence = ingest.Evidence({}, {}, {}, {}, {}, {}, batch=2)
-        for card_term, boundary, supporting, conflicting in (
-            ("2015-1", "20150625", "20150520", "20150701"),
-            ("2015-2", "20151210", "20151120", "20160115"),
+        for card_term, boundary, supporting, conflicting, other_term in (
+            ("2015-1", "20150625", "20150520", "20150701", "2015-2"),
+            ("2015-2", "20151210", "20151120", "20160115", "2015-1"),
         ):
-            for other, check_term, expected in (
-                (None, None, "unknown"),
-                (None, card_term, card_term),
-                (supporting, None, card_term),
-                (conflicting, None, "unknown"),
-                (conflicting, card_term, card_term),
+            for term, other, check_term, expected in (
+                (card_term, None, None, card_term),
+                (card_term, None, card_term, card_term),
+                (card_term, supporting, None, card_term),
+                (card_term, conflicting, None, "unknown"),
+                (card_term, conflicting, card_term, card_term),
+                (other_term, None, None, "unknown"),
+                (other_term, None, other_term, other_term),
             ):
-                with self.subTest(card_term=card_term, other=other, check_term=check_term):
+                with self.subTest(term=term, boundary=boundary, other=other, check_term=check_term):
                     quoted = f'"{boundary} 회차"' + (f', "{other} 회차"' if other else "")
-                    raw = {"term": card_term, "term_evidence": f"episode titles {quoted}"}
+                    raw = {"term": term, "term_evidence": f"episode titles {quoted}"}
                     evidence.checks[ref] = accepted | {"term": check_term} if check_term else {}
                     self.assertEqual(ingest.batch2_recording_term(ref, raw, evidence, []),
                                      (expected, "", expected == "unknown"))
 
-        _, candidates, evidence, failures = ingest.load_batch2(INBOX_B2)
+    def test_v11_frozen_boundary_recordings_publish_and_cross_term_dates_hold(self):
+        terms = {
+            "b2b-042": "2015-2", "b2b-066": "2015-1", "b2b-070": "2015-1", "b2b-072": "2015-1",
+            "b2b-074": "2015-1", "b2b-090": "2015-1", "b2b-091": "2015-1", "b2b-092": "2015-1",
+        }
+        outputs = ingest.ingest(INBOX, inbox_b2=INBOX_B2)
+        research = json.loads(outputs[ingest.EXPORT_B2])["records"]
+        public = json.loads(outputs["data/videos/hanyang.json"])
+        self.assertEqual({row["ref"]: (row["outcome"], row["recording_term"])
+                          for row in research if row["ref"] in terms},
+                         {ref: ("admitted_new", term) for ref, term in terms.items()})
+        self.assertEqual({row["source_ref"]: (row["term"], row["notes"])
+                          for row in public if row["source_ref"] in terms},
+                         {ref: (term, "") for ref, term in terms.items()})
+
         ref = "b2b-066"
-        record, row = ingest.candidate_record(ref, candidates[ref], evidence, failures, {})
-        self.assertIsNone(record)
+        _, candidates, evidence, failures = ingest.load_batch2(INBOX_B2)
+        card = candidates[ref] | {"term_evidence": 'episode titles "20150609 첫 회차", "20151210 마지막 회차"'}
+        record, row = ingest.candidate_record(ref, card, evidence, failures, {})
         self.assertEqual((row["outcome"], row["reason"], row["recording_term"]),
                          ("held", "held_identity_ambiguous", "unknown"))
+        self.assertIsNone(record)
 
     def test_v10_recording_date_note_requires_term_replacement(self):
         _, candidates, evidence, failures = ingest.load_batch2(INBOX_B2)

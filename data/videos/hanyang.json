@@ -3663,6 +3663,76 @@
   {
     "id": "HANYANG-V053",
     "school": "HANYANG",
+    "department": "사회과학 >사회과학기타 >정치외교학",
+    "course": "정치와 사회",
+    "instructor": "윤근로",
+    "year": 2015,
+    "semester": 2,
+    "term": "2015-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygVvBIM5iJAJZGxDkbiPBEa",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygVvBIM5iJAJZGxDkbiPBEa",
+    "episodes": [
+      {
+        "label": "20151222 PoliticsandSociety",
+        "url": "https://www.youtube.com/watch?v=7IlEeP4YJqI",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-042"
+      },
+      {
+        "label": "20151223 PoliticsandSociety",
+        "url": "https://www.youtube.com/watch?v=Id6CZD83cP0",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-042"
+      },
+      {
+        "label": "20151224 PoliticsandSociety",
+        "url": "https://www.youtube.com/watch?v=9JYqfqtejEw",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-042"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLSN_PltQeOygVvBIM5iJAJZGxDkbiPBEa",
+      "https://www.youtube.com/watch?v=7IlEeP4YJqI",
+      "https://www.youtube.com/watch?v=Id6CZD83cP0",
+      "https://www.youtube.com/watch?v=9JYqfqtejEw"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2b-042",
+    "offering_key": [
+      "HANYANG",
+      "정치와사회",
+      "2015-2",
+      "윤근로"
+    ]
+  },
+  {
+    "id": "HANYANG-V054",
+    "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "계량경제입문",
     "instructor": "전부일",
@@ -3731,7 +3801,7 @@
     ]
   },
   {
-    "id": "HANYANG-V054",
+    "id": "HANYANG-V055",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "재무경제 2",
@@ -3801,7 +3871,7 @@
     ]
   },
   {
-    "id": "HANYANG-V055",
+    "id": "HANYANG-V056",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >연극영화 >연극영화학",
     "course": "서양연극사2",
@@ -3871,7 +3941,7 @@
     ]
   },
   {
-    "id": "HANYANG-V056",
+    "id": "HANYANG-V057",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "재료역학",
@@ -3941,7 +4011,7 @@
     ]
   },
   {
-    "id": "HANYANG-V057",
+    "id": "HANYANG-V058",
     "school": "HANYANG",
     "department": "",
     "course": "건물유체 및 열역학",
@@ -4011,7 +4081,7 @@
     ]
   },
   {
-    "id": "HANYANG-V058",
+    "id": "HANYANG-V059",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "채권론",
@@ -4081,7 +4151,7 @@
     ]
   },
   {
-    "id": "HANYANG-V059",
+    "id": "HANYANG-V060",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >사회체육학",
     "course": "스포츠와 법",
@@ -4151,7 +4221,7 @@
     ]
   },
   {
-    "id": "HANYANG-V060",
+    "id": "HANYANG-V061",
     "school": "HANYANG",
     "department": "",
     "course": "국제관계이론",
@@ -4221,7 +4291,7 @@
     ]
   },
   {
-    "id": "HANYANG-V061",
+    "id": "HANYANG-V062",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "금융공학실습",
@@ -4291,7 +4361,7 @@
     ]
   },
   {
-    "id": "HANYANG-V062",
+    "id": "HANYANG-V063",
     "school": "HANYANG",
     "department": "공학 >정밀ㆍ에너지 >신소재공학",
     "course": "재료과학1",
@@ -4361,7 +4431,7 @@
     ]
   },
   {
-    "id": "HANYANG-V063",
+    "id": "HANYANG-V064",
     "school": "HANYANG",
     "department": "사회과학 >법률 >공법학",
     "course": "행정법학2",
@@ -4431,7 +4501,7 @@
     ]
   },
   {
-    "id": "HANYANG-V064",
+    "id": "HANYANG-V065",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >국어국문학",
     "course": "한국어 의미론",
@@ -4501,7 +4571,7 @@
     ]
   },
   {
-    "id": "HANYANG-V065",
+    "id": "HANYANG-V066",
     "school": "HANYANG",
     "department": "자연과학 >생물ㆍ화학ㆍ환경 >화학",
     "course": "일반화학 및 실험2",
@@ -4571,7 +4641,7 @@
     ]
   },
   {
-    "id": "HANYANG-V066",
+    "id": "HANYANG-V067",
     "school": "HANYANG",
     "department": "인문과학 >인문과학기타 >유럽학",
     "course": "유럽영상문화",
@@ -4641,7 +4711,7 @@
     ]
   },
   {
-    "id": "HANYANG-V067",
+    "id": "HANYANG-V068",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어학",
     "course": "영어학특강",
@@ -4711,7 +4781,7 @@
     ]
   },
   {
-    "id": "HANYANG-V068",
+    "id": "HANYANG-V069",
     "school": "HANYANG",
     "department": "공학 >기계ㆍ금속 >기계공학",
     "course": "설비공학",
@@ -4781,7 +4851,7 @@
     ]
   },
   {
-    "id": "HANYANG-V069",
+    "id": "HANYANG-V070",
     "school": "HANYANG",
     "department": "사회과학 >법률 >공법학",
     "course": "민사법실무2",
@@ -4851,7 +4921,7 @@
     ]
   },
   {
-    "id": "HANYANG-V070",
+    "id": "HANYANG-V071",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
     "course": "무용미학",
@@ -4921,7 +4991,7 @@
     ]
   },
   {
-    "id": "HANYANG-V071",
+    "id": "HANYANG-V072",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >독어독문학",
     "course": "디지털 예술과 문화",
@@ -4991,7 +5061,7 @@
     ]
   },
   {
-    "id": "HANYANG-V072",
+    "id": "HANYANG-V073",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
     "course": "동양의 전통과 예술이론",
@@ -5061,7 +5131,7 @@
     ]
   },
   {
-    "id": "HANYANG-V073",
+    "id": "HANYANG-V074",
     "school": "HANYANG",
     "department": "의약학 >간호 >간호학",
     "course": "기본간호학 및 실습2",
@@ -5131,7 +5201,7 @@
     ]
   },
   {
-    "id": "HANYANG-V074",
+    "id": "HANYANG-V075",
     "school": "HANYANG",
     "department": "자연과학 >생활과학 >의류학",
     "course": "CAD 및 그래픽스2",
@@ -5201,7 +5271,7 @@
     ]
   },
   {
-    "id": "HANYANG-V075",
+    "id": "HANYANG-V076",
     "school": "HANYANG",
     "department": "공학 >기계ㆍ금속 >기계공학",
     "course": "재료역학1",
@@ -5271,7 +5341,77 @@
     ]
   },
   {
-    "id": "HANYANG-V076",
+    "id": "HANYANG-V077",
+    "school": "HANYANG",
+    "department": "공학 >전기ㆍ전자 >전기공학",
+    "course": "전기공학",
+    "instructor": "박관규",
+    "year": 2015,
+    "semester": 1,
+    "term": "2015-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygzwefBWg31Mu9AnMto0nsm",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygzwefBWg31Mu9AnMto0nsm",
+    "episodes": [
+      {
+        "label": "20150609 전기공학",
+        "url": "https://www.youtube.com/watch?v=e4yc8hi4Udo",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-066"
+      },
+      {
+        "label": "20150604 전기공학",
+        "url": "https://www.youtube.com/watch?v=lcxhbXI8UQs",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-066"
+      },
+      {
+        "label": "20150602 전기공학",
+        "url": "https://www.youtube.com/watch?v=RgWbSVR30XE",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-066"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLSN_PltQeOygzwefBWg31Mu9AnMto0nsm",
+      "https://www.youtube.com/watch?v=e4yc8hi4Udo",
+      "https://www.youtube.com/watch?v=lcxhbXI8UQs",
+      "https://www.youtube.com/watch?v=RgWbSVR30XE"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2b-066",
+    "offering_key": [
+      "HANYANG",
+      "전기공학",
+      "2015-1",
+      "박관규"
+    ]
+  },
+  {
+    "id": "HANYANG-V078",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >회계학",
     "course": "재무사례연구",
@@ -5341,7 +5481,7 @@
     ]
   },
   {
-    "id": "HANYANG-V077",
+    "id": "HANYANG-V079",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >회계학",
     "course": "채권금융론",
@@ -5398,7 +5538,7 @@
     ]
   },
   {
-    "id": "HANYANG-V078",
+    "id": "HANYANG-V080",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "영어사연구",
@@ -5442,7 +5582,51 @@
     ]
   },
   {
-    "id": "HANYANG-V079",
+    "id": "HANYANG-V081",
+    "school": "HANYANG",
+    "department": "공학 >토목ㆍ도시 >토목공학",
+    "course": "철근콘크리트",
+    "instructor": "조병완",
+    "year": 2015,
+    "semester": 1,
+    "term": "2015-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyi5zpAFVZM2b2IjLA6j5PX3",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyi5zpAFVZM2b2IjLA6j5PX3",
+    "episodes": [
+      {
+        "label": "20150609 철근콘크리트",
+        "url": "https://www.youtube.com/watch?v=TR_MIiEjR7c",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-070"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLSN_PltQeOyi5zpAFVZM2b2IjLA6j5PX3",
+      "https://www.youtube.com/watch?v=TR_MIiEjR7c"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2b-070",
+    "offering_key": [
+      "HANYANG",
+      "철근콘크리트",
+      "2015-1",
+      "조병완"
+    ]
+  },
+  {
+    "id": "HANYANG-V082",
     "school": "HANYANG",
     "department": "",
     "course": "품질경영",
@@ -5486,7 +5670,51 @@
     ]
   },
   {
-    "id": "HANYANG-V080",
+    "id": "HANYANG-V083",
+    "school": "HANYANG",
+    "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
+    "course": "서양의 전통과 예술이론",
+    "instructor": "최문애",
+    "year": 2015,
+    "semester": 1,
+    "term": "2015-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyjhviirE4g8Q0uIZuq9vxRo",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyjhviirE4g8Q0uIZuq9vxRo",
+    "episodes": [
+      {
+        "label": "20150609 서양의전통과예술이론",
+        "url": "https://www.youtube.com/watch?v=Ms2sq3JvnPA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-072"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLSN_PltQeOyjhviirE4g8Q0uIZuq9vxRo",
+      "https://www.youtube.com/watch?v=Ms2sq3JvnPA"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2b-072",
+    "offering_key": [
+      "HANYANG",
+      "서양의전통과예술이론",
+      "2015-1",
+      "최문애"
+    ]
+  },
+  {
+    "id": "HANYANG-V084",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >연극영화 >연극영화학",
     "course": "서양연극사1",
@@ -5530,7 +5758,51 @@
     ]
   },
   {
-    "id": "HANYANG-V081",
+    "id": "HANYANG-V085",
+    "school": "HANYANG",
+    "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
+    "course": "무형문화재 춤분석",
+    "instructor": "김윤지",
+    "year": 2015,
+    "semester": 1,
+    "term": "2015-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyh3MIaW1TrWpvevXG9m-8uE",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyh3MIaW1TrWpvevXG9m-8uE",
+    "episodes": [
+      {
+        "label": "20150609 무형문화재춤분석",
+        "url": "https://www.youtube.com/watch?v=2nWBPrduDqA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-074"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLSN_PltQeOyh3MIaW1TrWpvevXG9m-8uE",
+      "https://www.youtube.com/watch?v=2nWBPrduDqA"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2b-074",
+    "offering_key": [
+      "HANYANG",
+      "무형문화재춤분석",
+      "2015-1",
+      "김윤지"
+    ]
+  },
+  {
+    "id": "HANYANG-V086",
     "school": "HANYANG",
     "department": "공학 >토목ㆍ도시 >토목공학",
     "course": "해안 및 항만공학과 실험",
@@ -5574,7 +5846,7 @@
     ]
   },
   {
-    "id": "HANYANG-V082",
+    "id": "HANYANG-V087",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >스포츠마케팅학",
     "course": "스포츠와 미디어",
@@ -5618,7 +5890,7 @@
     ]
   },
   {
-    "id": "HANYANG-V083",
+    "id": "HANYANG-V088",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
     "course": "무용의 이해",
@@ -5662,7 +5934,7 @@
     ]
   },
   {
-    "id": "HANYANG-V084",
+    "id": "HANYANG-V089",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
     "course": "동양무용사",
@@ -5706,7 +5978,7 @@
     ]
   },
   {
-    "id": "HANYANG-V085",
+    "id": "HANYANG-V090",
     "school": "HANYANG",
     "department": "공학 >전기ㆍ전자 >전기공학",
     "course": "현대물리학",
@@ -5750,7 +6022,7 @@
     ]
   },
   {
-    "id": "HANYANG-V086",
+    "id": "HANYANG-V091",
     "school": "HANYANG",
     "department": "공학 >토목ㆍ도시 >도시공학",
     "course": "환경공학개론",
@@ -5794,7 +6066,7 @@
     ]
   },
   {
-    "id": "HANYANG-V087",
+    "id": "HANYANG-V092",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >한국어학",
     "course": "대화와 텍스트 분석",
@@ -5838,7 +6110,7 @@
     ]
   },
   {
-    "id": "HANYANG-V088",
+    "id": "HANYANG-V093",
     "school": "HANYANG",
     "department": "사회과학 >법률 >공법학",
     "course": "행정법학1",
@@ -5882,7 +6154,7 @@
     ]
   },
   {
-    "id": "HANYANG-V089",
+    "id": "HANYANG-V094",
     "school": "HANYANG",
     "department": "자연과학 >생물ㆍ화학ㆍ환경 >생화학",
     "course": "일반화학 및 실험1",
@@ -5926,7 +6198,7 @@
     ]
   },
   {
-    "id": "HANYANG-V090",
+    "id": "HANYANG-V095",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "영어의 역사와 문화",
@@ -5970,7 +6242,7 @@
     ]
   },
   {
-    "id": "HANYANG-V091",
+    "id": "HANYANG-V096",
     "school": "HANYANG",
     "department": "공학 >정밀ㆍ에너지 >원자력공학",
     "course": "신뢰성 공학",
@@ -6014,7 +6286,7 @@
     ]
   },
   {
-    "id": "HANYANG-V092",
+    "id": "HANYANG-V097",
     "school": "HANYANG",
     "department": "공학 >기계ㆍ금속 >기계공학",
     "course": "재료역학2",
@@ -6058,7 +6330,7 @@
     ]
   },
   {
-    "id": "HANYANG-V093",
+    "id": "HANYANG-V098",
     "school": "HANYANG",
     "department": "",
     "course": "민사법실무1",
@@ -6102,7 +6374,7 @@
     ]
   },
   {
-    "id": "HANYANG-V094",
+    "id": "HANYANG-V099",
     "school": "HANYANG",
     "department": "사회과학 >법률 >사법학",
     "course": "민법1",
@@ -6146,7 +6418,7 @@
     ]
   },
   {
-    "id": "HANYANG-V095",
+    "id": "HANYANG-V100",
     "school": "HANYANG",
     "department": "자연과학 >생활과학 >의류학",
     "course": "디지털디자인1",
@@ -6190,7 +6462,139 @@
     ]
   },
   {
-    "id": "HANYANG-V096",
+    "id": "HANYANG-V101",
+    "school": "HANYANG",
+    "department": "사회과학 >경영ㆍ경제 >경영학",
+    "course": "글로벌 금융 커뮤니케이션",
+    "instructor": "김일선",
+    "year": 2015,
+    "semester": 1,
+    "term": "2015-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyjXSZvAigDl2_H13OD8rMEa",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyjXSZvAigDl2_H13OD8rMEa",
+    "episodes": [
+      {
+        "label": "20150604 GlobalCommunicationinFinance",
+        "url": "https://www.youtube.com/watch?v=-Oz67Rx29F8",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-090"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLSN_PltQeOyjXSZvAigDl2_H13OD8rMEa",
+      "https://www.youtube.com/watch?v=-Oz67Rx29F8"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2b-090",
+    "offering_key": [
+      "HANYANG",
+      "글로벌금융커뮤니케이션",
+      "2015-1",
+      "김일선"
+    ]
+  },
+  {
+    "id": "HANYANG-V102",
+    "school": "HANYANG",
+    "department": "공학 >토목ㆍ도시 >토목공학",
+    "course": "대기오염관리",
+    "instructor": "김기현",
+    "year": 2015,
+    "semester": 1,
+    "term": "2015-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygmExmtDty8WYKmelKV7gsD",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygmExmtDty8WYKmelKV7gsD",
+    "episodes": [
+      {
+        "label": "20150603 대기오염관리",
+        "url": "https://www.youtube.com/watch?v=YFl5guefhho",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-091"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLSN_PltQeOygmExmtDty8WYKmelKV7gsD",
+      "https://www.youtube.com/watch?v=YFl5guefhho"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2b-091",
+    "offering_key": [
+      "HANYANG",
+      "대기오염관리",
+      "2015-1",
+      "김기현"
+    ]
+  },
+  {
+    "id": "HANYANG-V103",
+    "school": "HANYANG",
+    "department": "사회과학 >경영ㆍ경제 >경제학",
+    "course": "노동경제",
+    "instructor": "박철성",
+    "year": 2015,
+    "semester": 1,
+    "term": "2015-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyhHFSaKEoTwF4rx5Av_WFCL",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyhHFSaKEoTwF4rx5Av_WFCL",
+    "episodes": [
+      {
+        "label": "20150610 노동경제",
+        "url": "https://www.youtube.com/watch?v=ERtmcsfQ5sI",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2015-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-092"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLSN_PltQeOyhHFSaKEoTwF4rx5Av_WFCL",
+      "https://www.youtube.com/watch?v=ERtmcsfQ5sI"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2b-092",
+    "offering_key": [
+      "HANYANG",
+      "노동경제",
+      "2015-1",
+      "박철성"
+    ]
+  },
+  {
+    "id": "HANYANG-V104",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >국제경영 및 통상학",
     "course": "국제금융",
@@ -6234,7 +6638,7 @@
     ]
   },
   {
-    "id": "HANYANG-V097",
+    "id": "HANYANG-V105",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "경제통계분석",
@@ -6291,7 +6695,7 @@
     ]
   },
   {
-    "id": "HANYANG-V098",
+    "id": "HANYANG-V106",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "건축사",
@@ -6361,7 +6765,7 @@
     ]
   },
   {
-    "id": "HANYANG-V099",
+    "id": "HANYANG-V107",
     "school": "HANYANG",
     "department": "",
     "course": "로맨틱소설",
@@ -6431,7 +6835,7 @@
     ]
   },
   {
-    "id": "HANYANG-V100",
+    "id": "HANYANG-V108",
     "school": "HANYANG",
     "department": "",
     "course": "청정에너지분리막기술",
@@ -6501,7 +6905,7 @@
     ]
   },
   {
-    "id": "HANYANG-V101",
+    "id": "HANYANG-V109",
     "school": "HANYANG",
     "department": "",
     "course": "프로스포츠산업연구",
@@ -6571,7 +6975,7 @@
     ]
   },
   {
-    "id": "HANYANG-V102",
+    "id": "HANYANG-V110",
     "school": "HANYANG",
     "department": "",
     "course": "CAD 및 그래픽스Ⅱ",
@@ -6641,7 +7045,7 @@
     ]
   },
   {
-    "id": "HANYANG-V103",
+    "id": "HANYANG-V111",
     "school": "HANYANG",
     "department": "",
     "course": "시스템감리론",
@@ -6711,7 +7115,7 @@
     ]
   },
   {
-    "id": "HANYANG-V104",
+    "id": "HANYANG-V112",
     "school": "HANYANG",
     "department": "",
     "course": "영어학 개론",
@@ -6781,7 +7185,7 @@
     ]
   },
   {
-    "id": "HANYANG-V105",
+    "id": "HANYANG-V113",
     "school": "HANYANG",
     "department": "",
     "course": "17-18세기 영시",
@@ -6851,7 +7255,7 @@
     ]
   },
   {
-    "id": "HANYANG-V106",
+    "id": "HANYANG-V114",
     "school": "HANYANG",
     "department": "",
     "course": "물권법",
@@ -6921,7 +7325,7 @@
     ]
   },
   {
-    "id": "HANYANG-V107",
+    "id": "HANYANG-V115",
     "school": "HANYANG",
     "department": "",
     "course": "기초스페인어",
@@ -6978,7 +7382,7 @@
     ]
   },
   {
-    "id": "HANYANG-V108",
+    "id": "HANYANG-V116",
     "school": "HANYANG",
     "department": "",
     "course": "건설경제학",
@@ -7022,7 +7426,7 @@
     ]
   },
   {
-    "id": "HANYANG-V109",
+    "id": "HANYANG-V117",
     "school": "HANYANG",
     "department": "",
     "course": "공업역학",
@@ -7066,7 +7470,7 @@
     ]
   },
   {
-    "id": "HANYANG-V110",
+    "id": "HANYANG-V118",
     "school": "HANYANG",
     "department": "",
     "course": "재무금융컨설팅",
@@ -7110,7 +7514,7 @@
     ]
   },
   {
-    "id": "HANYANG-V111",
+    "id": "HANYANG-V119",
     "school": "HANYANG",
     "department": "공학 >산업 >산업공학",
     "course": "기업진단론",
@@ -7154,7 +7558,7 @@
     ]
   },
   {
-    "id": "HANYANG-V112",
+    "id": "HANYANG-V120",
     "school": "HANYANG",
     "department": "공학 >기계ㆍ금속 >기계공학",
     "course": "기구학",
@@ -7198,7 +7602,7 @@
     ]
   },
   {
-    "id": "HANYANG-V113",
+    "id": "HANYANG-V121",
     "school": "HANYANG",
     "department": "",
     "course": "국제금융시장과 국제투자",
@@ -7268,7 +7672,7 @@
     ]
   },
   {
-    "id": "HANYANG-V114",
+    "id": "HANYANG-V122",
     "school": "HANYANG",
     "department": "",
     "course": "디스플레이 설계 및 공정",
@@ -7338,7 +7742,7 @@
     ]
   },
   {
-    "id": "HANYANG-V115",
+    "id": "HANYANG-V123",
     "school": "HANYANG",
     "department": "",
     "course": "상하수도공학",
@@ -7408,7 +7812,7 @@
     ]
   },
   {
-    "id": "HANYANG-V116",
+    "id": "HANYANG-V124",
     "school": "HANYANG",
     "department": "",
     "course": "대기환경",
@@ -7478,7 +7882,7 @@
     ]
   },
   {
-    "id": "HANYANG-V117",
+    "id": "HANYANG-V125",
     "school": "HANYANG",
     "department": "",
     "course": "컴퓨터파이낸스",
@@ -7535,7 +7939,7 @@
     ]
   },
   {
-    "id": "HANYANG-V118",
+    "id": "HANYANG-V126",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "현대 영어학의 이해",
@@ -7579,7 +7983,7 @@
     ]
   },
   {
-    "id": "HANYANG-V119",
+    "id": "HANYANG-V127",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "사랑과 영문학",
@@ -7623,7 +8027,7 @@
     ]
   },
   {
-    "id": "HANYANG-V120",
+    "id": "HANYANG-V128",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >행정학",
     "course": "행정법 2",
@@ -7667,7 +8071,7 @@
     ]
   },
   {
-    "id": "HANYANG-V121",
+    "id": "HANYANG-V129",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >디자인 >컴퓨터디자인학",
     "course": "디지털디자인의 이해",
@@ -7711,7 +8115,7 @@
     ]
   },
   {
-    "id": "HANYANG-V122",
+    "id": "HANYANG-V130",
     "school": "HANYANG",
     "department": "",
     "course": "19,20세기 영미시",
@@ -7755,7 +8159,7 @@
     ]
   },
   {
-    "id": "HANYANG-V123",
+    "id": "HANYANG-V131",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "창의적 시쓰기",
@@ -7799,7 +8203,7 @@
     ]
   },
   {
-    "id": "HANYANG-V124",
+    "id": "HANYANG-V132",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >스포츠마케팅학",
     "course": "스포츠산업개론",
@@ -7843,7 +8247,7 @@
     ]
   },
   {
-    "id": "HANYANG-V125",
+    "id": "HANYANG-V133",
     "school": "HANYANG",
     "department": "공학 >정밀ㆍ에너지 >광학공학",
     "course": "바이오옵틱스",
@@ -7887,7 +8291,7 @@
     ]
   },
   {
-    "id": "HANYANG-V126",
+    "id": "HANYANG-V134",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >관광경영학",
     "course": "관광자원경제론",
@@ -7931,7 +8335,7 @@
     ]
   },
   {
-    "id": "HANYANG-V127",
+    "id": "HANYANG-V135",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "마케팅개론",
@@ -7975,7 +8379,7 @@
     ]
   },
   {
-    "id": "HANYANG-V128",
+    "id": "HANYANG-V136",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "고급재무이론과 실무",
@@ -8019,7 +8423,7 @@
     ]
   },
   {
-    "id": "HANYANG-V129",
+    "id": "HANYANG-V137",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "구조해석",
@@ -8063,7 +8467,7 @@
     ]
   },
   {
-    "id": "HANYANG-V130",
+    "id": "HANYANG-V138",
     "school": "HANYANG",
     "department": "자연과학 >생물ㆍ화학ㆍ환경 >화학",
     "course": "분석화학",
@@ -8107,7 +8511,7 @@
     ]
   },
   {
-    "id": "HANYANG-V131",
+    "id": "HANYANG-V139",
     "school": "HANYANG",
     "department": "공학 >정밀ㆍ에너지 >고분자공학",
     "course": "분리막공정",
@@ -8151,7 +8555,7 @@
     ]
   },
   {
-    "id": "HANYANG-V132",
+    "id": "HANYANG-V140",
     "school": "HANYANG",
     "department": "",
     "course": "고분자화학",
@@ -8195,7 +8599,7 @@
     ]
   },
   {
-    "id": "HANYANG-V133",
+    "id": "HANYANG-V141",
     "school": "HANYANG",
     "department": "",
     "course": "재무경제",
@@ -8239,7 +8643,7 @@
     ]
   },
   {
-    "id": "HANYANG-V134",
+    "id": "HANYANG-V142",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "경제통계분석",
@@ -8283,7 +8687,7 @@
     ]
   },
   {
-    "id": "HANYANG-V135",
+    "id": "HANYANG-V143",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "고급 양자역학",
@@ -8327,7 +8731,7 @@
     ]
   },
   {
-    "id": "HANYANG-V136",
+    "id": "HANYANG-V144",
     "school": "HANYANG",
     "department": "공학 >전기ㆍ전자 >전기전자공학",
     "course": "정보디스플레이 공학개론",
@@ -8371,7 +8775,7 @@
     ]
   },
   {
-    "id": "HANYANG-V137",
+    "id": "HANYANG-V145",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "경제학입문",
@@ -8415,7 +8819,7 @@
     ]
   },
   {
-    "id": "HANYANG-V138",
+    "id": "HANYANG-V146",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >정치외교학",
     "course": "국제정치경제",
@@ -8459,7 +8863,7 @@
     ]
   },
   {
-    "id": "HANYANG-V139",
+    "id": "HANYANG-V147",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >미디어학",
     "course": "유비쿼터스 시대의 출판 및 기획",
@@ -8503,7 +8907,7 @@
     ]
   },
   {
-    "id": "HANYANG-V140",
+    "id": "HANYANG-V148",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >독어독문학",
     "course": "현대 독문학과 영화",
@@ -8547,7 +8951,7 @@
     ]
   },
   {
-    "id": "HANYANG-V141",
+    "id": "HANYANG-V149",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >독어독문학",
     "course": "독일 영화 입문",
@@ -8591,7 +8995,7 @@
     ]
   },
   {
-    "id": "HANYANG-V142",
+    "id": "HANYANG-V150",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >스포츠마케팅학",
     "course": "스포츠 산업 컨설팅",
@@ -8648,7 +9052,7 @@
     ]
   },
   {
-    "id": "HANYANG-V143",
+    "id": "HANYANG-V151",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >정치외교학",
     "course": "국제자원정치",
@@ -8718,7 +9122,7 @@
     ]
   },
   {
-    "id": "HANYANG-V144",
+    "id": "HANYANG-V152",
     "school": "HANYANG",
     "department": "의약학 >의료 >의학",
     "course": "외과학 및 임상실습",
@@ -8775,7 +9179,7 @@
     ]
   },
   {
-    "id": "HANYANG-V145",
+    "id": "HANYANG-V153",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >정치외교학",
     "course": "정치사회학",
@@ -8832,7 +9236,7 @@
     ]
   },
   {
-    "id": "HANYANG-V146",
+    "id": "HANYANG-V154",
     "school": "HANYANG",
     "department": "",
     "course": "유체역학2",
@@ -8889,7 +9293,7 @@
     ]
   },
   {
-    "id": "HANYANG-V147",
+    "id": "HANYANG-V155",
     "school": "HANYANG",
     "department": "",
     "course": "경제통계분석",
@@ -8946,7 +9350,7 @@
     ]
   },
   {
-    "id": "HANYANG-V148",
+    "id": "HANYANG-V156",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "계량금융",
@@ -9016,7 +9420,7 @@
     ]
   },
   {
-    "id": "HANYANG-V149",
+    "id": "HANYANG-V157",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "노사관계론",
@@ -9073,7 +9477,7 @@
     ]
   },
   {
-    "id": "HANYANG-V150",
+    "id": "HANYANG-V158",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "미시경제학",
@@ -9143,7 +9547,7 @@
     ]
   },
   {
-    "id": "HANYANG-V151",
+    "id": "HANYANG-V159",
     "school": "HANYANG",
     "department": "",
     "course": "유체역학1",
@@ -9213,7 +9617,7 @@
     ]
   },
   {
-    "id": "HANYANG-V152",
+    "id": "HANYANG-V160",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "환경복원공학",
@@ -9270,7 +9674,7 @@
     ]
   },
   {
-    "id": "HANYANG-V153",
+    "id": "HANYANG-V161",
     "school": "HANYANG",
     "department": "",
     "course": "재무금융시계열 예측",
@@ -9314,7 +9718,7 @@
     ]
   },
   {
-    "id": "HANYANG-V154",
+    "id": "HANYANG-V162",
     "school": "HANYANG",
     "department": "",
     "course": "조성화성의 이론 및 기법",
@@ -9384,7 +9788,7 @@
     ]
   },
   {
-    "id": "HANYANG-V155",
+    "id": "HANYANG-V163",
     "school": "HANYANG",
     "department": "",
     "course": "산업공학 개론",
@@ -9454,7 +9858,7 @@
     ]
   },
   {
-    "id": "HANYANG-V156",
+    "id": "HANYANG-V164",
     "school": "HANYANG",
     "department": "",
     "course": "행정법1",
@@ -9524,7 +9928,7 @@
     ]
   },
   {
-    "id": "HANYANG-V157",
+    "id": "HANYANG-V165",
     "school": "HANYANG",
     "department": "",
     "course": "국제정치",
@@ -9594,7 +9998,7 @@
     ]
   },
   {
-    "id": "HANYANG-V158",
+    "id": "HANYANG-V166",
     "school": "HANYANG",
     "department": "",
     "course": "공공경제 2",
@@ -9664,7 +10068,7 @@
     ]
   },
   {
-    "id": "HANYANG-V159",
+    "id": "HANYANG-V167",
     "school": "HANYANG",
     "department": "",
     "course": "행정학이론2",
@@ -9734,7 +10138,7 @@
     ]
   },
   {
-    "id": "HANYANG-V160",
+    "id": "HANYANG-V168",
     "school": "HANYANG",
     "department": "",
     "course": "관광경제학",
@@ -9804,7 +10208,7 @@
     ]
   },
   {
-    "id": "HANYANG-V161",
+    "id": "HANYANG-V169",
     "school": "HANYANG",
     "department": "",
     "course": "스포츠산업조직관리",
@@ -9874,7 +10278,7 @@
     ]
   },
   {
-    "id": "HANYANG-V162",
+    "id": "HANYANG-V170",
     "school": "HANYANG",
     "department": "",
     "course": "현대미술사",
@@ -9944,7 +10348,7 @@
     ]
   },
   {
-    "id": "HANYANG-V163",
+    "id": "HANYANG-V171",
     "school": "HANYANG",
     "department": "",
     "course": "상상력과 과학기술",
@@ -10014,7 +10418,7 @@
     ]
   },
   {
-    "id": "HANYANG-V164",
+    "id": "HANYANG-V172",
     "school": "HANYANG",
     "department": "",
     "course": "생명과학입문",
@@ -10084,7 +10488,7 @@
     ]
   },
   {
-    "id": "HANYANG-V165",
+    "id": "HANYANG-V173",
     "school": "HANYANG",
     "department": "",
     "course": "양자물리학2",
@@ -10141,7 +10545,7 @@
     ]
   },
   {
-    "id": "HANYANG-V166",
+    "id": "HANYANG-V174",
     "school": "HANYANG",
     "department": "",
     "course": "스포츠소비자행동론",
@@ -10198,7 +10602,7 @@
     ]
   },
   {
-    "id": "HANYANG-V167",
+    "id": "HANYANG-V175",
     "school": "HANYANG",
     "department": "",
     "course": "생활속에서 만나는 생물학",
@@ -10242,7 +10646,7 @@
     ]
   },
   {
-    "id": "HANYANG-V168",
+    "id": "HANYANG-V176",
     "school": "HANYANG",
     "department": "",
     "course": "실내디자인 CAD 2",
@@ -10286,7 +10690,7 @@
     ]
   },
   {
-    "id": "HANYANG-V169",
+    "id": "HANYANG-V177",
     "school": "HANYANG",
     "department": "",
     "course": "경제학 원리",
@@ -10330,7 +10734,7 @@
     ]
   },
   {
-    "id": "HANYANG-V170",
+    "id": "HANYANG-V178",
     "school": "HANYANG",
     "department": "",
     "course": "천체와 우주",
@@ -10374,7 +10778,7 @@
     ]
   },
   {
-    "id": "HANYANG-V171",
+    "id": "HANYANG-V179",
     "school": "HANYANG",
     "department": "",
     "course": "정책학개론",
@@ -10418,7 +10822,7 @@
     ]
   },
   {
-    "id": "HANYANG-V172",
+    "id": "HANYANG-V180",
     "school": "HANYANG",
     "department": "",
     "course": "구조동역학",
@@ -10462,7 +10866,7 @@
     ]
   },
   {
-    "id": "HANYANG-V173",
+    "id": "HANYANG-V181",
     "school": "HANYANG",
     "department": "",
     "course": "방송론",
@@ -10506,7 +10910,7 @@
     ]
   },
   {
-    "id": "HANYANG-V174",
+    "id": "HANYANG-V182",
     "school": "HANYANG",
     "department": "",
     "course": "암반공학",
@@ -10550,7 +10954,7 @@
     ]
   },
   {
-    "id": "HANYANG-V175",
+    "id": "HANYANG-V183",
     "school": "HANYANG",
     "department": "",
     "course": "자연환경시스템",
@@ -10594,7 +10998,7 @@
     ]
   },
   {
-    "id": "HANYANG-V176",
+    "id": "HANYANG-V184",
     "school": "HANYANG",
     "department": "",
     "course": "지속가능한개발을 위한 과학기술",
@@ -10638,7 +11042,7 @@
     ]
   },
   {
-    "id": "HANYANG-V177",
+    "id": "HANYANG-V185",
     "school": "HANYANG",
     "department": "",
     "course": "경제원론1",
@@ -10682,7 +11086,7 @@
     ]
   },
   {
-    "id": "HANYANG-V178",
+    "id": "HANYANG-V186",
     "school": "HANYANG",
     "department": "",
     "course": "전자기학(Electromagnetics)",
@@ -10726,7 +11130,7 @@
     ]
   },
   {
-    "id": "HANYANG-V179",
+    "id": "HANYANG-V187",
     "school": "HANYANG",
     "department": "",
     "course": "거시경제학",
@@ -10770,7 +11174,7 @@
     ]
   },
   {
-    "id": "HANYANG-V180",
+    "id": "HANYANG-V188",
     "school": "HANYANG",
     "department": "",
     "course": "기기분석1",
@@ -10814,7 +11218,7 @@
     ]
   },
   {
-    "id": "HANYANG-V181",
+    "id": "HANYANG-V189",
     "school": "HANYANG",
     "department": "",
     "course": "수리물리학2",
@@ -10858,7 +11262,7 @@
     ]
   },
   {
-    "id": "HANYANG-V182",
+    "id": "HANYANG-V190",
     "school": "HANYANG",
     "department": "",
     "course": "세상을 움직이는 커뮤니케이션",
@@ -10902,7 +11306,7 @@
     ]
   },
   {
-    "id": "HANYANG-V183",
+    "id": "HANYANG-V191",
     "school": "HANYANG",
     "department": "건설환경공학부",
     "course": "철근콘크리트공학",
@@ -10959,7 +11363,7 @@
     ]
   },
   {
-    "id": "HANYANG-V184",
+    "id": "HANYANG-V192",
     "school": "HANYANG",
     "department": "스포츠산업학과",
     "course": "스포츠산업개론",
@@ -11029,7 +11433,7 @@
     ]
   },
   {
-    "id": "HANYANG-V185",
+    "id": "HANYANG-V193",
     "school": "HANYANG",
     "department": "",
     "course": "글로벌스포츠마케팅",
@@ -11099,7 +11503,7 @@
     ]
   },
   {
-    "id": "HANYANG-V186",
+    "id": "HANYANG-V194",
     "school": "HANYANG",
     "department": "건설환경공학과",
     "course": "재미있는 유비쿼터스 시대",
@@ -11169,7 +11573,7 @@
     ]
   },
   {
-    "id": "HANYANG-V187",
+    "id": "HANYANG-V195",
     "school": "HANYANG",
     "department": "물리학과",
     "course": "수리물리학1",
@@ -11239,7 +11643,7 @@
     ]
   },
   {
-    "id": "HANYANG-V188",
+    "id": "HANYANG-V196",
     "school": "HANYANG",
     "department": "경영대학 파이낸스경영학과",
     "course": "투자론(영어 강의)",
@@ -11296,7 +11700,7 @@
     ]
   },
   {
-    "id": "HANYANG-V189",
+    "id": "HANYANG-V197",
     "school": "HANYANG",
     "department": "교양교육원",
     "course": "전문학술영어",
@@ -11353,7 +11757,7 @@
     ]
   },
   {
-    "id": "HANYANG-V190",
+    "id": "HANYANG-V198",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "중급영문독해",
@@ -11423,7 +11827,7 @@
     ]
   },
   {
-    "id": "HANYANG-V191",
+    "id": "HANYANG-V199",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "물리현상의 원리",
@@ -11493,7 +11897,7 @@
     ]
   },
   {
-    "id": "HANYANG-V192",
+    "id": "HANYANG-V200",
     "school": "HANYANG",
     "department": "Honors Program",
     "course": "고급 일반물리학 2",
@@ -11550,7 +11954,7 @@
     ]
   },
   {
-    "id": "HANYANG-V193",
+    "id": "HANYANG-V201",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "수리물리학",
@@ -11594,7 +11998,7 @@
     ]
   },
   {
-    "id": "HANYANG-V194",
+    "id": "HANYANG-V202",
     "school": "HANYANG",
     "department": "교육학 >특수교육 >특수교육학",
     "course": "사회적기업가 정신",
@@ -11638,7 +12042,7 @@
     ]
   },
   {
-    "id": "HANYANG-V195",
+    "id": "HANYANG-V203",
     "school": "HANYANG",
     "department": "공학 >기타공학 >시스템경영공학",
     "course": "연구방법론",
@@ -11682,7 +12086,7 @@
     ]
   },
   {
-    "id": "HANYANG-V196",
+    "id": "HANYANG-V204",
     "school": "HANYANG",
     "department": "공학 >건축 >건축학",
     "course": "한국건축사",
@@ -11726,7 +12130,7 @@
     ]
   },
   {
-    "id": "HANYANG-V197",
+    "id": "HANYANG-V205",
     "school": "HANYANG",
     "department": "",
     "course": "회계학",
@@ -11770,7 +12174,7 @@
     ]
   },
   {
-    "id": "HANYANG-V198",
+    "id": "HANYANG-V206",
     "school": "HANYANG",
     "department": "Honors Program",
     "course": "고급 일반물리학 1",
@@ -11814,7 +12218,7 @@
     ]
   },
   {
-    "id": "HANYANG-V199",
+    "id": "HANYANG-V207",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "계량금융",
@@ -11857,7 +12261,7 @@
     ]
   },
   {
-    "id": "HANYANG-V200",
+    "id": "HANYANG-V208",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "스포츠마케팅 원론",
@@ -11900,7 +12304,7 @@
     ]
   },
   {
-    "id": "HANYANG-V201",
+    "id": "HANYANG-V209",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "테크노 경영학",
@@ -11943,7 +12347,7 @@
     ]
   },
   {
-    "id": "HANYANG-V202",
+    "id": "HANYANG-V210",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "철근콘트리트구조1",
@@ -11999,7 +12403,7 @@
     ]
   },
   {
-    "id": "HANYANG-V203",
+    "id": "HANYANG-V211",
     "school": "HANYANG",
     "department": "공학 >산업 >산업공학",
     "course": "경영과학과 운영연구2",
@@ -12068,7 +12472,7 @@
     ]
   },
   {
-    "id": "HANYANG-V204",
+    "id": "HANYANG-V212",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "계량경제학",
@@ -12137,7 +12541,7 @@
     ]
   },
   {
-    "id": "HANYANG-V205",
+    "id": "HANYANG-V213",
     "school": "HANYANG",
     "department": "공학 >컴퓨터ㆍ통신 >소프트웨어공학",
     "course": "모바일 컴퓨팅",
@@ -12206,7 +12610,7 @@
     ]
   },
   {
-    "id": "HANYANG-V206",
+    "id": "HANYANG-V214",
     "school": "HANYANG",
     "department": "인문과학 >인문과학기타 >심리학",
     "course": "인지 및 산업심리학",
@@ -12275,7 +12679,7 @@
     ]
   },
   {
-    "id": "HANYANG-V207",
+    "id": "HANYANG-V215",
     "school": "HANYANG",
     "department": "공학 >전기ㆍ전자 >전자공학",
     "course": "품질경영",

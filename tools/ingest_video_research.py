@@ -34,7 +34,7 @@ REMOVALS = "reference/video-removals.json"
 RELEASE_CHANGES = "reference/video-release-changes.json"
 NOTICE_URL = "https://www.kocw.net/home/notice/noticeView.do?nt=1&noticeId=15032"
 MANIFEST = "67741d2aa03791adbdd248a00d42e5674b5cd1699bc39aabb4333e48b0e539d3"
-MANIFEST_B2 = "0ddd93a71b6488159a4f674e28b92fc485d6ade317b18fac4319765d2ee7bf31"
+MANIFEST_B2 = "c33c27b9e875d316f7104e0fc1d581b02022e5eda794468c89f5d1801ad8954f"
 INPUTS = {
     *(f"L0-plan-v{revision}.md" for revision in range(2, 10)),
     *(f"videos-{group}.json" for group in "abc"),
@@ -43,7 +43,7 @@ INPUTS = {
     "redraw.json", "ref-survey.md",
 }
 INPUTS_B2 = {
-    *(f"B2-L0-plan-v{revision}.md" for revision in range(1, 11)),
+    *(f"B2-L0-plan-v{revision}.md" for revision in range(1, 12)),
     *(f"videos-{group}.{extension}" for group in "abc" for extension in ("json", "md")),
     "BRIEF-common.md", "BRIEF-r2r.md", "BRIEF-r2x.md", "canon-rules-b2.md",
     "chains.json", "crosscheck-1.json", "crosscheck-2.json", "host-check.json",
@@ -976,15 +976,13 @@ def batch2_recording_term(ref, raw, evidence, urls):
             if season_term and season_term.split("-")[1] in seasons:
                 return season_term, B2_RECORDING_NOTE if season_term != term else "", False
 
-    remaining_dates = {recording for recording in dates if recording.month not in {6, 12}}
-    if not seasons and remaining_dates != dates:
-        remaining_terms = {episode_date_term(recording) for recording in remaining_dates}
-        return (term, "", False) if confirmed or remaining_terms == {term} else ("unknown", "", True)
-
     terms = {episode_date_term(recording) for recording in dates}
     if len(terms) == 1:
         dated_term = terms.pop()
-        return dated_term, B2_RECORDING_NOTE if dated_term != term else "", False
+        boundary_conflict = (not seasons and "-" in term and dated_term != term
+                             and any(recording.month in {6, 12} for recording in dates))
+        if not boundary_conflict:
+            return dated_term, B2_RECORDING_NOTE if dated_term != term else "", False
     return (term, "", False) if confirmed else ("unknown", "", True)
 
 
@@ -1510,11 +1508,11 @@ def batch2_summary(digest, rows, videos, fills):
         "KAIST의 미검토 후보 24건은 보류했습니다. KOCW와 다른 호스트가 섞인 후보도 보류했습니다. "
         "1차 보류 후보 24건은 이번에 재검토하지 않아 보류 상태를 유지합니다.", "",
         "두 후보가 같은 영상이나 재생 페이지를 가리키고 어떤 개설 건의 영상인지 확인할 수 없으면 "
-        "두 후보를 모두 보류했습니다. 회차 제목의 녹화 날짜가 한 학기에 모이면 그 학기를 적용했습니다. "
+        "두 후보를 모두 보류했습니다. 회차 제목의 녹화 날짜로 학기를 판단했습니다. "
         "후보 카드나 재생목록에 계절학기가 표시되고 녹화 날짜가 해당 기간에 들면 계절학기를 적용했습니다. "
-        "계절학기 표기가 없는 6월·12월 녹화는 독립 검토에서 확인했거나 나머지 날짜와 일치하는 기존 학기를 "
-        "유지했고, 그 밖의 경우 보류했습니다. 날짜가 서로 다른 학기에 걸친 경우에는 독립 검토에서 확인한 "
-        "기존 학기를 적용하거나 후보를 보류했습니다.", "",
+        "계절학기 표기가 없으면 6월 녹화는 1학기, 12월 녹화는 2학기 근거로 삼았습니다. "
+        "이 날짜가 후보 카드의 학기와 맞지 않거나 녹화 날짜가 서로 다른 학기에 걸치면 "
+        "독립 검토에서 확인한 기존 학기를 적용하거나 후보를 보류했습니다.", "",
         "## 강의자 확인", "",
         f"강의자 이름을 확인하지 못했지만 나머지 수용 기준을 충족한 {unnamed.total()}건"
         f"({unnamed_schools})을 ‘강의자 미상’으로 공개했습니다. 같은 대학·과목·녹화 학기의 기록 "
