@@ -513,17 +513,20 @@ class VideoCatalogTests(unittest.TestCase):
         outputs = ingest.ingest(INBOX, inbox_b2=INBOX_B2)
         published = {row["source_ref"]: row for path, payload in outputs.items()
                      if path.startswith("data/videos/") for row in json.loads(payload)}
-        for ref, term in {"b2b-079": "2015-1", "b2b-086": "2015-1", "b2b-288": "2016-1",
+        for ref, term in {"b2b-079": "2015-summer", "b2b-086": "2015-summer", "b2b-288": "2016-1",
                           "b2b-296": "2012-2", "b2b-297": "2016-1", "b2b-071": "2015-1",
                           "b2a-032": "2013-2"}.items():
             with self.subTest(ref=ref):
                 self.assertEqual(published[ref]["term"], term)
-                self.assertIn("녹화 날짜 기준", published[ref]["notes"])
+                self.assertEqual("녹화 날짜 기준" in published[ref]["notes"],
+                                 ref in {"b2b-288", "b2b-296", "b2b-297"})
                 self.assertTrue(all(link["recording_term"] == term for link in published[ref]["episodes"]))
-        self.assertEqual(ingest.episode_date_terms([
+        dates = ingest.episode_dates([
             "20140312 첫 회차", "수업(130904)", "2026.09.30.", "20140704 특강", "20150102 계절학기",
             "20150230 날짜 오류",
-        ]), {"2014-1", "2013-2", "2026-2", "2014-summer", "2014-winter"})
+        ])
+        self.assertEqual({ingest.episode_date_term(date) for date in dates},
+                         {"2014-1", "2013-2", "2026-2", "2014-summer", "2014-winter"})
 
     def test_v9_mixed_dates_require_confirmation_of_card_term(self):
         ref = "b2b-314"
@@ -573,7 +576,7 @@ class VideoCatalogTests(unittest.TestCase):
     def test_v9_kocw_instructors_require_the_exact_offering(self):
         outputs = ingest.ingest(INBOX, inbox_b2=INBOX_B2)
         matches = {row["source_ref"]: row["instructor"] for row in json.loads(outputs["data/videos/hanyang.json"])
-                   if "같은 학기 KOCW 강의 정보 기준" in row["notes"]}
+                   if "같은 학기 KOCW 강의 정보에서 가져옴" in row["notes"]}
         self.assertEqual(matches, {"b2b-144": "송시몬", "b2b-149": "송시몬"})
         _, cards, evidence, failures = ingest.load_batch2(INBOX_B2)
         ref, donor = "b2b-144", "b2b-249"
@@ -638,6 +641,87 @@ class VideoCatalogTests(unittest.TestCase):
         self.assertEqual(build.display_note("가" * 76 + " 다음 단어가 더 이어집니다."), "가" * 76 + " 다음…")
         self.assertEqual(build.display_note("가" * 75 + " 가나다라 다음 단어"), "가" * 75 + "…")
         self.assertEqual(build.display_note("가" * 80), "가" * 80)
+
+    def test_v10_manifest_includes_both_addenda(self):
+        digest, _, _, _ = ingest.load_batch2(INBOX_B2)
+        self.assertEqual(digest, "0ddd93a71b6488159a4f674e28b92fc485d6ade317b18fac4319765d2ee7bf31")
+        self.assertLessEqual({"B2-L0-plan-v9.md", "B2-L0-plan-v10.md"}, ingest.INPUTS_B2)
+
+    def test_v10_explicit_season_label_uses_recording_window(self):
+        evidence = ingest.Evidence({}, {}, {}, {}, {}, {}, batch=2)
+        cases = [
+            ("2015 하계", 'episode titles "20150615 첫 회차", "20150831 마지막 회차"', "2015-summer"),
+            ("2015 여름", 'episode title "20150614 첫 회차"', "2015-1"),
+            ("2015-2", 'playlist title "동계 강의"; episode titles "20151201 첫 회차", '
+                       '"20160229 마지막 회차"', "2015-winter"),
+            ("2015-2", '재생목록 제목: ‘겨울 강의’; episode title "20151130 첫 회차"', "2015-2"),
+            ("2015-1", 'playlist "여름 강의"; episode title "20150615 첫 회차"', "2015-summer"),
+        ]
+        for card_term, term_evidence, expected in cases:
+            with self.subTest(card_term=card_term, term_evidence=term_evidence):
+                raw = {"term": card_term, "term_evidence": term_evidence}
+                term, _, unclear = ingest.batch2_recording_term("test", raw, evidence, [])
+                self.assertEqual((term, unclear), (expected, False))
+
+    def test_v10_unlabeled_boundary_dates_require_support_for_card_term(self):
+        ref = "test"
+        accepted = {"verdict": "accept", "school_ok": True, "regular_course_ok": True, "access_ok": True}
+        evidence = ingest.Evidence({}, {}, {}, {}, {}, {}, batch=2)
+        for card_term, boundary, supporting, conflicting in (
+            ("2015-1", "20150625", "20150520", "20150701"),
+            ("2015-2", "20151210", "20151120", "20160115"),
+        ):
+            for other, check_term, expected in (
+                (None, None, "unknown"),
+                (None, card_term, card_term),
+                (supporting, None, card_term),
+                (conflicting, None, "unknown"),
+                (conflicting, card_term, card_term),
+            ):
+                with self.subTest(card_term=card_term, other=other, check_term=check_term):
+                    quoted = f'"{boundary} 회차"' + (f', "{other} 회차"' if other else "")
+                    raw = {"term": card_term, "term_evidence": f"episode titles {quoted}"}
+                    evidence.checks[ref] = accepted | {"term": check_term} if check_term else {}
+                    self.assertEqual(ingest.batch2_recording_term(ref, raw, evidence, []),
+                                     (expected, "", expected == "unknown"))
+
+        _, candidates, evidence, failures = ingest.load_batch2(INBOX_B2)
+        ref = "b2b-066"
+        record, row = ingest.candidate_record(ref, candidates[ref], evidence, failures, {})
+        self.assertIsNone(record)
+        self.assertEqual((row["outcome"], row["reason"], row["recording_term"]),
+                         ("held", "held_identity_ambiguous", "unknown"))
+
+    def test_v10_recording_date_note_requires_term_replacement(self):
+        _, candidates, evidence, failures = ingest.load_batch2(INBOX_B2)
+        for ref, term, notes in (
+            ("b2b-071", "2015-1", ""),
+            ("b2b-079", "2015-summer", ""),
+            ("b2b-288", "2016-1", "녹화 날짜 기준"),
+            ("b2a-032", "2013-2", "KOCW에 표시된 학기는 게시 시점입니다. 녹화 학기는 회차 제목을 따릅니다."),
+        ):
+            with self.subTest(ref=ref):
+                record, _ = ingest.candidate_record(ref, candidates[ref], evidence, failures, {})
+                self.assertEqual((record["term"], record["notes"]), (term, notes))
+
+    def test_v10_kocw_instructor_attribution_in_records_and_summary(self):
+        outputs = ingest.ingest(INBOX, inbox_b2=INBOX_B2)
+        note = "같은 학기 KOCW 강의 정보에서 가져옴"
+        refs = {"b2b-144", "b2b-149"}
+        rows = json.loads(outputs["data/videos/hanyang.json"])
+        self.assertEqual({row["source_ref"]: row["notes"] for row in rows if row["source_ref"] in refs},
+                         dict.fromkeys(refs, note))
+        summary = outputs[ingest.SUMMARY_B2]
+        self.assertIn("강의자 2건은 대학·과목·녹화 학기가 모두 일치하는 KOCW 강의 정보에서 가져왔습니다.", summary)
+        self.assertIn(note, summary)
+        self.assertNotRegex(summary, r"KOCW 강의 정보[^\n]*확인했습니다")
+
+    def test_v10_korea_kocw_departments_publish_the_last_subject(self):
+        _, candidates, evidence, failures = ingest.load_batch2(INBOX_B2)
+        for ref, department in (("b2a-005", "사회학"), ("b2a-026", "국제법학"), ("b2a-033", None)):
+            with self.subTest(ref=ref):
+                record, _ = ingest.candidate_record(ref, candidates[ref], evidence, failures, {})
+                self.assertEqual(record["department"], department)
 
 
 if __name__ == "__main__":

@@ -939,7 +939,7 @@
     "year": 2017,
     "semester": 2,
     "term": "2017-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -990,7 +990,7 @@
       "https://www.youtube.com/watch?v=82ADh9stwaI",
       "https://www.youtube.com/watch?v=8hTFCL2NBRQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-001",
     "offering_key": [
@@ -1009,7 +1009,7 @@
     "year": 2017,
     "semester": 2,
     "term": "2017-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1060,7 +1060,7 @@
       "https://www.youtube.com/watch?v=QN58H48vcSs",
       "https://www.youtube.com/watch?v=rjABQti1fTQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-002",
     "offering_key": [
@@ -1079,7 +1079,7 @@
     "year": 2017,
     "semester": 2,
     "term": "2017-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1130,7 +1130,7 @@
       "https://www.youtube.com/watch?v=RQ1vBaFYVAc",
       "https://www.youtube.com/watch?v=kJnCtDdJQCU"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-003",
     "offering_key": [
@@ -1149,7 +1149,7 @@
     "year": 2017,
     "semester": 1,
     "term": "2017-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1200,7 +1200,7 @@
       "https://www.youtube.com/watch?v=C0HqKl7hAWs",
       "https://www.youtube.com/watch?v=dG39MH5kQvI"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-004",
     "offering_key": [
@@ -1219,7 +1219,7 @@
     "year": 2017,
     "semester": 1,
     "term": "2017-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1270,7 +1270,7 @@
       "https://www.youtube.com/watch?v=xgedNv4YhHo",
       "https://www.youtube.com/watch?v=oZ-gZSvikdA"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-005",
     "offering_key": [
@@ -1289,7 +1289,7 @@
     "year": 2017,
     "semester": 1,
     "term": "2017-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1340,7 +1340,7 @@
       "https://www.youtube.com/watch?v=JeOGpeb_VQE",
       "https://www.youtube.com/watch?v=-40r3RF_RL4"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-006",
     "offering_key": [
@@ -1359,7 +1359,7 @@
     "year": 2017,
     "semester": 1,
     "term": "2017-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1410,7 +1410,7 @@
       "https://www.youtube.com/watch?v=PBD5Jz3ebBM",
       "https://www.youtube.com/watch?v=o4DDn1I3rb8"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-007",
     "offering_key": [
@@ -1429,7 +1429,7 @@
     "year": 2017,
     "semester": 1,
     "term": "2017-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1480,7 +1480,7 @@
       "https://www.youtube.com/watch?v=gB_JZAmLYE4",
       "https://www.youtube.com/watch?v=Ztypd-0tlLw"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-008",
     "offering_key": [
@@ -1499,7 +1499,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1550,7 +1550,7 @@
       "https://www.youtube.com/watch?v=I1OwIKUOKYA",
       "https://www.youtube.com/watch?v=_BFSAxJwdr0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-009",
     "offering_key": [
@@ -1569,7 +1569,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1620,7 +1620,7 @@
       "https://www.youtube.com/watch?v=QM2eoF5GyHQ",
       "https://www.youtube.com/watch?v=f3btDweKfMY"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-011",
     "offering_key": [
@@ -1639,7 +1639,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1690,7 +1690,7 @@
       "https://www.youtube.com/watch?v=fnu3iEthNdE",
       "https://www.youtube.com/watch?v=rbPoZxhzNNg"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-012",
     "offering_key": [
@@ -1709,7 +1709,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1760,7 +1760,7 @@
       "https://www.youtube.com/watch?v=YhT8LLwxgQA",
       "https://www.youtube.com/watch?v=cKNplDrBR2g"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-013",
     "offering_key": [
@@ -1779,7 +1779,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1830,7 +1830,7 @@
       "https://www.youtube.com/watch?v=aOuobz2RNxo",
       "https://www.youtube.com/watch?v=N4H103jGkaU"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-014",
     "offering_key": [
@@ -1849,7 +1849,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1900,7 +1900,7 @@
       "https://www.youtube.com/watch?v=cGcqKi9BcQI",
       "https://www.youtube.com/watch?v=NMzmz2_0JCc"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-016",
     "offering_key": [
@@ -1919,7 +1919,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -1970,7 +1970,7 @@
       "https://www.youtube.com/watch?v=3x3yAY-FHVY",
       "https://www.youtube.com/watch?v=pMz0Qu1AnhM"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-017",
     "offering_key": [
@@ -1989,7 +1989,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2040,7 +2040,7 @@
       "https://www.youtube.com/watch?v=e4UD6olq9hY",
       "https://www.youtube.com/watch?v=lVIIQvcCyVY"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-018",
     "offering_key": [
@@ -2059,7 +2059,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2110,7 +2110,7 @@
       "https://www.youtube.com/watch?v=QwFF0Q5CrM8",
       "https://www.youtube.com/watch?v=9w0QFLt0Nlo"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-019",
     "offering_key": [
@@ -2129,7 +2129,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2180,7 +2180,7 @@
       "https://www.youtube.com/watch?v=zymzvh6v68M",
       "https://www.youtube.com/watch?v=zCP5lN-QswE"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-020",
     "offering_key": [
@@ -2199,7 +2199,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2250,7 +2250,7 @@
       "https://www.youtube.com/watch?v=tguVeNliyg4",
       "https://www.youtube.com/watch?v=d2u9YVM11Zk"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-021",
     "offering_key": [
@@ -2269,7 +2269,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2320,7 +2320,7 @@
       "https://www.youtube.com/watch?v=_6TOTbkQK9Y",
       "https://www.youtube.com/watch?v=kRagStdwDfU"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-022",
     "offering_key": [
@@ -2339,7 +2339,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2390,7 +2390,7 @@
       "https://www.youtube.com/watch?v=EMoVYWXLTKk",
       "https://www.youtube.com/watch?v=dzayVxnlXiY"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-023",
     "offering_key": [
@@ -2409,7 +2409,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2460,7 +2460,7 @@
       "https://www.youtube.com/watch?v=S-LuRk7-OXg",
       "https://www.youtube.com/watch?v=dWL6m-6I1ME"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-024",
     "offering_key": [
@@ -2479,7 +2479,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2530,7 +2530,7 @@
       "https://www.youtube.com/watch?v=0ih6ivK563A",
       "https://www.youtube.com/watch?v=kDL6F1g4slE"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-025",
     "offering_key": [
@@ -2549,7 +2549,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2600,7 +2600,7 @@
       "https://www.youtube.com/watch?v=7s1vohiGD98",
       "https://www.youtube.com/watch?v=_W5y24bkcME"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-026",
     "offering_key": [
@@ -2619,7 +2619,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2670,7 +2670,7 @@
       "https://www.youtube.com/watch?v=r74PL6iUZpU",
       "https://www.youtube.com/watch?v=AODrJhdXmro"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-027",
     "offering_key": [
@@ -2689,7 +2689,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2740,7 +2740,7 @@
       "https://www.youtube.com/watch?v=6GUxtS59DI0",
       "https://www.youtube.com/watch?v=BXkJ0McvdXI"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-028",
     "offering_key": [
@@ -2759,7 +2759,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2810,7 +2810,7 @@
       "https://www.youtube.com/watch?v=yGMptg6ytZI",
       "https://www.youtube.com/watch?v=g__53_uHdRw"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-029",
     "offering_key": [
@@ -2829,7 +2829,7 @@
     "year": 2016,
     "semester": 2,
     "term": "2016-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2880,7 +2880,7 @@
       "https://www.youtube.com/watch?v=RNxTuXXcqkw",
       "https://www.youtube.com/watch?v=ge7tCRKuYfU"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-030",
     "offering_key": [
@@ -2899,7 +2899,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -2950,7 +2950,7 @@
       "https://www.youtube.com/watch?v=L52zECfHrzA",
       "https://www.youtube.com/watch?v=i5zW9aBt_U4"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-031",
     "offering_key": [
@@ -2969,7 +2969,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3020,7 +3020,7 @@
       "https://www.youtube.com/watch?v=nZ4DRut8Mo4",
       "https://www.youtube.com/watch?v=szJAXHHKFY0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-032",
     "offering_key": [
@@ -3039,7 +3039,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3090,7 +3090,7 @@
       "https://www.youtube.com/watch?v=0Q9hizR12G4",
       "https://www.youtube.com/watch?v=zFZh5f1qDKY"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-033",
     "offering_key": [
@@ -3109,7 +3109,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3160,7 +3160,7 @@
       "https://www.youtube.com/watch?v=QrD4yA3_XLE",
       "https://www.youtube.com/watch?v=py4tiknk9EA"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-034",
     "offering_key": [
@@ -3179,7 +3179,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3230,7 +3230,7 @@
       "https://www.youtube.com/watch?v=OSjsysX1mC8",
       "https://www.youtube.com/watch?v=7T3SpdfBcg8"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-035",
     "offering_key": [
@@ -3249,7 +3249,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3300,7 +3300,7 @@
       "https://www.youtube.com/watch?v=yUflUlsULB4",
       "https://www.youtube.com/watch?v=txG_7VMvRhU"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-036",
     "offering_key": [
@@ -3319,7 +3319,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3370,7 +3370,7 @@
       "https://www.youtube.com/watch?v=B0rnpLp-Fhk",
       "https://www.youtube.com/watch?v=MnbfaVpDO6U"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-037",
     "offering_key": [
@@ -3389,7 +3389,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3440,7 +3440,7 @@
       "https://www.youtube.com/watch?v=mIseky3PP5c",
       "https://www.youtube.com/watch?v=Gdm7SuStnnw"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-038",
     "offering_key": [
@@ -3459,7 +3459,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3510,7 +3510,7 @@
       "https://www.youtube.com/watch?v=7PXtKSnZBng",
       "https://www.youtube.com/watch?v=Xf6TBm5S8oI"
     ],
-    "notes": "재생목록 제목에 ‘(삭제예정)’ 표시가 있습니다. · 녹화 날짜 기준",
+    "notes": "재생목록 제목에 ‘(삭제예정)’ 표시가 있습니다.",
     "reason": "admitted",
     "source_ref": "b2b-039",
     "offering_key": [
@@ -3529,7 +3529,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3580,7 +3580,7 @@
       "https://www.youtube.com/watch?v=QuJff963flA",
       "https://www.youtube.com/watch?v=wEODj3jlx8s"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-040",
     "offering_key": [
@@ -3663,83 +3663,13 @@
   {
     "id": "HANYANG-V053",
     "school": "HANYANG",
-    "department": "사회과학 >사회과학기타 >정치외교학",
-    "course": "정치와 사회",
-    "instructor": "윤근로",
-    "year": 2015,
-    "semester": 2,
-    "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
-    "kind": "course_recording",
-    "host": "youtube",
-    "access": "no_login",
-    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygVvBIM5iJAJZGxDkbiPBEa",
-    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygVvBIM5iJAJZGxDkbiPBEa",
-    "episodes": [
-      {
-        "label": "20151222 PoliticsandSociety",
-        "url": "https://www.youtube.com/watch?v=7IlEeP4YJqI",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-2",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-042"
-      },
-      {
-        "label": "20151223 PoliticsandSociety",
-        "url": "https://www.youtube.com/watch?v=Id6CZD83cP0",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-2",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-042"
-      },
-      {
-        "label": "20151224 PoliticsandSociety",
-        "url": "https://www.youtube.com/watch?v=9JYqfqtejEw",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-2",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-042"
-      }
-    ],
-    "related_ids": [],
-    "evidence": [
-      "https://www.youtube.com/playlist?list=PLSN_PltQeOygVvBIM5iJAJZGxDkbiPBEa",
-      "https://www.youtube.com/watch?v=7IlEeP4YJqI",
-      "https://www.youtube.com/watch?v=Id6CZD83cP0",
-      "https://www.youtube.com/watch?v=9JYqfqtejEw"
-    ],
-    "notes": "녹화 날짜 기준",
-    "reason": "admitted",
-    "source_ref": "b2b-042",
-    "offering_key": [
-      "HANYANG",
-      "정치와사회",
-      "2015-2",
-      "윤근로"
-    ]
-  },
-  {
-    "id": "HANYANG-V054",
-    "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "계량경제입문",
     "instructor": "전부일",
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3790,7 +3720,7 @@
       "https://www.youtube.com/watch?v=flTVFy9zxqs",
       "https://www.youtube.com/watch?v=s95JxRi1Ckk"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-043",
     "offering_key": [
@@ -3801,7 +3731,7 @@
     ]
   },
   {
-    "id": "HANYANG-V055",
+    "id": "HANYANG-V054",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "재무경제 2",
@@ -3809,7 +3739,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3860,7 +3790,7 @@
       "https://www.youtube.com/watch?v=GOJwlCeq9l8",
       "https://www.youtube.com/watch?v=Am8RtLXYlYQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-044",
     "offering_key": [
@@ -3871,7 +3801,7 @@
     ]
   },
   {
-    "id": "HANYANG-V056",
+    "id": "HANYANG-V055",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >연극영화 >연극영화학",
     "course": "서양연극사2",
@@ -3879,7 +3809,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -3930,7 +3860,7 @@
       "https://www.youtube.com/watch?v=bIpWwvdF2cA",
       "https://www.youtube.com/watch?v=DuBWlKUlv2Q"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-045",
     "offering_key": [
@@ -3941,7 +3871,7 @@
     ]
   },
   {
-    "id": "HANYANG-V057",
+    "id": "HANYANG-V056",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "재료역학",
@@ -3949,7 +3879,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4000,7 +3930,7 @@
       "https://www.youtube.com/watch?v=nghI9Y43-D0",
       "https://www.youtube.com/watch?v=xONQjW7UQs4"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-046",
     "offering_key": [
@@ -4011,7 +3941,7 @@
     ]
   },
   {
-    "id": "HANYANG-V058",
+    "id": "HANYANG-V057",
     "school": "HANYANG",
     "department": "",
     "course": "건물유체 및 열역학",
@@ -4019,7 +3949,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4070,7 +4000,7 @@
       "https://www.youtube.com/watch?v=FdOPHDYBTC4",
       "https://www.youtube.com/watch?v=G5BTu0y5PXk"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-047",
     "offering_key": [
@@ -4081,7 +4011,7 @@
     ]
   },
   {
-    "id": "HANYANG-V059",
+    "id": "HANYANG-V058",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "채권론",
@@ -4089,7 +4019,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4140,7 +4070,7 @@
       "https://www.youtube.com/watch?v=Mm77dflkacE",
       "https://www.youtube.com/watch?v=5XPS3UDBm0A"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-048",
     "offering_key": [
@@ -4151,7 +4081,7 @@
     ]
   },
   {
-    "id": "HANYANG-V060",
+    "id": "HANYANG-V059",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >사회체육학",
     "course": "스포츠와 법",
@@ -4159,7 +4089,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4210,7 +4140,7 @@
       "https://www.youtube.com/watch?v=ChqgbrqEzq0",
       "https://www.youtube.com/watch?v=5cbXayYvGn0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-049",
     "offering_key": [
@@ -4221,7 +4151,7 @@
     ]
   },
   {
-    "id": "HANYANG-V061",
+    "id": "HANYANG-V060",
     "school": "HANYANG",
     "department": "",
     "course": "국제관계이론",
@@ -4229,7 +4159,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4280,7 +4210,7 @@
       "https://www.youtube.com/watch?v=JauIxerC_SU",
       "https://www.youtube.com/watch?v=nD-l4LRscsk"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-050",
     "offering_key": [
@@ -4291,7 +4221,7 @@
     ]
   },
   {
-    "id": "HANYANG-V062",
+    "id": "HANYANG-V061",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "금융공학실습",
@@ -4299,7 +4229,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4350,7 +4280,7 @@
       "https://www.youtube.com/watch?v=uCxG90PBgDM",
       "https://www.youtube.com/watch?v=7B8mJYivaVs"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-051",
     "offering_key": [
@@ -4361,7 +4291,7 @@
     ]
   },
   {
-    "id": "HANYANG-V063",
+    "id": "HANYANG-V062",
     "school": "HANYANG",
     "department": "공학 >정밀ㆍ에너지 >신소재공학",
     "course": "재료과학1",
@@ -4369,7 +4299,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4420,7 +4350,7 @@
       "https://www.youtube.com/watch?v=wgzVY5cfPDM",
       "https://www.youtube.com/watch?v=DUJU4HKciHY"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-052",
     "offering_key": [
@@ -4431,7 +4361,7 @@
     ]
   },
   {
-    "id": "HANYANG-V064",
+    "id": "HANYANG-V063",
     "school": "HANYANG",
     "department": "사회과학 >법률 >공법학",
     "course": "행정법학2",
@@ -4439,7 +4369,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4490,7 +4420,7 @@
       "https://www.youtube.com/watch?v=1yVxIi0Wz1Y",
       "https://www.youtube.com/watch?v=c7VpZrqFCTM"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-053",
     "offering_key": [
@@ -4501,7 +4431,7 @@
     ]
   },
   {
-    "id": "HANYANG-V065",
+    "id": "HANYANG-V064",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >국어국문학",
     "course": "한국어 의미론",
@@ -4509,7 +4439,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4560,7 +4490,7 @@
       "https://www.youtube.com/watch?v=cPOD4MvdxcM",
       "https://www.youtube.com/watch?v=GsqM2PJURG0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-054",
     "offering_key": [
@@ -4571,7 +4501,7 @@
     ]
   },
   {
-    "id": "HANYANG-V066",
+    "id": "HANYANG-V065",
     "school": "HANYANG",
     "department": "자연과학 >생물ㆍ화학ㆍ환경 >화학",
     "course": "일반화학 및 실험2",
@@ -4579,7 +4509,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4630,7 +4560,7 @@
       "https://www.youtube.com/watch?v=LzNawB4Pbu8",
       "https://www.youtube.com/watch?v=XIPPP6_wE3E"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-055",
     "offering_key": [
@@ -4641,7 +4571,7 @@
     ]
   },
   {
-    "id": "HANYANG-V067",
+    "id": "HANYANG-V066",
     "school": "HANYANG",
     "department": "인문과학 >인문과학기타 >유럽학",
     "course": "유럽영상문화",
@@ -4649,7 +4579,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4700,7 +4630,7 @@
       "https://www.youtube.com/watch?v=Cly-lUvleRc",
       "https://www.youtube.com/watch?v=43s-Nxmbf0U"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-056",
     "offering_key": [
@@ -4711,7 +4641,7 @@
     ]
   },
   {
-    "id": "HANYANG-V068",
+    "id": "HANYANG-V067",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어학",
     "course": "영어학특강",
@@ -4719,7 +4649,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4770,7 +4700,7 @@
       "https://www.youtube.com/watch?v=s8Fs1e1EZs8",
       "https://www.youtube.com/watch?v=_b5LEHxRaC8"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-057",
     "offering_key": [
@@ -4781,7 +4711,7 @@
     ]
   },
   {
-    "id": "HANYANG-V069",
+    "id": "HANYANG-V068",
     "school": "HANYANG",
     "department": "공학 >기계ㆍ금속 >기계공학",
     "course": "설비공학",
@@ -4789,7 +4719,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4840,7 +4770,7 @@
       "https://www.youtube.com/watch?v=oWOBgZQChlA",
       "https://www.youtube.com/watch?v=Kb4SKTSF0PM"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-058",
     "offering_key": [
@@ -4851,7 +4781,7 @@
     ]
   },
   {
-    "id": "HANYANG-V070",
+    "id": "HANYANG-V069",
     "school": "HANYANG",
     "department": "사회과학 >법률 >공법학",
     "course": "민사법실무2",
@@ -4859,7 +4789,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4910,7 +4840,7 @@
       "https://www.youtube.com/watch?v=FAi_rN5zuqE",
       "https://www.youtube.com/watch?v=gJ2U_qTLchU"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-059",
     "offering_key": [
@@ -4921,7 +4851,7 @@
     ]
   },
   {
-    "id": "HANYANG-V071",
+    "id": "HANYANG-V070",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
     "course": "무용미학",
@@ -4929,7 +4859,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -4980,7 +4910,7 @@
       "https://www.youtube.com/watch?v=q0hhawsz3-U",
       "https://www.youtube.com/watch?v=4FXHz4C6X1Y"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-060",
     "offering_key": [
@@ -4991,7 +4921,7 @@
     ]
   },
   {
-    "id": "HANYANG-V072",
+    "id": "HANYANG-V071",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >독어독문학",
     "course": "디지털 예술과 문화",
@@ -4999,7 +4929,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5050,7 +4980,7 @@
       "https://www.youtube.com/watch?v=I8Sjpf-JXJw",
       "https://www.youtube.com/watch?v=T1AJY-jfozs"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-061",
     "offering_key": [
@@ -5061,7 +4991,7 @@
     ]
   },
   {
-    "id": "HANYANG-V073",
+    "id": "HANYANG-V072",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
     "course": "동양의 전통과 예술이론",
@@ -5069,7 +4999,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5120,7 +5050,7 @@
       "https://www.youtube.com/watch?v=Q-KA3VtkgTI",
       "https://www.youtube.com/watch?v=Q5aqEsY1HWI"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-062",
     "offering_key": [
@@ -5131,7 +5061,7 @@
     ]
   },
   {
-    "id": "HANYANG-V074",
+    "id": "HANYANG-V073",
     "school": "HANYANG",
     "department": "의약학 >간호 >간호학",
     "course": "기본간호학 및 실습2",
@@ -5139,7 +5069,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5190,7 +5120,7 @@
       "https://www.youtube.com/watch?v=-OM8Ny5_yYE",
       "https://www.youtube.com/watch?v=S4F_1FAM-DY"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-063",
     "offering_key": [
@@ -5201,7 +5131,7 @@
     ]
   },
   {
-    "id": "HANYANG-V075",
+    "id": "HANYANG-V074",
     "school": "HANYANG",
     "department": "자연과학 >생활과학 >의류학",
     "course": "CAD 및 그래픽스2",
@@ -5209,7 +5139,7 @@
     "year": 2015,
     "semester": 2,
     "term": "2015-2",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5260,7 +5190,7 @@
       "https://www.youtube.com/watch?v=wmT7r8bfLTk",
       "https://www.youtube.com/watch?v=DecfH7x9y6A"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-064",
     "offering_key": [
@@ -5271,7 +5201,7 @@
     ]
   },
   {
-    "id": "HANYANG-V076",
+    "id": "HANYANG-V075",
     "school": "HANYANG",
     "department": "공학 >기계ㆍ금속 >기계공학",
     "course": "재료역학1",
@@ -5279,7 +5209,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5330,7 +5260,7 @@
       "https://www.youtube.com/watch?v=5Jvir3pJyms",
       "https://www.youtube.com/watch?v=DuAP0rdw1n0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-065",
     "offering_key": [
@@ -5341,77 +5271,7 @@
     ]
   },
   {
-    "id": "HANYANG-V077",
-    "school": "HANYANG",
-    "department": "공학 >전기ㆍ전자 >전기공학",
-    "course": "전기공학",
-    "instructor": "박관규",
-    "year": 2015,
-    "semester": 1,
-    "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
-    "kind": "course_recording",
-    "host": "youtube",
-    "access": "no_login",
-    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygzwefBWg31Mu9AnMto0nsm",
-    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygzwefBWg31Mu9AnMto0nsm",
-    "episodes": [
-      {
-        "label": "20150609 전기공학",
-        "url": "https://www.youtube.com/watch?v=e4yc8hi4Udo",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-1",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-066"
-      },
-      {
-        "label": "20150604 전기공학",
-        "url": "https://www.youtube.com/watch?v=lcxhbXI8UQs",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-1",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-066"
-      },
-      {
-        "label": "20150602 전기공학",
-        "url": "https://www.youtube.com/watch?v=RgWbSVR30XE",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-1",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-066"
-      }
-    ],
-    "related_ids": [],
-    "evidence": [
-      "https://www.youtube.com/playlist?list=PLSN_PltQeOygzwefBWg31Mu9AnMto0nsm",
-      "https://www.youtube.com/watch?v=e4yc8hi4Udo",
-      "https://www.youtube.com/watch?v=lcxhbXI8UQs",
-      "https://www.youtube.com/watch?v=RgWbSVR30XE"
-    ],
-    "notes": "녹화 날짜 기준",
-    "reason": "admitted",
-    "source_ref": "b2b-066",
-    "offering_key": [
-      "HANYANG",
-      "전기공학",
-      "2015-1",
-      "박관규"
-    ]
-  },
-  {
-    "id": "HANYANG-V078",
+    "id": "HANYANG-V076",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >회계학",
     "course": "재무사례연구",
@@ -5419,7 +5279,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5470,7 +5330,7 @@
       "https://www.youtube.com/watch?v=as58SmsgYv8",
       "https://www.youtube.com/watch?v=S1i06BF1YD0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-067",
     "offering_key": [
@@ -5481,7 +5341,7 @@
     ]
   },
   {
-    "id": "HANYANG-V079",
+    "id": "HANYANG-V077",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >회계학",
     "course": "채권금융론",
@@ -5489,7 +5349,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5527,7 +5387,7 @@
       "https://www.youtube.com/watch?v=LQoWCuYndyQ",
       "https://www.youtube.com/watch?v=49ZDwkusxs8"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-068",
     "offering_key": [
@@ -5538,7 +5398,7 @@
     ]
   },
   {
-    "id": "HANYANG-V080",
+    "id": "HANYANG-V078",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "영어사연구",
@@ -5546,7 +5406,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5571,7 +5431,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyhAQaHnRp-z1ezsVUxAS4Pj",
       "https://www.youtube.com/watch?v=J3jLIHwszlU"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-069",
     "offering_key": [
@@ -5582,51 +5442,7 @@
     ]
   },
   {
-    "id": "HANYANG-V081",
-    "school": "HANYANG",
-    "department": "공학 >토목ㆍ도시 >토목공학",
-    "course": "철근콘크리트",
-    "instructor": "조병완",
-    "year": 2015,
-    "semester": 1,
-    "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
-    "kind": "course_recording",
-    "host": "youtube",
-    "access": "no_login",
-    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyi5zpAFVZM2b2IjLA6j5PX3",
-    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyi5zpAFVZM2b2IjLA6j5PX3",
-    "episodes": [
-      {
-        "label": "20150609 철근콘크리트",
-        "url": "https://www.youtube.com/watch?v=TR_MIiEjR7c",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-1",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-070"
-      }
-    ],
-    "related_ids": [],
-    "evidence": [
-      "https://www.youtube.com/playlist?list=PLSN_PltQeOyi5zpAFVZM2b2IjLA6j5PX3",
-      "https://www.youtube.com/watch?v=TR_MIiEjR7c"
-    ],
-    "notes": "녹화 날짜 기준",
-    "reason": "admitted",
-    "source_ref": "b2b-070",
-    "offering_key": [
-      "HANYANG",
-      "철근콘크리트",
-      "2015-1",
-      "조병완"
-    ]
-  },
-  {
-    "id": "HANYANG-V082",
+    "id": "HANYANG-V079",
     "school": "HANYANG",
     "department": "",
     "course": "품질경영",
@@ -5634,7 +5450,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5659,7 +5475,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyjTW8uAEbcZLixk6vXG1uEG",
       "https://www.youtube.com/watch?v=Q1bBxO90j08"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-071",
     "offering_key": [
@@ -5670,51 +5486,7 @@
     ]
   },
   {
-    "id": "HANYANG-V083",
-    "school": "HANYANG",
-    "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
-    "course": "서양의 전통과 예술이론",
-    "instructor": "최문애",
-    "year": 2015,
-    "semester": 1,
-    "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
-    "kind": "course_recording",
-    "host": "youtube",
-    "access": "no_login",
-    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyjhviirE4g8Q0uIZuq9vxRo",
-    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyjhviirE4g8Q0uIZuq9vxRo",
-    "episodes": [
-      {
-        "label": "20150609 서양의전통과예술이론",
-        "url": "https://www.youtube.com/watch?v=Ms2sq3JvnPA",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-1",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-072"
-      }
-    ],
-    "related_ids": [],
-    "evidence": [
-      "https://www.youtube.com/playlist?list=PLSN_PltQeOyjhviirE4g8Q0uIZuq9vxRo",
-      "https://www.youtube.com/watch?v=Ms2sq3JvnPA"
-    ],
-    "notes": "녹화 날짜 기준",
-    "reason": "admitted",
-    "source_ref": "b2b-072",
-    "offering_key": [
-      "HANYANG",
-      "서양의전통과예술이론",
-      "2015-1",
-      "최문애"
-    ]
-  },
-  {
-    "id": "HANYANG-V084",
+    "id": "HANYANG-V080",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >연극영화 >연극영화학",
     "course": "서양연극사1",
@@ -5722,7 +5494,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5747,7 +5519,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyi78B2uK_bB_kZz7yE-Qf4y",
       "https://www.youtube.com/watch?v=0xL8XupYLbM"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-073",
     "offering_key": [
@@ -5758,51 +5530,7 @@
     ]
   },
   {
-    "id": "HANYANG-V085",
-    "school": "HANYANG",
-    "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
-    "course": "무형문화재 춤분석",
-    "instructor": "김윤지",
-    "year": 2015,
-    "semester": 1,
-    "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
-    "kind": "course_recording",
-    "host": "youtube",
-    "access": "no_login",
-    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyh3MIaW1TrWpvevXG9m-8uE",
-    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyh3MIaW1TrWpvevXG9m-8uE",
-    "episodes": [
-      {
-        "label": "20150609 무형문화재춤분석",
-        "url": "https://www.youtube.com/watch?v=2nWBPrduDqA",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-1",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-074"
-      }
-    ],
-    "related_ids": [],
-    "evidence": [
-      "https://www.youtube.com/playlist?list=PLSN_PltQeOyh3MIaW1TrWpvevXG9m-8uE",
-      "https://www.youtube.com/watch?v=2nWBPrduDqA"
-    ],
-    "notes": "녹화 날짜 기준",
-    "reason": "admitted",
-    "source_ref": "b2b-074",
-    "offering_key": [
-      "HANYANG",
-      "무형문화재춤분석",
-      "2015-1",
-      "김윤지"
-    ]
-  },
-  {
-    "id": "HANYANG-V086",
+    "id": "HANYANG-V081",
     "school": "HANYANG",
     "department": "공학 >토목ㆍ도시 >토목공학",
     "course": "해안 및 항만공학과 실험",
@@ -5810,7 +5538,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5835,7 +5563,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyiHTQ0Z1kIeRsMpo_1RGFvR",
       "https://www.youtube.com/watch?v=TvabJPzGCrs"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-075",
     "offering_key": [
@@ -5846,7 +5574,7 @@
     ]
   },
   {
-    "id": "HANYANG-V087",
+    "id": "HANYANG-V082",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >스포츠마케팅학",
     "course": "스포츠와 미디어",
@@ -5854,7 +5582,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5879,7 +5607,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOygjB1-yOlqIGeI-AuJnutcJ",
       "https://www.youtube.com/watch?v=94u0IHzbLhQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-076",
     "offering_key": [
@@ -5890,7 +5618,7 @@
     ]
   },
   {
-    "id": "HANYANG-V088",
+    "id": "HANYANG-V083",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
     "course": "무용의 이해",
@@ -5898,7 +5626,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5923,7 +5651,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyisTXLPl4JgGn0ZxhLk6oYb",
       "https://www.youtube.com/watch?v=ygb_hCxo4LE"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-077",
     "offering_key": [
@@ -5934,7 +5662,7 @@
     ]
   },
   {
-    "id": "HANYANG-V089",
+    "id": "HANYANG-V084",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >무용학",
     "course": "동양무용사",
@@ -5942,7 +5670,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5967,7 +5695,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyjos5APhBPy6TwDmy3NRDSS",
       "https://www.youtube.com/watch?v=vMepCvIgzBQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-078",
     "offering_key": [
@@ -5978,15 +5706,15 @@
     ]
   },
   {
-    "id": "HANYANG-V090",
+    "id": "HANYANG-V085",
     "school": "HANYANG",
     "department": "공학 >전기ㆍ전자 >전기공학",
     "course": "현대물리학",
     "instructor": "정명신",
     "year": 2015,
-    "semester": 1,
-    "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "semester": "summer",
+    "term": "2015-summer",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -5999,7 +5727,7 @@
         "platform": "youtube",
         "host": "youtube",
         "access": "no_login",
-        "recording_term": "2015-1",
+        "recording_term": "2015-summer",
         "evidence_level": "playback_verified",
         "checked_date": "2026-12-07",
         "relation": "own_course",
@@ -6011,18 +5739,18 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOygJU1uFqsP_hlNzd6-FjayH",
       "https://www.youtube.com/watch?v=HqI_a65YxBc"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-079",
     "offering_key": [
       "HANYANG",
       "현대물리학",
-      "2015-1",
+      "2015-summer",
       "정명신"
     ]
   },
   {
-    "id": "HANYANG-V091",
+    "id": "HANYANG-V086",
     "school": "HANYANG",
     "department": "공학 >토목ㆍ도시 >도시공학",
     "course": "환경공학개론",
@@ -6030,7 +5758,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6055,7 +5783,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyi79MsYy-5YtJ7iHdnd2xjo",
       "https://www.youtube.com/watch?v=vRar67KI6ag"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-080",
     "offering_key": [
@@ -6066,7 +5794,7 @@
     ]
   },
   {
-    "id": "HANYANG-V092",
+    "id": "HANYANG-V087",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >한국어학",
     "course": "대화와 텍스트 분석",
@@ -6074,7 +5802,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6099,7 +5827,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyjhZNESV-5Y2kbcUjljRMzS",
       "https://www.youtube.com/watch?v=JSe3EZUI4tE"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-081",
     "offering_key": [
@@ -6110,7 +5838,7 @@
     ]
   },
   {
-    "id": "HANYANG-V093",
+    "id": "HANYANG-V088",
     "school": "HANYANG",
     "department": "사회과학 >법률 >공법학",
     "course": "행정법학1",
@@ -6118,7 +5846,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6143,7 +5871,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyhjoVVvfgCj29kw1oz9zvWO",
       "https://www.youtube.com/watch?v=RwR38NW8R2U"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-082",
     "offering_key": [
@@ -6154,7 +5882,7 @@
     ]
   },
   {
-    "id": "HANYANG-V094",
+    "id": "HANYANG-V089",
     "school": "HANYANG",
     "department": "자연과학 >생물ㆍ화학ㆍ환경 >생화학",
     "course": "일반화학 및 실험1",
@@ -6162,7 +5890,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6187,7 +5915,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyiAynHMXOZulQc8Yu5M5TWI",
       "https://www.youtube.com/watch?v=ZrZAxOOEowA"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-083",
     "offering_key": [
@@ -6198,7 +5926,7 @@
     ]
   },
   {
-    "id": "HANYANG-V095",
+    "id": "HANYANG-V090",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "영어의 역사와 문화",
@@ -6206,7 +5934,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6231,7 +5959,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyh07mC73p238QgmD0Uu33gV",
       "https://www.youtube.com/watch?v=_tN-MF8Yx_A"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-084",
     "offering_key": [
@@ -6242,7 +5970,7 @@
     ]
   },
   {
-    "id": "HANYANG-V096",
+    "id": "HANYANG-V091",
     "school": "HANYANG",
     "department": "공학 >정밀ㆍ에너지 >원자력공학",
     "course": "신뢰성 공학",
@@ -6250,7 +5978,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6275,7 +6003,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyhQqoi84YIJpAkmqZ2CoPzt",
       "https://www.youtube.com/watch?v=_ovICteWOKQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-085",
     "offering_key": [
@@ -6286,15 +6014,15 @@
     ]
   },
   {
-    "id": "HANYANG-V097",
+    "id": "HANYANG-V092",
     "school": "HANYANG",
     "department": "공학 >기계ㆍ금속 >기계공학",
     "course": "재료역학2",
     "instructor": "한석영",
     "year": 2015,
-    "semester": 1,
-    "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "semester": "summer",
+    "term": "2015-summer",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6307,7 +6035,7 @@
         "platform": "youtube",
         "host": "youtube",
         "access": "no_login",
-        "recording_term": "2015-1",
+        "recording_term": "2015-summer",
         "evidence_level": "playback_verified",
         "checked_date": "2026-12-07",
         "relation": "own_course",
@@ -6319,18 +6047,18 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyhqJeWIqlzDHmj3al-Hc-6h",
       "https://www.youtube.com/watch?v=op8sg0EeFMQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-086",
     "offering_key": [
       "HANYANG",
       "재료역학2",
-      "2015-1",
+      "2015-summer",
       "한석영"
     ]
   },
   {
-    "id": "HANYANG-V098",
+    "id": "HANYANG-V093",
     "school": "HANYANG",
     "department": "",
     "course": "민사법실무1",
@@ -6338,7 +6066,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6363,7 +6091,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyiwK17Rpjs40BwPijND3NFJ",
       "https://www.youtube.com/watch?v=pcnAvxESdSw"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-087",
     "offering_key": [
@@ -6374,7 +6102,7 @@
     ]
   },
   {
-    "id": "HANYANG-V099",
+    "id": "HANYANG-V094",
     "school": "HANYANG",
     "department": "사회과학 >법률 >사법학",
     "course": "민법1",
@@ -6382,7 +6110,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6407,7 +6135,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyia8IPc2saQOJG7o9TTtL8V",
       "https://www.youtube.com/watch?v=q8ftBK08Sbw"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-088",
     "offering_key": [
@@ -6418,7 +6146,7 @@
     ]
   },
   {
-    "id": "HANYANG-V100",
+    "id": "HANYANG-V095",
     "school": "HANYANG",
     "department": "자연과학 >생활과학 >의류학",
     "course": "디지털디자인1",
@@ -6426,7 +6154,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6451,7 +6179,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyjAXQ93GGn0OA1mm5hu7vi-",
       "https://www.youtube.com/watch?v=DR1nJgJKNQ0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-089",
     "offering_key": [
@@ -6462,139 +6190,7 @@
     ]
   },
   {
-    "id": "HANYANG-V101",
-    "school": "HANYANG",
-    "department": "사회과학 >경영ㆍ경제 >경영학",
-    "course": "글로벌 금융 커뮤니케이션",
-    "instructor": "김일선",
-    "year": 2015,
-    "semester": 1,
-    "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
-    "kind": "course_recording",
-    "host": "youtube",
-    "access": "no_login",
-    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyjXSZvAigDl2_H13OD8rMEa",
-    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyjXSZvAigDl2_H13OD8rMEa",
-    "episodes": [
-      {
-        "label": "20150604 GlobalCommunicationinFinance",
-        "url": "https://www.youtube.com/watch?v=-Oz67Rx29F8",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-1",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-090"
-      }
-    ],
-    "related_ids": [],
-    "evidence": [
-      "https://www.youtube.com/playlist?list=PLSN_PltQeOyjXSZvAigDl2_H13OD8rMEa",
-      "https://www.youtube.com/watch?v=-Oz67Rx29F8"
-    ],
-    "notes": "녹화 날짜 기준",
-    "reason": "admitted",
-    "source_ref": "b2b-090",
-    "offering_key": [
-      "HANYANG",
-      "글로벌금융커뮤니케이션",
-      "2015-1",
-      "김일선"
-    ]
-  },
-  {
-    "id": "HANYANG-V102",
-    "school": "HANYANG",
-    "department": "공학 >토목ㆍ도시 >토목공학",
-    "course": "대기오염관리",
-    "instructor": "김기현",
-    "year": 2015,
-    "semester": 1,
-    "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
-    "kind": "course_recording",
-    "host": "youtube",
-    "access": "no_login",
-    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygmExmtDty8WYKmelKV7gsD",
-    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygmExmtDty8WYKmelKV7gsD",
-    "episodes": [
-      {
-        "label": "20150603 대기오염관리",
-        "url": "https://www.youtube.com/watch?v=YFl5guefhho",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-1",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-091"
-      }
-    ],
-    "related_ids": [],
-    "evidence": [
-      "https://www.youtube.com/playlist?list=PLSN_PltQeOygmExmtDty8WYKmelKV7gsD",
-      "https://www.youtube.com/watch?v=YFl5guefhho"
-    ],
-    "notes": "녹화 날짜 기준",
-    "reason": "admitted",
-    "source_ref": "b2b-091",
-    "offering_key": [
-      "HANYANG",
-      "대기오염관리",
-      "2015-1",
-      "김기현"
-    ]
-  },
-  {
-    "id": "HANYANG-V103",
-    "school": "HANYANG",
-    "department": "사회과학 >경영ㆍ경제 >경제학",
-    "course": "노동경제",
-    "instructor": "박철성",
-    "year": 2015,
-    "semester": 1,
-    "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
-    "kind": "course_recording",
-    "host": "youtube",
-    "access": "no_login",
-    "course_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyhHFSaKEoTwF4rx5Av_WFCL",
-    "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOyhHFSaKEoTwF4rx5Av_WFCL",
-    "episodes": [
-      {
-        "label": "20150610 노동경제",
-        "url": "https://www.youtube.com/watch?v=ERtmcsfQ5sI",
-        "platform": "youtube",
-        "host": "youtube",
-        "access": "no_login",
-        "recording_term": "2015-1",
-        "evidence_level": "playback_verified",
-        "checked_date": "2026-12-07",
-        "relation": "own_course",
-        "source_ref": "b2b-092"
-      }
-    ],
-    "related_ids": [],
-    "evidence": [
-      "https://www.youtube.com/playlist?list=PLSN_PltQeOyhHFSaKEoTwF4rx5Av_WFCL",
-      "https://www.youtube.com/watch?v=ERtmcsfQ5sI"
-    ],
-    "notes": "녹화 날짜 기준",
-    "reason": "admitted",
-    "source_ref": "b2b-092",
-    "offering_key": [
-      "HANYANG",
-      "노동경제",
-      "2015-1",
-      "박철성"
-    ]
-  },
-  {
-    "id": "HANYANG-V104",
+    "id": "HANYANG-V096",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >국제경영 및 통상학",
     "course": "국제금융",
@@ -6602,7 +6198,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6627,7 +6223,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOygmtmPbmIjv697V2gp5qiUn",
       "https://www.youtube.com/watch?v=wydAfDzlcFQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-093",
     "offering_key": [
@@ -6638,7 +6234,7 @@
     ]
   },
   {
-    "id": "HANYANG-V105",
+    "id": "HANYANG-V097",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "경제통계분석",
@@ -6646,7 +6242,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6684,7 +6280,7 @@
       "https://www.youtube.com/watch?v=mPYqXc8eTVs",
       "https://www.youtube.com/watch?v=Ki54eEbXcEE"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-094",
     "offering_key": [
@@ -6695,7 +6291,7 @@
     ]
   },
   {
-    "id": "HANYANG-V106",
+    "id": "HANYANG-V098",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "건축사",
@@ -6703,7 +6299,7 @@
     "year": 2015,
     "semester": 1,
     "term": "2015-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -6754,7 +6350,7 @@
       "https://www.youtube.com/watch?v=C9aaQ4hUB94",
       "https://www.youtube.com/watch?v=tNx-BJB9drg"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-095",
     "offering_key": [
@@ -6765,7 +6361,7 @@
     ]
   },
   {
-    "id": "HANYANG-V107",
+    "id": "HANYANG-V099",
     "school": "HANYANG",
     "department": "",
     "course": "로맨틱소설",
@@ -6835,7 +6431,7 @@
     ]
   },
   {
-    "id": "HANYANG-V108",
+    "id": "HANYANG-V100",
     "school": "HANYANG",
     "department": "",
     "course": "청정에너지분리막기술",
@@ -6905,7 +6501,7 @@
     ]
   },
   {
-    "id": "HANYANG-V109",
+    "id": "HANYANG-V101",
     "school": "HANYANG",
     "department": "",
     "course": "프로스포츠산업연구",
@@ -6975,7 +6571,7 @@
     ]
   },
   {
-    "id": "HANYANG-V110",
+    "id": "HANYANG-V102",
     "school": "HANYANG",
     "department": "",
     "course": "CAD 및 그래픽스Ⅱ",
@@ -7045,7 +6641,7 @@
     ]
   },
   {
-    "id": "HANYANG-V111",
+    "id": "HANYANG-V103",
     "school": "HANYANG",
     "department": "",
     "course": "시스템감리론",
@@ -7115,7 +6711,7 @@
     ]
   },
   {
-    "id": "HANYANG-V112",
+    "id": "HANYANG-V104",
     "school": "HANYANG",
     "department": "",
     "course": "영어학 개론",
@@ -7185,7 +6781,7 @@
     ]
   },
   {
-    "id": "HANYANG-V113",
+    "id": "HANYANG-V105",
     "school": "HANYANG",
     "department": "",
     "course": "17-18세기 영시",
@@ -7255,7 +6851,7 @@
     ]
   },
   {
-    "id": "HANYANG-V114",
+    "id": "HANYANG-V106",
     "school": "HANYANG",
     "department": "",
     "course": "물권법",
@@ -7325,7 +6921,7 @@
     ]
   },
   {
-    "id": "HANYANG-V115",
+    "id": "HANYANG-V107",
     "school": "HANYANG",
     "department": "",
     "course": "기초스페인어",
@@ -7382,7 +6978,7 @@
     ]
   },
   {
-    "id": "HANYANG-V116",
+    "id": "HANYANG-V108",
     "school": "HANYANG",
     "department": "",
     "course": "건설경제학",
@@ -7426,7 +7022,7 @@
     ]
   },
   {
-    "id": "HANYANG-V117",
+    "id": "HANYANG-V109",
     "school": "HANYANG",
     "department": "",
     "course": "공업역학",
@@ -7470,7 +7066,7 @@
     ]
   },
   {
-    "id": "HANYANG-V118",
+    "id": "HANYANG-V110",
     "school": "HANYANG",
     "department": "",
     "course": "재무금융컨설팅",
@@ -7514,7 +7110,7 @@
     ]
   },
   {
-    "id": "HANYANG-V119",
+    "id": "HANYANG-V111",
     "school": "HANYANG",
     "department": "공학 >산업 >산업공학",
     "course": "기업진단론",
@@ -7558,7 +7154,7 @@
     ]
   },
   {
-    "id": "HANYANG-V120",
+    "id": "HANYANG-V112",
     "school": "HANYANG",
     "department": "공학 >기계ㆍ금속 >기계공학",
     "course": "기구학",
@@ -7602,7 +7198,7 @@
     ]
   },
   {
-    "id": "HANYANG-V121",
+    "id": "HANYANG-V113",
     "school": "HANYANG",
     "department": "",
     "course": "국제금융시장과 국제투자",
@@ -7672,7 +7268,7 @@
     ]
   },
   {
-    "id": "HANYANG-V122",
+    "id": "HANYANG-V114",
     "school": "HANYANG",
     "department": "",
     "course": "디스플레이 설계 및 공정",
@@ -7742,7 +7338,7 @@
     ]
   },
   {
-    "id": "HANYANG-V123",
+    "id": "HANYANG-V115",
     "school": "HANYANG",
     "department": "",
     "course": "상하수도공학",
@@ -7812,7 +7408,7 @@
     ]
   },
   {
-    "id": "HANYANG-V124",
+    "id": "HANYANG-V116",
     "school": "HANYANG",
     "department": "",
     "course": "대기환경",
@@ -7882,7 +7478,7 @@
     ]
   },
   {
-    "id": "HANYANG-V125",
+    "id": "HANYANG-V117",
     "school": "HANYANG",
     "department": "",
     "course": "컴퓨터파이낸스",
@@ -7939,7 +7535,7 @@
     ]
   },
   {
-    "id": "HANYANG-V126",
+    "id": "HANYANG-V118",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "현대 영어학의 이해",
@@ -7947,7 +7543,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -7972,7 +7568,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyi-tai5f_jyLxmpIyQwUyK8",
       "https://www.youtube.com/watch?v=CmJOfJ9uPp0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-115",
     "offering_key": [
@@ -7983,7 +7579,7 @@
     ]
   },
   {
-    "id": "HANYANG-V127",
+    "id": "HANYANG-V119",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "사랑과 영문학",
@@ -7991,7 +7587,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8016,7 +7612,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOygbicfBAPp-g0Pw7h-1dkFf",
       "https://www.youtube.com/watch?v=ya5j9Ap_tno"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-116",
     "offering_key": [
@@ -8027,7 +7623,7 @@
     ]
   },
   {
-    "id": "HANYANG-V128",
+    "id": "HANYANG-V120",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >행정학",
     "course": "행정법 2",
@@ -8035,7 +7631,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8060,7 +7656,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyiH9b-x9DB-SwZqqdLqusSt",
       "https://www.youtube.com/watch?v=HLTfMC_1reY"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-117",
     "offering_key": [
@@ -8071,7 +7667,7 @@
     ]
   },
   {
-    "id": "HANYANG-V129",
+    "id": "HANYANG-V121",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >디자인 >컴퓨터디자인학",
     "course": "디지털디자인의 이해",
@@ -8079,7 +7675,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8104,7 +7700,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyjE5-duqDlmZQbZnXeyfxN8",
       "https://www.youtube.com/watch?v=6Ud6O-UimZI"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-118",
     "offering_key": [
@@ -8115,7 +7711,7 @@
     ]
   },
   {
-    "id": "HANYANG-V130",
+    "id": "HANYANG-V122",
     "school": "HANYANG",
     "department": "",
     "course": "19,20세기 영미시",
@@ -8123,7 +7719,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8148,7 +7744,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyjgQfgPlq-fOVwHdspW7FM-",
       "https://www.youtube.com/watch?v=Hs3NwVLnoB0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-119",
     "offering_key": [
@@ -8159,7 +7755,7 @@
     ]
   },
   {
-    "id": "HANYANG-V131",
+    "id": "HANYANG-V123",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >영어영문학",
     "course": "창의적 시쓰기",
@@ -8167,7 +7763,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8192,7 +7788,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyh-567fjS7VVZdrxPGNBczu",
       "https://www.youtube.com/watch?v=bVL5NOsLfG4"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-120",
     "offering_key": [
@@ -8203,7 +7799,7 @@
     ]
   },
   {
-    "id": "HANYANG-V132",
+    "id": "HANYANG-V124",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >스포츠마케팅학",
     "course": "스포츠산업개론",
@@ -8211,7 +7807,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8236,7 +7832,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOygv1xPK8V-ifhwREuDRnBI3",
       "https://www.youtube.com/watch?v=dxrnKeewxPQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-121",
     "offering_key": [
@@ -8247,7 +7843,7 @@
     ]
   },
   {
-    "id": "HANYANG-V133",
+    "id": "HANYANG-V125",
     "school": "HANYANG",
     "department": "공학 >정밀ㆍ에너지 >광학공학",
     "course": "바이오옵틱스",
@@ -8255,7 +7851,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8280,7 +7876,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyh5muNhwxGJIxdKluaRB-du",
       "https://www.youtube.com/watch?v=F_PDOo3-nbM"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-122",
     "offering_key": [
@@ -8291,7 +7887,7 @@
     ]
   },
   {
-    "id": "HANYANG-V134",
+    "id": "HANYANG-V126",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >관광경영학",
     "course": "관광자원경제론",
@@ -8299,7 +7895,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8324,7 +7920,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyhtQLXe2Y1j44SRSO0oeo74",
       "https://www.youtube.com/watch?v=J-dgVfpKt1Y"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-123",
     "offering_key": [
@@ -8335,7 +7931,7 @@
     ]
   },
   {
-    "id": "HANYANG-V135",
+    "id": "HANYANG-V127",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "마케팅개론",
@@ -8343,7 +7939,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8368,7 +7964,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyid7eKLF3TZjKecx41do1_T",
       "https://www.youtube.com/watch?v=Hl1cPJSp3gE"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-124",
     "offering_key": [
@@ -8379,7 +7975,7 @@
     ]
   },
   {
-    "id": "HANYANG-V136",
+    "id": "HANYANG-V128",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "고급재무이론과 실무",
@@ -8387,7 +7983,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8412,7 +8008,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyielvNJKMJJXTGdAl0Qhvjc",
       "https://www.youtube.com/watch?v=q2D3JAtdD-I"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-125",
     "offering_key": [
@@ -8423,7 +8019,7 @@
     ]
   },
   {
-    "id": "HANYANG-V137",
+    "id": "HANYANG-V129",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "구조해석",
@@ -8431,7 +8027,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8456,7 +8052,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyhIYMRiroRO-4sjATjNolMS",
       "https://www.youtube.com/watch?v=L89VS77BzTA"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-126",
     "offering_key": [
@@ -8467,7 +8063,7 @@
     ]
   },
   {
-    "id": "HANYANG-V138",
+    "id": "HANYANG-V130",
     "school": "HANYANG",
     "department": "자연과학 >생물ㆍ화학ㆍ환경 >화학",
     "course": "분석화학",
@@ -8475,7 +8071,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8500,7 +8096,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyjFC8LIeaC3sr9Bw8OT5Tar",
       "https://www.youtube.com/watch?v=SLM6-S86xFI"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-127",
     "offering_key": [
@@ -8511,7 +8107,7 @@
     ]
   },
   {
-    "id": "HANYANG-V139",
+    "id": "HANYANG-V131",
     "school": "HANYANG",
     "department": "공학 >정밀ㆍ에너지 >고분자공학",
     "course": "분리막공정",
@@ -8519,7 +8115,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8544,7 +8140,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyihe-bGHEhlrH63raDBsS9M",
       "https://www.youtube.com/watch?v=ofV7YRgq-qk"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-128",
     "offering_key": [
@@ -8555,7 +8151,7 @@
     ]
   },
   {
-    "id": "HANYANG-V140",
+    "id": "HANYANG-V132",
     "school": "HANYANG",
     "department": "",
     "course": "고분자화학",
@@ -8563,7 +8159,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8588,7 +8184,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyjx_SICqb8KaorjWTgFVDZw",
       "https://www.youtube.com/watch?v=udHbLDLqA_8"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-129",
     "offering_key": [
@@ -8599,7 +8195,7 @@
     ]
   },
   {
-    "id": "HANYANG-V141",
+    "id": "HANYANG-V133",
     "school": "HANYANG",
     "department": "",
     "course": "재무경제",
@@ -8607,7 +8203,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8632,7 +8228,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyimIXdgx9D_27zs7piBUlFH",
       "https://www.youtube.com/watch?v=fn9B0KQ5SjQ"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-130",
     "offering_key": [
@@ -8643,7 +8239,7 @@
     ]
   },
   {
-    "id": "HANYANG-V142",
+    "id": "HANYANG-V134",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "경제통계분석",
@@ -8651,7 +8247,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8676,7 +8272,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyiHBaK7v3K_HYk_oI4DraLY",
       "https://www.youtube.com/watch?v=R73UCN581Ro"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-131",
     "offering_key": [
@@ -8687,7 +8283,7 @@
     ]
   },
   {
-    "id": "HANYANG-V143",
+    "id": "HANYANG-V135",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "고급 양자역학",
@@ -8695,7 +8291,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8720,7 +8316,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyj47rUKiSLjpQ_mVrhWAhJ9",
       "https://www.youtube.com/watch?v=Fj5z4PWpnTU"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-132",
     "offering_key": [
@@ -8731,7 +8327,7 @@
     ]
   },
   {
-    "id": "HANYANG-V144",
+    "id": "HANYANG-V136",
     "school": "HANYANG",
     "department": "공학 >전기ㆍ전자 >전기전자공학",
     "course": "정보디스플레이 공학개론",
@@ -8739,7 +8335,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8764,7 +8360,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyiIs8Re-XvaJ1hZ3aXVDkGZ",
       "https://www.youtube.com/watch?v=zvCsJxXk-x4"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-133",
     "offering_key": [
@@ -8775,7 +8371,7 @@
     ]
   },
   {
-    "id": "HANYANG-V145",
+    "id": "HANYANG-V137",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "경제학입문",
@@ -8783,7 +8379,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8808,7 +8404,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOygvc-GN7uf_sv1LLV-lfZcC",
       "https://www.youtube.com/watch?v=8QmhQC-XFlw"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-134",
     "offering_key": [
@@ -8819,7 +8415,7 @@
     ]
   },
   {
-    "id": "HANYANG-V146",
+    "id": "HANYANG-V138",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >정치외교학",
     "course": "국제정치경제",
@@ -8827,7 +8423,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8852,7 +8448,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyh6OGLn5Vl5o4oZHikfNnMt",
       "https://www.youtube.com/watch?v=ah1JHywrRF0"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-135",
     "offering_key": [
@@ -8863,7 +8459,7 @@
     ]
   },
   {
-    "id": "HANYANG-V147",
+    "id": "HANYANG-V139",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >미디어학",
     "course": "유비쿼터스 시대의 출판 및 기획",
@@ -8871,7 +8467,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8896,7 +8492,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyhf1FWDtHT6dYcvDnk76CVw",
       "https://www.youtube.com/watch?v=1bV2LOz2h2Y"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-136",
     "offering_key": [
@@ -8907,7 +8503,7 @@
     ]
   },
   {
-    "id": "HANYANG-V148",
+    "id": "HANYANG-V140",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >독어독문학",
     "course": "현대 독문학과 영화",
@@ -8915,7 +8511,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8940,7 +8536,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyg48bU7_5E9153VNksn5ybe",
       "https://www.youtube.com/watch?v=WX6aSEELQK8"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-137",
     "offering_key": [
@@ -8951,7 +8547,7 @@
     ]
   },
   {
-    "id": "HANYANG-V149",
+    "id": "HANYANG-V141",
     "school": "HANYANG",
     "department": "인문과학 >언어ㆍ문학 >독어독문학",
     "course": "독일 영화 입문",
@@ -8959,7 +8555,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -8984,7 +8580,7 @@
       "https://www.youtube.com/playlist?list=PLSN_PltQeOyjzAwSwowE07FbwQx1TfZfx",
       "https://www.youtube.com/watch?v=wZ0bvR-ZXPI"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-138",
     "offering_key": [
@@ -8995,7 +8591,7 @@
     ]
   },
   {
-    "id": "HANYANG-V150",
+    "id": "HANYANG-V142",
     "school": "HANYANG",
     "department": "예술ㆍ체육 >무용ㆍ체육 >스포츠마케팅학",
     "course": "스포츠 산업 컨설팅",
@@ -9003,7 +8599,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -9041,7 +8637,7 @@
       "https://www.youtube.com/watch?v=c3R7Fu22cJM",
       "https://www.youtube.com/watch?v=3A1xuPxTs00"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-139",
     "offering_key": [
@@ -9052,7 +8648,7 @@
     ]
   },
   {
-    "id": "HANYANG-V151",
+    "id": "HANYANG-V143",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >정치외교학",
     "course": "국제자원정치",
@@ -9060,7 +8656,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -9111,7 +8707,7 @@
       "https://www.youtube.com/watch?v=IlexUbqWfsA",
       "https://www.youtube.com/watch?v=xOtsyF-IFA4"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-141",
     "offering_key": [
@@ -9122,7 +8718,7 @@
     ]
   },
   {
-    "id": "HANYANG-V152",
+    "id": "HANYANG-V144",
     "school": "HANYANG",
     "department": "의약학 >의료 >의학",
     "course": "외과학 및 임상실습",
@@ -9130,7 +8726,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -9168,7 +8764,7 @@
       "https://www.youtube.com/watch?v=oRUSC53y66k",
       "https://www.youtube.com/watch?v=IWmsJt9cRiU"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-142",
     "offering_key": [
@@ -9179,7 +8775,7 @@
     ]
   },
   {
-    "id": "HANYANG-V153",
+    "id": "HANYANG-V145",
     "school": "HANYANG",
     "department": "사회과학 >사회과학기타 >정치외교학",
     "course": "정치사회학",
@@ -9187,7 +8783,7 @@
     "year": 2014,
     "semester": 1,
     "term": "2014-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -9225,7 +8821,7 @@
       "https://www.youtube.com/watch?v=Mp0Bz0aEoio",
       "https://www.youtube.com/watch?v=w6xmuDuEYCw"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-143",
     "offering_key": [
@@ -9236,7 +8832,7 @@
     ]
   },
   {
-    "id": "HANYANG-V154",
+    "id": "HANYANG-V146",
     "school": "HANYANG",
     "department": "",
     "course": "유체역학2",
@@ -9282,7 +8878,7 @@
       "https://www.youtube.com/watch?v=0mN-Uj5WjAs",
       "https://www.youtube.com/watch?v=HJRcBh-Nc3A"
     ],
-    "notes": "같은 학기 KOCW 강의 정보 기준",
+    "notes": "같은 학기 KOCW 강의 정보에서 가져옴",
     "reason": "admitted",
     "source_ref": "b2b-144",
     "offering_key": [
@@ -9293,7 +8889,7 @@
     ]
   },
   {
-    "id": "HANYANG-V155",
+    "id": "HANYANG-V147",
     "school": "HANYANG",
     "department": "",
     "course": "경제통계분석",
@@ -9350,7 +8946,7 @@
     ]
   },
   {
-    "id": "HANYANG-V156",
+    "id": "HANYANG-V148",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "계량금융",
@@ -9420,7 +9016,7 @@
     ]
   },
   {
-    "id": "HANYANG-V157",
+    "id": "HANYANG-V149",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "노사관계론",
@@ -9477,7 +9073,7 @@
     ]
   },
   {
-    "id": "HANYANG-V158",
+    "id": "HANYANG-V150",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "미시경제학",
@@ -9547,7 +9143,7 @@
     ]
   },
   {
-    "id": "HANYANG-V159",
+    "id": "HANYANG-V151",
     "school": "HANYANG",
     "department": "",
     "course": "유체역학1",
@@ -9606,7 +9202,7 @@
       "https://www.youtube.com/watch?v=c5024erzsN8",
       "https://www.youtube.com/watch?v=rlINJRGkPuA"
     ],
-    "notes": "같은 학기 KOCW 강의 정보 기준",
+    "notes": "같은 학기 KOCW 강의 정보에서 가져옴",
     "reason": "admitted",
     "source_ref": "b2b-149",
     "offering_key": [
@@ -9617,7 +9213,7 @@
     ]
   },
   {
-    "id": "HANYANG-V160",
+    "id": "HANYANG-V152",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "환경복원공학",
@@ -9674,7 +9270,7 @@
     ]
   },
   {
-    "id": "HANYANG-V161",
+    "id": "HANYANG-V153",
     "school": "HANYANG",
     "department": "",
     "course": "재무금융시계열 예측",
@@ -9718,7 +9314,7 @@
     ]
   },
   {
-    "id": "HANYANG-V162",
+    "id": "HANYANG-V154",
     "school": "HANYANG",
     "department": "",
     "course": "조성화성의 이론 및 기법",
@@ -9788,7 +9384,7 @@
     ]
   },
   {
-    "id": "HANYANG-V163",
+    "id": "HANYANG-V155",
     "school": "HANYANG",
     "department": "",
     "course": "산업공학 개론",
@@ -9858,7 +9454,7 @@
     ]
   },
   {
-    "id": "HANYANG-V164",
+    "id": "HANYANG-V156",
     "school": "HANYANG",
     "department": "",
     "course": "행정법1",
@@ -9928,7 +9524,7 @@
     ]
   },
   {
-    "id": "HANYANG-V165",
+    "id": "HANYANG-V157",
     "school": "HANYANG",
     "department": "",
     "course": "국제정치",
@@ -9998,7 +9594,7 @@
     ]
   },
   {
-    "id": "HANYANG-V166",
+    "id": "HANYANG-V158",
     "school": "HANYANG",
     "department": "",
     "course": "공공경제 2",
@@ -10068,7 +9664,7 @@
     ]
   },
   {
-    "id": "HANYANG-V167",
+    "id": "HANYANG-V159",
     "school": "HANYANG",
     "department": "",
     "course": "행정학이론2",
@@ -10138,7 +9734,7 @@
     ]
   },
   {
-    "id": "HANYANG-V168",
+    "id": "HANYANG-V160",
     "school": "HANYANG",
     "department": "",
     "course": "관광경제학",
@@ -10208,7 +9804,7 @@
     ]
   },
   {
-    "id": "HANYANG-V169",
+    "id": "HANYANG-V161",
     "school": "HANYANG",
     "department": "",
     "course": "스포츠산업조직관리",
@@ -10278,7 +9874,7 @@
     ]
   },
   {
-    "id": "HANYANG-V170",
+    "id": "HANYANG-V162",
     "school": "HANYANG",
     "department": "",
     "course": "현대미술사",
@@ -10348,7 +9944,7 @@
     ]
   },
   {
-    "id": "HANYANG-V171",
+    "id": "HANYANG-V163",
     "school": "HANYANG",
     "department": "",
     "course": "상상력과 과학기술",
@@ -10418,7 +10014,7 @@
     ]
   },
   {
-    "id": "HANYANG-V172",
+    "id": "HANYANG-V164",
     "school": "HANYANG",
     "department": "",
     "course": "생명과학입문",
@@ -10488,7 +10084,7 @@
     ]
   },
   {
-    "id": "HANYANG-V173",
+    "id": "HANYANG-V165",
     "school": "HANYANG",
     "department": "",
     "course": "양자물리학2",
@@ -10545,7 +10141,7 @@
     ]
   },
   {
-    "id": "HANYANG-V174",
+    "id": "HANYANG-V166",
     "school": "HANYANG",
     "department": "",
     "course": "스포츠소비자행동론",
@@ -10602,7 +10198,7 @@
     ]
   },
   {
-    "id": "HANYANG-V175",
+    "id": "HANYANG-V167",
     "school": "HANYANG",
     "department": "",
     "course": "생활속에서 만나는 생물학",
@@ -10646,7 +10242,7 @@
     ]
   },
   {
-    "id": "HANYANG-V176",
+    "id": "HANYANG-V168",
     "school": "HANYANG",
     "department": "",
     "course": "실내디자인 CAD 2",
@@ -10690,7 +10286,7 @@
     ]
   },
   {
-    "id": "HANYANG-V177",
+    "id": "HANYANG-V169",
     "school": "HANYANG",
     "department": "",
     "course": "경제학 원리",
@@ -10734,7 +10330,7 @@
     ]
   },
   {
-    "id": "HANYANG-V178",
+    "id": "HANYANG-V170",
     "school": "HANYANG",
     "department": "",
     "course": "천체와 우주",
@@ -10778,7 +10374,7 @@
     ]
   },
   {
-    "id": "HANYANG-V179",
+    "id": "HANYANG-V171",
     "school": "HANYANG",
     "department": "",
     "course": "정책학개론",
@@ -10822,7 +10418,7 @@
     ]
   },
   {
-    "id": "HANYANG-V180",
+    "id": "HANYANG-V172",
     "school": "HANYANG",
     "department": "",
     "course": "구조동역학",
@@ -10866,7 +10462,7 @@
     ]
   },
   {
-    "id": "HANYANG-V181",
+    "id": "HANYANG-V173",
     "school": "HANYANG",
     "department": "",
     "course": "방송론",
@@ -10910,7 +10506,7 @@
     ]
   },
   {
-    "id": "HANYANG-V182",
+    "id": "HANYANG-V174",
     "school": "HANYANG",
     "department": "",
     "course": "암반공학",
@@ -10954,7 +10550,7 @@
     ]
   },
   {
-    "id": "HANYANG-V183",
+    "id": "HANYANG-V175",
     "school": "HANYANG",
     "department": "",
     "course": "자연환경시스템",
@@ -10998,7 +10594,7 @@
     ]
   },
   {
-    "id": "HANYANG-V184",
+    "id": "HANYANG-V176",
     "school": "HANYANG",
     "department": "",
     "course": "지속가능한개발을 위한 과학기술",
@@ -11042,7 +10638,7 @@
     ]
   },
   {
-    "id": "HANYANG-V185",
+    "id": "HANYANG-V177",
     "school": "HANYANG",
     "department": "",
     "course": "경제원론1",
@@ -11086,7 +10682,7 @@
     ]
   },
   {
-    "id": "HANYANG-V186",
+    "id": "HANYANG-V178",
     "school": "HANYANG",
     "department": "",
     "course": "전자기학(Electromagnetics)",
@@ -11130,7 +10726,7 @@
     ]
   },
   {
-    "id": "HANYANG-V187",
+    "id": "HANYANG-V179",
     "school": "HANYANG",
     "department": "",
     "course": "거시경제학",
@@ -11174,7 +10770,7 @@
     ]
   },
   {
-    "id": "HANYANG-V188",
+    "id": "HANYANG-V180",
     "school": "HANYANG",
     "department": "",
     "course": "기기분석1",
@@ -11218,7 +10814,7 @@
     ]
   },
   {
-    "id": "HANYANG-V189",
+    "id": "HANYANG-V181",
     "school": "HANYANG",
     "department": "",
     "course": "수리물리학2",
@@ -11262,7 +10858,7 @@
     ]
   },
   {
-    "id": "HANYANG-V190",
+    "id": "HANYANG-V182",
     "school": "HANYANG",
     "department": "",
     "course": "세상을 움직이는 커뮤니케이션",
@@ -11306,7 +10902,7 @@
     ]
   },
   {
-    "id": "HANYANG-V191",
+    "id": "HANYANG-V183",
     "school": "HANYANG",
     "department": "건설환경공학부",
     "course": "철근콘크리트공학",
@@ -11363,7 +10959,7 @@
     ]
   },
   {
-    "id": "HANYANG-V192",
+    "id": "HANYANG-V184",
     "school": "HANYANG",
     "department": "스포츠산업학과",
     "course": "스포츠산업개론",
@@ -11433,7 +11029,7 @@
     ]
   },
   {
-    "id": "HANYANG-V193",
+    "id": "HANYANG-V185",
     "school": "HANYANG",
     "department": "",
     "course": "글로벌스포츠마케팅",
@@ -11503,7 +11099,7 @@
     ]
   },
   {
-    "id": "HANYANG-V194",
+    "id": "HANYANG-V186",
     "school": "HANYANG",
     "department": "건설환경공학과",
     "course": "재미있는 유비쿼터스 시대",
@@ -11573,7 +11169,7 @@
     ]
   },
   {
-    "id": "HANYANG-V195",
+    "id": "HANYANG-V187",
     "school": "HANYANG",
     "department": "물리학과",
     "course": "수리물리학1",
@@ -11643,7 +11239,7 @@
     ]
   },
   {
-    "id": "HANYANG-V196",
+    "id": "HANYANG-V188",
     "school": "HANYANG",
     "department": "경영대학 파이낸스경영학과",
     "course": "투자론(영어 강의)",
@@ -11700,7 +11296,7 @@
     ]
   },
   {
-    "id": "HANYANG-V197",
+    "id": "HANYANG-V189",
     "school": "HANYANG",
     "department": "교양교육원",
     "course": "전문학술영어",
@@ -11757,7 +11353,7 @@
     ]
   },
   {
-    "id": "HANYANG-V198",
+    "id": "HANYANG-V190",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "중급영문독해",
@@ -11827,7 +11423,7 @@
     ]
   },
   {
-    "id": "HANYANG-V199",
+    "id": "HANYANG-V191",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "물리현상의 원리",
@@ -11897,7 +11493,7 @@
     ]
   },
   {
-    "id": "HANYANG-V200",
+    "id": "HANYANG-V192",
     "school": "HANYANG",
     "department": "Honors Program",
     "course": "고급 일반물리학 2",
@@ -11954,7 +11550,7 @@
     ]
   },
   {
-    "id": "HANYANG-V201",
+    "id": "HANYANG-V193",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "수리물리학",
@@ -11998,7 +11594,7 @@
     ]
   },
   {
-    "id": "HANYANG-V202",
+    "id": "HANYANG-V194",
     "school": "HANYANG",
     "department": "교육학 >특수교육 >특수교육학",
     "course": "사회적기업가 정신",
@@ -12042,7 +11638,7 @@
     ]
   },
   {
-    "id": "HANYANG-V203",
+    "id": "HANYANG-V195",
     "school": "HANYANG",
     "department": "공학 >기타공학 >시스템경영공학",
     "course": "연구방법론",
@@ -12086,7 +11682,7 @@
     ]
   },
   {
-    "id": "HANYANG-V204",
+    "id": "HANYANG-V196",
     "school": "HANYANG",
     "department": "공학 >건축 >건축학",
     "course": "한국건축사",
@@ -12130,7 +11726,7 @@
     ]
   },
   {
-    "id": "HANYANG-V205",
+    "id": "HANYANG-V197",
     "school": "HANYANG",
     "department": "",
     "course": "회계학",
@@ -12174,7 +11770,7 @@
     ]
   },
   {
-    "id": "HANYANG-V206",
+    "id": "HANYANG-V198",
     "school": "HANYANG",
     "department": "Honors Program",
     "course": "고급 일반물리학 1",
@@ -12218,7 +11814,7 @@
     ]
   },
   {
-    "id": "HANYANG-V207",
+    "id": "HANYANG-V199",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "계량금융",
@@ -12261,7 +11857,7 @@
     ]
   },
   {
-    "id": "HANYANG-V208",
+    "id": "HANYANG-V200",
     "school": "HANYANG",
     "department": "자연과학 >수학ㆍ물리ㆍ천문ㆍ지리 >물리학",
     "course": "스포츠마케팅 원론",
@@ -12304,7 +11900,7 @@
     ]
   },
   {
-    "id": "HANYANG-V209",
+    "id": "HANYANG-V201",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경영학",
     "course": "테크노 경영학",
@@ -12347,7 +11943,7 @@
     ]
   },
   {
-    "id": "HANYANG-V210",
+    "id": "HANYANG-V202",
     "school": "HANYANG",
     "department": "공학 >건축 >건축공학",
     "course": "철근콘트리트구조1",
@@ -12355,7 +11951,7 @@
     "year": 2016,
     "semester": 1,
     "term": "2016-1",
-    "recording_term_evidence": "녹화 날짜 기준",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
     "kind": "course_recording",
     "host": "youtube",
     "access": "no_login",
@@ -12392,7 +11988,7 @@
       "https://www.youtube.com/watch?v=PgnCswNnR8I",
       "https://www.youtube.com/watch?v=WmyPdFhkUGI"
     ],
-    "notes": "녹화 날짜 기준",
+    "notes": "",
     "reason": "admitted",
     "source_ref": "b2b-256",
     "offering_key": [
@@ -12403,7 +11999,7 @@
     ]
   },
   {
-    "id": "HANYANG-V211",
+    "id": "HANYANG-V203",
     "school": "HANYANG",
     "department": "공학 >산업 >산업공학",
     "course": "경영과학과 운영연구2",
@@ -12472,7 +12068,7 @@
     ]
   },
   {
-    "id": "HANYANG-V212",
+    "id": "HANYANG-V204",
     "school": "HANYANG",
     "department": "사회과학 >경영ㆍ경제 >경제학",
     "course": "계량경제학",
@@ -12541,7 +12137,7 @@
     ]
   },
   {
-    "id": "HANYANG-V213",
+    "id": "HANYANG-V205",
     "school": "HANYANG",
     "department": "공학 >컴퓨터ㆍ통신 >소프트웨어공학",
     "course": "모바일 컴퓨팅",
@@ -12610,7 +12206,7 @@
     ]
   },
   {
-    "id": "HANYANG-V214",
+    "id": "HANYANG-V206",
     "school": "HANYANG",
     "department": "인문과학 >인문과학기타 >심리학",
     "course": "인지 및 산업심리학",
@@ -12679,7 +12275,7 @@
     ]
   },
   {
-    "id": "HANYANG-V215",
+    "id": "HANYANG-V207",
     "school": "HANYANG",
     "department": "공학 >전기ㆍ전자 >전자공학",
     "course": "품질경영",

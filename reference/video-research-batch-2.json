@@ -1,5 +1,5 @@
 {
-  "manifest_sha256": "cbcdf981c5ea9544772827f152f1e14a29d0ce91e3f3c5d2d8e5ee531e664a1f",
+  "manifest_sha256": "0ddd93a71b6488159a4f674e28b92fc485d6ade317b18fac4319765d2ee7bf31",
   "records": [
     {
       "ref": "b2a-001",
@@ -1965,10 +1965,10 @@
       "ref": "b2b-042",
       "school": "HANYANG",
       "course": "정치와 사회",
-      "outcome": "admitted_new",
-      "reason": "admitted",
-      "evidence_level": "playback_verified",
-      "recording_term": "2015-2",
+      "outcome": "held",
+      "reason": "held_identity_ambiguous",
+      "evidence_level": null,
+      "recording_term": "unknown",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=bab270e1473224bf",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOygVvBIM5iJAJZGxDkbiPBEa",
@@ -1985,7 +1985,7 @@
         "https://www.youtube.com/watch?v=WhzXGzB11CQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V053"
+      "destination_id": null
     },
     {
       "ref": "b2b-043",
@@ -2021,7 +2021,7 @@
         "https://www.youtube.com/watch?v=XMnJk4OrMgU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V054"
+      "destination_id": "HANYANG-V053"
     },
     {
       "ref": "b2b-044",
@@ -2057,7 +2057,7 @@
         "https://www.youtube.com/watch?v=utQ84FkgthA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V055"
+      "destination_id": "HANYANG-V054"
     },
     {
       "ref": "b2b-045",
@@ -2082,7 +2082,7 @@
         "https://www.youtube.com/watch?v=jdikwSdezNs"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V056"
+      "destination_id": "HANYANG-V055"
     },
     {
       "ref": "b2b-046",
@@ -2116,7 +2116,7 @@
         "https://www.youtube.com/watch?v=0B4LPup8Jt8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V057"
+      "destination_id": "HANYANG-V056"
     },
     {
       "ref": "b2b-047",
@@ -2133,7 +2133,7 @@
         "https://www.youtube.com/watch?v=G5BTu0y5PXk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V058"
+      "destination_id": "HANYANG-V057"
     },
     {
       "ref": "b2b-048",
@@ -2170,7 +2170,7 @@
         "https://www.youtube.com/watch?v=dMxwgAYDW3Q"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V059"
+      "destination_id": "HANYANG-V058"
     },
     {
       "ref": "b2b-049",
@@ -2200,7 +2200,7 @@
         "https://www.youtube.com/watch?v=J0WnAn4RdoQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V060"
+      "destination_id": "HANYANG-V059"
     },
     {
       "ref": "b2b-050",
@@ -2217,7 +2217,7 @@
         "https://www.youtube.com/watch?v=nD-l4LRscsk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V061"
+      "destination_id": "HANYANG-V060"
     },
     {
       "ref": "b2b-051",
@@ -2251,7 +2251,7 @@
         "https://www.youtube.com/watch?v=oStRepE3JFc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V062"
+      "destination_id": "HANYANG-V061"
     },
     {
       "ref": "b2b-052",
@@ -2288,7 +2288,7 @@
         "https://www.youtube.com/watch?v=MoCVaXQobSU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V063"
+      "destination_id": "HANYANG-V062"
     },
     {
       "ref": "b2b-053",
@@ -2323,7 +2323,7 @@
         "https://www.youtube.com/watch?v=owo9_5aleUA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V064"
+      "destination_id": "HANYANG-V063"
     },
     {
       "ref": "b2b-054",
@@ -2348,7 +2348,7 @@
         "https://www.youtube.com/watch?v=eIv7vXLOQTw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V065"
+      "destination_id": "HANYANG-V064"
     },
     {
       "ref": "b2b-055",
@@ -2385,7 +2385,7 @@
         "https://www.youtube.com/watch?v=ScNT4GAXCdo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V066"
+      "destination_id": "HANYANG-V065"
     },
     {
       "ref": "b2b-056",
@@ -2420,7 +2420,7 @@
         "https://www.youtube.com/watch?v=UgId6WJ-Yqg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V067"
+      "destination_id": "HANYANG-V066"
     },
     {
       "ref": "b2b-057",
@@ -2448,7 +2448,7 @@
         "https://www.youtube.com/watch?v=V0SAa8ATvEM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V068"
+      "destination_id": "HANYANG-V067"
     },
     {
       "ref": "b2b-058",
@@ -2484,7 +2484,7 @@
         "https://www.youtube.com/watch?v=GHlEa2YK2gc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V069"
+      "destination_id": "HANYANG-V068"
     },
     {
       "ref": "b2b-059",
@@ -2509,7 +2509,7 @@
         "https://www.youtube.com/watch?v=QUfpk5T1ReM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V070"
+      "destination_id": "HANYANG-V069"
     },
     {
       "ref": "b2b-060",
@@ -2533,7 +2533,7 @@
         "https://www.youtube.com/watch?v=hCy3plXGuGw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V071"
+      "destination_id": "HANYANG-V070"
     },
     {
       "ref": "b2b-061",
@@ -2568,7 +2568,7 @@
         "https://www.youtube.com/watch?v=5eC4pcwkRF0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V072"
+      "destination_id": "HANYANG-V071"
     },
     {
       "ref": "b2b-062",
@@ -2594,7 +2594,7 @@
         "https://www.youtube.com/watch?v=f4m3gA5x04g"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V073"
+      "destination_id": "HANYANG-V072"
     },
     {
       "ref": "b2b-063",
@@ -2620,7 +2620,7 @@
         "https://www.youtube.com/watch?v=EUJCAdJ9wWc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V074"
+      "destination_id": "HANYANG-V073"
     },
     {
       "ref": "b2b-064",
@@ -2645,7 +2645,7 @@
         "https://www.youtube.com/watch?v=AfeH4VWwQl8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V075"
+      "destination_id": "HANYANG-V074"
     },
     {
       "ref": "b2b-065",
@@ -2686,16 +2686,16 @@
         "https://www.youtube.com/watch?v=EY_xnl2DXN0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V076"
+      "destination_id": "HANYANG-V075"
     },
     {
       "ref": "b2b-066",
       "school": "HANYANG",
       "course": "전기공학",
-      "outcome": "admitted_new",
-      "reason": "admitted",
-      "evidence_level": "playback_verified",
-      "recording_term": "2015-1",
+      "outcome": "held",
+      "reason": "held_identity_ambiguous",
+      "evidence_level": null,
+      "recording_term": "unknown",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=40057f39ef868545",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOygzwefBWg31Mu9AnMto0nsm",
@@ -2724,7 +2724,7 @@
         "https://www.youtube.com/watch?v=QWVCzDKAFwM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V077"
+      "destination_id": null
     },
     {
       "ref": "b2b-067",
@@ -2761,7 +2761,7 @@
         "https://www.youtube.com/watch?v=DH-ebocAvPI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V078"
+      "destination_id": "HANYANG-V076"
     },
     {
       "ref": "b2b-068",
@@ -2798,7 +2798,7 @@
         "https://www.youtube.com/watch?v=BU6uD48DwsY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V079"
+      "destination_id": "HANYANG-V077"
     },
     {
       "ref": "b2b-069",
@@ -2827,16 +2827,16 @@
         "https://www.youtube.com/watch?v=9junLp2PE5s"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V080"
+      "destination_id": "HANYANG-V078"
     },
     {
       "ref": "b2b-070",
       "school": "HANYANG",
       "course": "철근콘크리트",
-      "outcome": "admitted_new",
-      "reason": "admitted",
-      "evidence_level": "playback_verified",
-      "recording_term": "2015-1",
+      "outcome": "held",
+      "reason": "held_identity_ambiguous",
+      "evidence_level": null,
+      "recording_term": "unknown",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=bf0a5fc801db5f40",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOyi5zpAFVZM2b2IjLA6j5PX3",
@@ -2850,7 +2850,7 @@
         "https://www.youtube.com/watch?v=syxrm8m94XM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V081"
+      "destination_id": null
     },
     {
       "ref": "b2b-071",
@@ -2867,16 +2867,16 @@
         "https://www.youtube.com/watch?v=TH4-ujHImpY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V082"
+      "destination_id": "HANYANG-V079"
     },
     {
       "ref": "b2b-072",
       "school": "HANYANG",
       "course": "서양의 전통과 예술이론",
-      "outcome": "admitted_new",
-      "reason": "admitted",
-      "evidence_level": "playback_verified",
-      "recording_term": "2015-1",
+      "outcome": "held",
+      "reason": "held_identity_ambiguous",
+      "evidence_level": null,
+      "recording_term": "unknown",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=4b5a1734f0275671",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOyjhviirE4g8Q0uIZuq9vxRo",
@@ -2888,7 +2888,7 @@
         "https://www.youtube.com/watch?v=8DL4jTZ2QYk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V083"
+      "destination_id": null
     },
     {
       "ref": "b2b-073",
@@ -2914,16 +2914,16 @@
         "https://www.youtube.com/watch?v=EsmB93vQ8Es"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V084"
+      "destination_id": "HANYANG-V080"
     },
     {
       "ref": "b2b-074",
       "school": "HANYANG",
       "course": "무형문화재 춤분석",
-      "outcome": "admitted_new",
-      "reason": "admitted",
-      "evidence_level": "playback_verified",
-      "recording_term": "2015-1",
+      "outcome": "held",
+      "reason": "held_identity_ambiguous",
+      "evidence_level": null,
+      "recording_term": "unknown",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=4fc6eb39e60dd2c1",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOyh3MIaW1TrWpvevXG9m-8uE",
@@ -2939,7 +2939,7 @@
         "https://www.youtube.com/watch?v=w78gbSknoQA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V085"
+      "destination_id": null
     },
     {
       "ref": "b2b-075",
@@ -2972,7 +2972,7 @@
         "https://www.youtube.com/watch?v=nWidjqLQ_qM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V086"
+      "destination_id": "HANYANG-V081"
     },
     {
       "ref": "b2b-076",
@@ -3004,7 +3004,7 @@
         "https://www.youtube.com/watch?v=EAONCAmmfL8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V087"
+      "destination_id": "HANYANG-V082"
     },
     {
       "ref": "b2b-077",
@@ -3034,7 +3034,7 @@
         "https://www.youtube.com/watch?v=pZU8PJB0w5U"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V088"
+      "destination_id": "HANYANG-V083"
     },
     {
       "ref": "b2b-078",
@@ -3061,7 +3061,7 @@
         "https://www.youtube.com/watch?v=WKwEPdWAeB4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V089"
+      "destination_id": "HANYANG-V084"
     },
     {
       "ref": "b2b-079",
@@ -3070,7 +3070,7 @@
       "outcome": "admitted_new",
       "reason": "admitted",
       "evidence_level": "playback_verified",
-      "recording_term": "2015-1",
+      "recording_term": "2015-summer",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=4b91a854e4b1fc94",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOygJU1uFqsP_hlNzd6-FjayH",
@@ -3088,7 +3088,7 @@
         "https://www.youtube.com/watch?v=J8kK7w9Fpws"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V090"
+      "destination_id": "HANYANG-V085"
     },
     {
       "ref": "b2b-080",
@@ -3123,7 +3123,7 @@
         "https://www.youtube.com/watch?v=NJdEl_cv4KA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V091"
+      "destination_id": "HANYANG-V086"
     },
     {
       "ref": "b2b-081",
@@ -3151,7 +3151,7 @@
         "https://www.youtube.com/watch?v=pqOF9IwVALA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V092"
+      "destination_id": "HANYANG-V087"
     },
     {
       "ref": "b2b-082",
@@ -3189,7 +3189,7 @@
         "https://www.youtube.com/watch?v=g6jxEqLg6CY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V093"
+      "destination_id": "HANYANG-V088"
     },
     {
       "ref": "b2b-083",
@@ -3228,7 +3228,7 @@
         "https://www.youtube.com/watch?v=SErLRRAeVb8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V094"
+      "destination_id": "HANYANG-V089"
     },
     {
       "ref": "b2b-084",
@@ -3255,7 +3255,7 @@
         "https://www.youtube.com/watch?v=xqFJvaVSCqo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V095"
+      "destination_id": "HANYANG-V090"
     },
     {
       "ref": "b2b-085",
@@ -3291,7 +3291,7 @@
         "https://www.youtube.com/watch?v=DJViHtZXKRg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V096"
+      "destination_id": "HANYANG-V091"
     },
     {
       "ref": "b2b-086",
@@ -3300,7 +3300,7 @@
       "outcome": "admitted_new",
       "reason": "admitted",
       "evidence_level": "playback_verified",
-      "recording_term": "2015-1",
+      "recording_term": "2015-summer",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=e5a45bb09ed2efa3",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOyhqJeWIqlzDHmj3al-Hc-6h",
@@ -3327,7 +3327,7 @@
         "https://www.youtube.com/watch?v=ZZkcnnjH6vk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V097"
+      "destination_id": "HANYANG-V092"
     },
     {
       "ref": "b2b-087",
@@ -3344,7 +3344,7 @@
         "https://www.youtube.com/watch?v=8D1r-5cx6ys"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V098"
+      "destination_id": "HANYANG-V093"
     },
     {
       "ref": "b2b-088",
@@ -3382,7 +3382,7 @@
         "https://www.youtube.com/watch?v=cV788Ff82lU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V099"
+      "destination_id": "HANYANG-V094"
     },
     {
       "ref": "b2b-089",
@@ -3406,16 +3406,16 @@
         "https://www.youtube.com/watch?v=7GbFOT9lk6Y"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V100"
+      "destination_id": "HANYANG-V095"
     },
     {
       "ref": "b2b-090",
       "school": "HANYANG",
       "course": "글로벌 금융 커뮤니케이션",
-      "outcome": "admitted_new",
-      "reason": "admitted",
-      "evidence_level": "playback_verified",
-      "recording_term": "2015-1",
+      "outcome": "held",
+      "reason": "held_identity_ambiguous",
+      "evidence_level": null,
+      "recording_term": "unknown",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=9fd0bd99cac121ea",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOyjXSZvAigDl2_H13OD8rMEa",
@@ -3428,16 +3428,16 @@
         "https://www.youtube.com/watch?v=NiQFWI8o2H4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V101"
+      "destination_id": null
     },
     {
       "ref": "b2b-091",
       "school": "HANYANG",
       "course": "대기오염관리",
-      "outcome": "admitted_new",
-      "reason": "admitted",
-      "evidence_level": "playback_verified",
-      "recording_term": "2015-1",
+      "outcome": "held",
+      "reason": "held_identity_ambiguous",
+      "evidence_level": null,
+      "recording_term": "unknown",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=60edddab1df8d567",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOygmExmtDty8WYKmelKV7gsD",
@@ -3464,16 +3464,16 @@
         "https://www.youtube.com/watch?v=GMHAOqmOD2g"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V102"
+      "destination_id": null
     },
     {
       "ref": "b2b-092",
       "school": "HANYANG",
       "course": "노동경제",
-      "outcome": "admitted_new",
-      "reason": "admitted",
-      "evidence_level": "playback_verified",
-      "recording_term": "2015-1",
+      "outcome": "held",
+      "reason": "held_identity_ambiguous",
+      "evidence_level": null,
+      "recording_term": "unknown",
       "urls": [
         "http://www.kocw.net/home/cview.do?cid=8b52b65943bd7d93",
         "https://www.youtube.com/playlist?list=PLSN_PltQeOyhHFSaKEoTwF4rx5Av_WFCL",
@@ -3504,7 +3504,7 @@
         "https://www.youtube.com/watch?v=zE7eEBzH-Sw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V103"
+      "destination_id": null
     },
     {
       "ref": "b2b-093",
@@ -3542,7 +3542,7 @@
         "https://www.youtube.com/watch?v=ahM6NQugENI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V104"
+      "destination_id": "HANYANG-V096"
     },
     {
       "ref": "b2b-094",
@@ -3574,7 +3574,7 @@
         "https://www.youtube.com/watch?v=rFHwjg7xbSk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V105"
+      "destination_id": "HANYANG-V097"
     },
     {
       "ref": "b2b-095",
@@ -3600,7 +3600,7 @@
         "https://www.youtube.com/watch?v=adsQUOCdXs0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V106"
+      "destination_id": "HANYANG-V098"
     },
     {
       "ref": "b2b-096",
@@ -3617,7 +3617,7 @@
         "https://www.youtube.com/watch?v=01dKe3x70_0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V107"
+      "destination_id": "HANYANG-V099"
     },
     {
       "ref": "b2b-097",
@@ -3634,7 +3634,7 @@
         "https://www.youtube.com/watch?v=rMjPCZhlZ04"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V108"
+      "destination_id": "HANYANG-V100"
     },
     {
       "ref": "b2b-098",
@@ -3651,7 +3651,7 @@
         "https://www.youtube.com/watch?v=SufNFIfIV54"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V109"
+      "destination_id": "HANYANG-V101"
     },
     {
       "ref": "b2b-099",
@@ -3668,7 +3668,7 @@
         "https://www.youtube.com/watch?v=4562WwiyQi4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V110"
+      "destination_id": "HANYANG-V102"
     },
     {
       "ref": "b2b-100",
@@ -3685,7 +3685,7 @@
         "https://www.youtube.com/watch?v=-3CXGZKsPaw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V111"
+      "destination_id": "HANYANG-V103"
     },
     {
       "ref": "b2b-101",
@@ -3702,7 +3702,7 @@
         "https://www.youtube.com/watch?v=G8DVu9GxCck"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V112"
+      "destination_id": "HANYANG-V104"
     },
     {
       "ref": "b2b-102",
@@ -3719,7 +3719,7 @@
         "https://www.youtube.com/watch?v=W8l6wmOGJGE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V113"
+      "destination_id": "HANYANG-V105"
     },
     {
       "ref": "b2b-103",
@@ -3736,7 +3736,7 @@
         "https://www.youtube.com/watch?v=b3EYlFpeVHQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V114"
+      "destination_id": "HANYANG-V106"
     },
     {
       "ref": "b2b-104",
@@ -3753,7 +3753,7 @@
         "https://www.youtube.com/watch?v=wtvf1ObbIvw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V115"
+      "destination_id": "HANYANG-V107"
     },
     {
       "ref": "b2b-105",
@@ -3770,7 +3770,7 @@
         "https://www.youtube.com/watch?v=lv-xhCKbGdA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V116"
+      "destination_id": "HANYANG-V108"
     },
     {
       "ref": "b2b-106",
@@ -3787,7 +3787,7 @@
         "https://www.youtube.com/watch?v=RbhcJxq1PH4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V117"
+      "destination_id": "HANYANG-V109"
     },
     {
       "ref": "b2b-107",
@@ -3804,7 +3804,7 @@
         "https://www.youtube.com/watch?v=rRDtcN2WX7I"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V118"
+      "destination_id": "HANYANG-V110"
     },
     {
       "ref": "b2b-108",
@@ -3842,7 +3842,7 @@
         "https://www.youtube.com/watch?v=VvPhoqoCAmk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V119"
+      "destination_id": "HANYANG-V111"
     },
     {
       "ref": "b2b-109",
@@ -3879,7 +3879,7 @@
         "https://www.youtube.com/watch?v=7slGkeg0pfA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V120"
+      "destination_id": "HANYANG-V112"
     },
     {
       "ref": "b2b-110",
@@ -3896,7 +3896,7 @@
         "https://www.youtube.com/watch?v=GdCKVjJ1tuc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V121"
+      "destination_id": "HANYANG-V113"
     },
     {
       "ref": "b2b-111",
@@ -3913,7 +3913,7 @@
         "https://www.youtube.com/watch?v=Bc5GHxbEYYc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V122"
+      "destination_id": "HANYANG-V114"
     },
     {
       "ref": "b2b-112",
@@ -3930,7 +3930,7 @@
         "https://www.youtube.com/watch?v=zLbg84UZr3A"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V123"
+      "destination_id": "HANYANG-V115"
     },
     {
       "ref": "b2b-113",
@@ -3947,7 +3947,7 @@
         "https://www.youtube.com/watch?v=EZjri8W8VIw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V124"
+      "destination_id": "HANYANG-V116"
     },
     {
       "ref": "b2b-114",
@@ -3964,7 +3964,7 @@
         "https://www.youtube.com/watch?v=xz3T3tDYoyo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V125"
+      "destination_id": "HANYANG-V117"
     },
     {
       "ref": "b2b-115",
@@ -4002,7 +4002,7 @@
         "https://www.youtube.com/watch?v=xwTDccTqp7g"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V126"
+      "destination_id": "HANYANG-V118"
     },
     {
       "ref": "b2b-116",
@@ -4043,7 +4043,7 @@
         "https://www.youtube.com/watch?v=lS6JGJ6-00A"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V127"
+      "destination_id": "HANYANG-V119"
     },
     {
       "ref": "b2b-117",
@@ -4078,7 +4078,7 @@
         "https://www.youtube.com/watch?v=j-XBhRfhEBM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V128"
+      "destination_id": "HANYANG-V120"
     },
     {
       "ref": "b2b-118",
@@ -4103,7 +4103,7 @@
         "https://www.youtube.com/watch?v=SInirfROkLg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V129"
+      "destination_id": "HANYANG-V121"
     },
     {
       "ref": "b2b-119",
@@ -4120,7 +4120,7 @@
         "https://www.youtube.com/watch?v=ApwWeOgfDaY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V130"
+      "destination_id": "HANYANG-V122"
     },
     {
       "ref": "b2b-120",
@@ -4147,7 +4147,7 @@
         "https://www.youtube.com/watch?v=STU3TdSWxwo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V131"
+      "destination_id": "HANYANG-V123"
     },
     {
       "ref": "b2b-121",
@@ -4172,7 +4172,7 @@
         "https://www.youtube.com/watch?v=PXGwi-92--E"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V132"
+      "destination_id": "HANYANG-V124"
     },
     {
       "ref": "b2b-122",
@@ -4207,7 +4207,7 @@
         "https://www.youtube.com/watch?v=-vzAWzwZIMo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V133"
+      "destination_id": "HANYANG-V125"
     },
     {
       "ref": "b2b-123",
@@ -4234,7 +4234,7 @@
         "https://www.youtube.com/watch?v=Wq37Q5Zb0qY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V134"
+      "destination_id": "HANYANG-V126"
     },
     {
       "ref": "b2b-124",
@@ -4269,7 +4269,7 @@
         "https://www.youtube.com/watch?v=W8pBkpwTgUQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V135"
+      "destination_id": "HANYANG-V127"
     },
     {
       "ref": "b2b-125",
@@ -4304,7 +4304,7 @@
         "https://www.youtube.com/watch?v=El8RMaZcIOY"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V136"
+      "destination_id": "HANYANG-V128"
     },
     {
       "ref": "b2b-126",
@@ -4338,7 +4338,7 @@
         "https://www.youtube.com/watch?v=8UqdULVJjs0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V137"
+      "destination_id": "HANYANG-V129"
     },
     {
       "ref": "b2b-127",
@@ -4375,7 +4375,7 @@
         "https://www.youtube.com/watch?v=8CW-UTSKvb0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V138"
+      "destination_id": "HANYANG-V130"
     },
     {
       "ref": "b2b-128",
@@ -4410,7 +4410,7 @@
         "https://www.youtube.com/watch?v=toIs-rfTspQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V139"
+      "destination_id": "HANYANG-V131"
     },
     {
       "ref": "b2b-129",
@@ -4427,7 +4427,7 @@
         "https://www.youtube.com/watch?v=OYhWkDarmrE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V140"
+      "destination_id": "HANYANG-V132"
     },
     {
       "ref": "b2b-130",
@@ -4444,7 +4444,7 @@
         "https://www.youtube.com/watch?v=p8ZTTUJDO7Y"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V141"
+      "destination_id": "HANYANG-V133"
     },
     {
       "ref": "b2b-131",
@@ -4471,7 +4471,7 @@
         "https://www.youtube.com/watch?v=OEAZk2BUbnk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V142"
+      "destination_id": "HANYANG-V134"
     },
     {
       "ref": "b2b-132",
@@ -4513,7 +4513,7 @@
         "https://www.youtube.com/watch?v=23jjSLEOtp8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V143"
+      "destination_id": "HANYANG-V135"
     },
     {
       "ref": "b2b-133",
@@ -4543,7 +4543,7 @@
         "https://www.youtube.com/watch?v=b9liq_rLz98"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V144"
+      "destination_id": "HANYANG-V136"
     },
     {
       "ref": "b2b-134",
@@ -4578,7 +4578,7 @@
         "https://www.youtube.com/watch?v=E2C70TjzmeQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V145"
+      "destination_id": "HANYANG-V137"
     },
     {
       "ref": "b2b-135",
@@ -4613,7 +4613,7 @@
         "https://www.youtube.com/watch?v=9-g0T6NPDXI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V146"
+      "destination_id": "HANYANG-V138"
     },
     {
       "ref": "b2b-136",
@@ -4641,7 +4641,7 @@
         "https://www.youtube.com/watch?v=ApaGnoRJHYk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V147"
+      "destination_id": "HANYANG-V139"
     },
     {
       "ref": "b2b-137",
@@ -4675,7 +4675,7 @@
         "https://www.youtube.com/watch?v=NM-sn0836Ag"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V148"
+      "destination_id": "HANYANG-V140"
     },
     {
       "ref": "b2b-138",
@@ -4709,7 +4709,7 @@
         "https://www.youtube.com/watch?v=G1li-6a6DhM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V149"
+      "destination_id": "HANYANG-V141"
     },
     {
       "ref": "b2b-139",
@@ -4734,7 +4734,7 @@
         "https://www.youtube.com/watch?v=8KuSmnA7zBs"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V150"
+      "destination_id": "HANYANG-V142"
     },
     {
       "ref": "b2b-140",
@@ -4786,7 +4786,7 @@
         "https://www.youtube.com/watch?v=5OnOm0yeovw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V151"
+      "destination_id": "HANYANG-V143"
     },
     {
       "ref": "b2b-142",
@@ -4815,7 +4815,7 @@
         "https://www.youtube.com/watch?v=G6CpGmFqaNM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V152"
+      "destination_id": "HANYANG-V144"
     },
     {
       "ref": "b2b-143",
@@ -4846,7 +4846,7 @@
         "https://www.youtube.com/watch?v=AwUD6kA9i5c"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V153"
+      "destination_id": "HANYANG-V145"
     },
     {
       "ref": "b2b-144",
@@ -4863,7 +4863,7 @@
         "https://www.youtube.com/watch?v=POBB9ihzJgw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V154"
+      "destination_id": "HANYANG-V146"
     },
     {
       "ref": "b2b-145",
@@ -4880,7 +4880,7 @@
         "https://www.youtube.com/watch?v=7WYBHiet8gA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V155"
+      "destination_id": "HANYANG-V147"
     },
     {
       "ref": "b2b-146",
@@ -4903,7 +4903,7 @@
         "https://www.youtube.com/watch?v=SoXBUCcbkx8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V156"
+      "destination_id": "HANYANG-V148"
     },
     {
       "ref": "b2b-147",
@@ -4940,7 +4940,7 @@
         "https://www.youtube.com/watch?v=mydjmvVRU-A"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V157"
+      "destination_id": "HANYANG-V149"
     },
     {
       "ref": "b2b-148",
@@ -4975,7 +4975,7 @@
         "https://www.youtube.com/watch?v=9wEO-Ms6kWU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V158"
+      "destination_id": "HANYANG-V150"
     },
     {
       "ref": "b2b-149",
@@ -4992,7 +4992,7 @@
         "https://www.youtube.com/watch?v=rlINJRGkPuA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V159"
+      "destination_id": "HANYANG-V151"
     },
     {
       "ref": "b2b-150",
@@ -5026,7 +5026,7 @@
         "https://www.youtube.com/watch?v=RgMFqIaNlU8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V160"
+      "destination_id": "HANYANG-V152"
     },
     {
       "ref": "b2b-151",
@@ -5060,7 +5060,7 @@
         "https://www.youtube.com/watch?v=qDdUpIvzNbQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V161"
+      "destination_id": "HANYANG-V153"
     },
     {
       "ref": "b2b-153",
@@ -5077,7 +5077,7 @@
         "https://www.youtube.com/watch?v=lrme_4YcC80"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V162"
+      "destination_id": "HANYANG-V154"
     },
     {
       "ref": "b2b-154",
@@ -5094,7 +5094,7 @@
         "https://www.youtube.com/watch?v=QMi7XVtCp3w"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V163"
+      "destination_id": "HANYANG-V155"
     },
     {
       "ref": "b2b-155",
@@ -5111,7 +5111,7 @@
         "https://www.youtube.com/watch?v=1la5GqPAtcE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V164"
+      "destination_id": "HANYANG-V156"
     },
     {
       "ref": "b2b-156",
@@ -5128,7 +5128,7 @@
         "https://www.youtube.com/watch?v=XLi262eumyE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V165"
+      "destination_id": "HANYANG-V157"
     },
     {
       "ref": "b2b-157",
@@ -5145,7 +5145,7 @@
         "https://www.youtube.com/watch?v=6FS9dY6Nnko"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V166"
+      "destination_id": "HANYANG-V158"
     },
     {
       "ref": "b2b-158",
@@ -5162,7 +5162,7 @@
         "https://www.youtube.com/watch?v=i05Lym7J-c8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V167"
+      "destination_id": "HANYANG-V159"
     },
     {
       "ref": "b2b-159",
@@ -5179,7 +5179,7 @@
         "https://www.youtube.com/watch?v=UntHY6-WAiA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V168"
+      "destination_id": "HANYANG-V160"
     },
     {
       "ref": "b2b-160",
@@ -5196,7 +5196,7 @@
         "https://www.youtube.com/watch?v=o4rKfhilASs"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V169"
+      "destination_id": "HANYANG-V161"
     },
     {
       "ref": "b2b-161",
@@ -5213,7 +5213,7 @@
         "https://www.youtube.com/watch?v=4eDGvvkfFlA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V170"
+      "destination_id": "HANYANG-V162"
     },
     {
       "ref": "b2b-162",
@@ -5230,7 +5230,7 @@
         "https://www.youtube.com/watch?v=tqVZCxo3wEg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V171"
+      "destination_id": "HANYANG-V163"
     },
     {
       "ref": "b2b-163",
@@ -5247,7 +5247,7 @@
         "https://www.youtube.com/watch?v=68i_qctGy6U"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V172"
+      "destination_id": "HANYANG-V164"
     },
     {
       "ref": "b2b-164",
@@ -5264,7 +5264,7 @@
         "https://www.youtube.com/watch?v=qPhg-SNH_po"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V173"
+      "destination_id": "HANYANG-V165"
     },
     {
       "ref": "b2b-165",
@@ -5281,7 +5281,7 @@
         "https://www.youtube.com/watch?v=kvNucL5rk5Q"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V174"
+      "destination_id": "HANYANG-V166"
     },
     {
       "ref": "b2b-166",
@@ -5298,7 +5298,7 @@
         "https://www.youtube.com/watch?v=sO_eEeCM_9g"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V175"
+      "destination_id": "HANYANG-V167"
     },
     {
       "ref": "b2b-167",
@@ -5315,7 +5315,7 @@
         "https://www.youtube.com/watch?v=pApOWFKzZg4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V176"
+      "destination_id": "HANYANG-V168"
     },
     {
       "ref": "b2b-168",
@@ -5363,7 +5363,7 @@
         "https://www.youtube.com/watch?v=qOBlTrQX5as"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V177"
+      "destination_id": "HANYANG-V169"
     },
     {
       "ref": "b2b-171",
@@ -5380,7 +5380,7 @@
         "https://www.youtube.com/watch?v=-XC7bbLElEc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V178"
+      "destination_id": "HANYANG-V170"
     },
     {
       "ref": "b2b-172",
@@ -5397,7 +5397,7 @@
         "https://www.youtube.com/watch?v=-Me-YS5ZJbU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V179"
+      "destination_id": "HANYANG-V171"
     },
     {
       "ref": "b2b-173",
@@ -5414,7 +5414,7 @@
         "https://www.youtube.com/watch?v=QYDmpxP37TQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V180"
+      "destination_id": "HANYANG-V172"
     },
     {
       "ref": "b2b-174",
@@ -5431,7 +5431,7 @@
         "https://www.youtube.com/watch?v=_PvpUBZ0HcE"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V181"
+      "destination_id": "HANYANG-V173"
     },
     {
       "ref": "b2b-175",
@@ -5448,7 +5448,7 @@
         "https://www.youtube.com/watch?v=EKld8jGoi1A"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V182"
+      "destination_id": "HANYANG-V174"
     },
     {
       "ref": "b2b-176",
@@ -5465,7 +5465,7 @@
         "https://www.youtube.com/watch?v=qqsImrqdgo0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V183"
+      "destination_id": "HANYANG-V175"
     },
     {
       "ref": "b2b-177",
@@ -5482,7 +5482,7 @@
         "https://www.youtube.com/watch?v=U8YNdkcZxSg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V184"
+      "destination_id": "HANYANG-V176"
     },
     {
       "ref": "b2b-178",
@@ -5499,7 +5499,7 @@
         "https://www.youtube.com/watch?v=MsYRSElbFTc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V185"
+      "destination_id": "HANYANG-V177"
     },
     {
       "ref": "b2b-179",
@@ -5516,7 +5516,7 @@
         "https://www.youtube.com/watch?v=sRi_CDOZE5Q"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V186"
+      "destination_id": "HANYANG-V178"
     },
     {
       "ref": "b2b-180",
@@ -5533,7 +5533,7 @@
         "https://www.youtube.com/watch?v=EvMGFwuEqD0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V187"
+      "destination_id": "HANYANG-V179"
     },
     {
       "ref": "b2b-181",
@@ -5550,7 +5550,7 @@
         "https://www.youtube.com/watch?v=jpCO7CaL-90"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V188"
+      "destination_id": "HANYANG-V180"
     },
     {
       "ref": "b2b-182",
@@ -5567,7 +5567,7 @@
         "https://www.youtube.com/watch?v=I1hI0nFh0GU"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V189"
+      "destination_id": "HANYANG-V181"
     },
     {
       "ref": "b2b-183",
@@ -5584,7 +5584,7 @@
         "https://www.youtube.com/watch?v=ALBRJsny5Rk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V190"
+      "destination_id": "HANYANG-V182"
     },
     {
       "ref": "b2b-184",
@@ -5601,7 +5601,7 @@
         "https://www.youtube.com/watch?v=OY8c4eP3htc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V191"
+      "destination_id": "HANYANG-V183"
     },
     {
       "ref": "b2b-185",
@@ -5618,7 +5618,7 @@
         "https://www.youtube.com/watch?v=S7aWlkIUEo4"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V192"
+      "destination_id": "HANYANG-V184"
     },
     {
       "ref": "b2b-186",
@@ -5635,7 +5635,7 @@
         "https://www.youtube.com/watch?v=oi7iBVoRSzI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V193"
+      "destination_id": "HANYANG-V185"
     },
     {
       "ref": "b2b-187",
@@ -5652,7 +5652,7 @@
         "https://www.youtube.com/watch?v=3e0nkM5bxmk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V194"
+      "destination_id": "HANYANG-V186"
     },
     {
       "ref": "b2b-188",
@@ -5669,7 +5669,7 @@
         "https://www.youtube.com/watch?v=2FbctfGFOg8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V195"
+      "destination_id": "HANYANG-V187"
     },
     {
       "ref": "b2b-189",
@@ -5686,7 +5686,7 @@
         "https://www.youtube.com/watch?v=RziIPbNDCBc"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V196"
+      "destination_id": "HANYANG-V188"
     },
     {
       "ref": "b2b-190",
@@ -5703,7 +5703,7 @@
         "https://www.youtube.com/watch?v=ttzAUHgHOKA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V197"
+      "destination_id": "HANYANG-V189"
     },
     {
       "ref": "b2b-191",
@@ -5726,7 +5726,7 @@
         "https://www.youtube.com/watch?v=ddopa4SubvQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V198"
+      "destination_id": "HANYANG-V190"
     },
     {
       "ref": "b2b-192",
@@ -5747,7 +5747,7 @@
         "https://www.youtube.com/watch?v=esQSl-1nRmk"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V199"
+      "destination_id": "HANYANG-V191"
     },
     {
       "ref": "b2b-193",
@@ -5764,7 +5764,7 @@
         "https://www.youtube.com/watch?v=AUdyEjhsd-M"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V200"
+      "destination_id": "HANYANG-V192"
     },
     {
       "ref": "b2b-194",
@@ -5801,7 +5801,7 @@
         "https://www.youtube.com/watch?v=WiLSho5F6NA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V201"
+      "destination_id": "HANYANG-V193"
     },
     {
       "ref": "b2b-195",
@@ -5825,7 +5825,7 @@
         "https://www.youtube.com/watch?v=UJaLsqM1mBw"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V202"
+      "destination_id": "HANYANG-V194"
     },
     {
       "ref": "b2b-196",
@@ -5845,7 +5845,7 @@
         "https://www.youtube.com/watch?v=Od-taC-I1kg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V203"
+      "destination_id": "HANYANG-V195"
     },
     {
       "ref": "b2b-197",
@@ -5871,7 +5871,7 @@
         "https://www.youtube.com/watch?v=Jk-IyHusWAM"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V204"
+      "destination_id": "HANYANG-V196"
     },
     {
       "ref": "b2b-198",
@@ -5888,7 +5888,7 @@
         "https://www.youtube.com/watch?v=xSu-2NSh0NA"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V205"
+      "destination_id": "HANYANG-V197"
     },
     {
       "ref": "b2b-199",
@@ -5905,7 +5905,7 @@
         "https://www.youtube.com/watch?v=S-sSJKSpnFQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V206"
+      "destination_id": "HANYANG-V198"
     },
     {
       "ref": "b2b-200",
@@ -5972,7 +5972,7 @@
         "https://www.youtube.com/watch?v=71Arjo0m7qQ"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V207"
+      "destination_id": "HANYANG-V199"
     },
     {
       "ref": "b2b-204",
@@ -6309,7 +6309,7 @@
         "https://www.youtube.com/watch?v=bcTiLBKZmJ8"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V208"
+      "destination_id": "HANYANG-V200"
     },
     {
       "ref": "b2b-227",
@@ -6633,7 +6633,7 @@
         "https://www.youtube.com/watch?v=2fKSrBAIN38"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V209"
+      "destination_id": "HANYANG-V201"
     },
     {
       "ref": "b2b-249",
@@ -6763,7 +6763,7 @@
         "https://www.youtube.com/watch?v=8NAMwthhn6o"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V210"
+      "destination_id": "HANYANG-V202"
     },
     {
       "ref": "b2b-257",
@@ -6852,7 +6852,7 @@
         "http://hcms.hanyang.ac.kr/em/584a13a16398e"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V211"
+      "destination_id": "HANYANG-V203"
     },
     {
       "ref": "b2b-263",
@@ -7238,7 +7238,7 @@
         "https://www.youtube.com/watch?v=0zq_ZtGbdrI"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V212"
+      "destination_id": "HANYANG-V204"
     },
     {
       "ref": "b2b-289",
@@ -7285,7 +7285,7 @@
         "http://hcms.hanyang.ac.kr/em/5aa8c796b39e0"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V213"
+      "destination_id": "HANYANG-V205"
     },
     {
       "ref": "b2b-292",
@@ -7377,7 +7377,7 @@
         "https://www.youtube.com/watch?v=Anj18upmcRg"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V214"
+      "destination_id": "HANYANG-V206"
     },
     {
       "ref": "b2b-297",
@@ -7402,7 +7402,7 @@
         "https://www.youtube.com/watch?v=mkGEKTkRQXo"
       ],
       "checked_date": "2026-12-07",
-      "destination_id": "HANYANG-V215"
+      "destination_id": "HANYANG-V207"
     },
     {
       "ref": "b2b-298",

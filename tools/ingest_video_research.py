@@ -34,7 +34,7 @@ REMOVALS = "reference/video-removals.json"
 RELEASE_CHANGES = "reference/video-release-changes.json"
 NOTICE_URL = "https://www.kocw.net/home/notice/noticeView.do?nt=1&noticeId=15032"
 MANIFEST = "67741d2aa03791adbdd248a00d42e5674b5cd1699bc39aabb4333e48b0e539d3"
-MANIFEST_B2 = "cbcdf981c5ea9544772827f152f1e14a29d0ce91e3f3c5d2d8e5ee531e664a1f"
+MANIFEST_B2 = "0ddd93a71b6488159a4f674e28b92fc485d6ade317b18fac4319765d2ee7bf31"
 INPUTS = {
     *(f"L0-plan-v{revision}.md" for revision in range(2, 10)),
     *(f"videos-{group}.json" for group in "abc"),
@@ -43,7 +43,7 @@ INPUTS = {
     "redraw.json", "ref-survey.md",
 }
 INPUTS_B2 = {
-    *(f"B2-L0-plan-v{revision}.md" for revision in range(1, 9)),
+    *(f"B2-L0-plan-v{revision}.md" for revision in range(1, 11)),
     *(f"videos-{group}.{extension}" for group in "abc" for extension in ("json", "md")),
     "BRIEF-common.md", "BRIEF-r2r.md", "BRIEF-r2x.md", "canon-rules-b2.md",
     "chains.json", "crosscheck-1.json", "crosscheck-2.json", "host-check.json",
@@ -88,6 +88,13 @@ B2_TITLE_QUOTES = re.compile(
     r"""(?:\bepisode titles?|\btitles|\bog:title|회차 제목)\s*:?\s*"""
     r"""((?:(?:"[^"]+"|'[^']+')\s*(?:\.{2,}|…|~|,)?\s*)+)""", re.I,
 )
+B2_PLAYLIST_TITLE = re.compile(
+    r"""(?:\bplaylist(?: title)?|재생목록(?: 제목)?)\s*:?\s*"""
+    r"""(?:"([^"]+)"|'([^']+)'|“([^”]+)”|‘([^’]+)’)""", re.I,
+)
+B2_SEASON_LABELS = {"summer": re.compile(r"하계|여름|\bsummer\b", re.I),
+                    "winter": re.compile(r"동계|겨울|\bwinter\b", re.I)}
+B2_KOCW_SUBJECT = re.compile(r"(?:\(not stated;\s*)?KOCW (?:주제분류|subject):\s*([^()]+)\)?", re.I)
 B2_PLACEHOLDER = re.compile(r"\(?(?:not stated|unknown|미상)(?=[\s;:)]|$)", re.I)
 RESEARCH_ANNOTATION = re.compile(
     r"\binferred\b|\bnot stated\b|\bas written\b|\bcategory:|"
@@ -105,7 +112,7 @@ B2_HYU_CHANNEL = re.compile(r"\bOCW-HYU\b|\bUC2Q6zqUFHf-m5UJOpvxFkVw\b")
 B2_HCMS = "hcms.hanyang.ac.kr"
 B2_REFERER_MEDIA = {"b2b-262", "b2b-291"}
 B2_RECORDING_NOTE = "녹화 날짜 기준"
-B2_KOCW_INSTRUCTOR_NOTE = "같은 학기 KOCW 강의 정보 기준"
+B2_KOCW_INSTRUCTOR_NOTE = "같은 학기 KOCW 강의 정보에서 가져옴"
 VIEW_PARAMS = {
     ("ocw.sogang.ac.kr", "/courses/home"):
         "pageType cate_02 cate_03 cate_04 cid cate_type classYear semester profSeq FL_ID_main",
@@ -878,7 +885,10 @@ def batch2_card(ref, raw):
 def clean_batch2_field(value, field):
     if value is None:
         return None
-    if field != "course" and B2_PLACEHOLDER.match(value.strip()):
+    value = value.strip()
+    if field == "department" and (subject := B2_KOCW_SUBJECT.fullmatch(value)):
+        value = subject[1].rsplit(">", 1)[-1].strip()
+    if field != "course" and B2_PLACEHOLDER.match(value):
         return None
     if field == "instructor" and B2_CHANNEL_INFERENCE.search(value):
         return None
@@ -903,45 +913,79 @@ def batch2_urls(ref, raw, resolution, check):
 
 
 def batch2_term(value):
-    return normalize_term(re.sub(r"^(\d{4})-(?=여름|겨울|하계|동계)", r"\1 ", value or ""))
+    return normalize_term(re.sub(r"^(\d{4})-(?=여름|겨울|하계|동계|summer|winter)",
+                                 r"\1 ", value or "", flags=re.I))
 
 
-def episode_date_terms(titles):
-    terms = set()
+def episode_dates(titles):
     for title in titles:
         for match in B2_RECORDING_DATE.finditer(title):
             digits = (match["dotted"] or match["compact"]).replace(".", "")
             try:
-                recording = datetime.strptime(digits, "%y%m%d" if len(digits) == 6 else "%Y%m%d")
+                yield datetime.strptime(digits, "%y%m%d" if len(digits) == 6 else "%Y%m%d").date()
             except ValueError:
                 continue
-            month = recording.month
-            if month < 3:
-                terms.add(f"{recording.year - 1}-winter")
-            else:
-                semester = "1" if month <= 6 else "summer" if month <= 8 else "2"
-                terms.add(f"{recording.year}-{semester}")
-    return terms
+
+
+def episode_date_term(recording):
+    month = recording.month
+    if month < 3:
+        return f"{recording.year - 1}-winter"
+    semester = "1" if month <= 6 else "summer" if month <= 8 else "2"
+    return f"{recording.year}-{semester}"
+
+
+def episode_season_term(recording):
+    month = recording.month
+    if (6, 15) <= (month, recording.day) <= (8, 31):
+        return f"{recording.year}-summer"
+    if month == 12:
+        return f"{recording.year}-winter"
+    if month < 3:
+        return f"{recording.year - 1}-winter"
 
 
 def batch2_recording_term(ref, raw, evidence, urls):
     check = evidence.checks.get(ref, {})
     resolution = evidence.resolutions.get(ref, {})
+    term = batch2_term(raw["term"])
+    checked_term = batch2_term(check.get("term"))
+    confirmed = check_accepted(check) and "-" in term and checked_term == term
     titles = [(evidence.proof(ref, url).get("last") or {}).get("title") for url in urls
               if (youtube_identity(url) or ("",))[0] == "video" and episode_allowed(ref, url)]
     titles.extend(host.get("episode_title") or host.get("title") for host in evidence.hosts.get(ref, ()))
-    for prose in (raw["term_evidence"], check.get("term_evidence"), resolution.get("evidence")):
-        for quoted in B2_TITLE_QUOTES.finditer(prose or ""):
+    term_evidence = (raw["term_evidence"], check.get("term_evidence"), resolution.get("evidence"))
+    for prose in filter(None, term_evidence):
+        for quoted in B2_TITLE_QUOTES.finditer(prose):
             titles.extend(match[1] or match[2] for match in
                           re.finditer(r""""([^"]+)"|'([^']+)'""", quoted[1]))
-    terms = episode_date_terms(filter(None, titles))
+    dates = set(episode_dates(filter(None, titles)))
+    if not dates:
+        return (checked_term if check.get("term") else term), "", False
+
+    playlist_evidence = (*term_evidence, raw.get("university_course_evidence"), check.get("note"))
+    labels = [raw["term"] or ""]
+    for prose in filter(None, playlist_evidence):
+        labels.extend(next(filter(None, match.groups())) for match in B2_PLAYLIST_TITLE.finditer(prose))
+    seasons = {season for season, pattern in B2_SEASON_LABELS.items()
+               if any(pattern.search(label) for label in labels)}
+    if seasons:
+        season_terms = {episode_season_term(recording) for recording in dates}
+        if len(season_terms) == 1:
+            season_term = season_terms.pop()
+            if season_term and season_term.split("-")[1] in seasons:
+                return season_term, B2_RECORDING_NOTE if season_term != term else "", False
+
+    remaining_dates = {recording for recording in dates if recording.month not in {6, 12}}
+    if not seasons and remaining_dates != dates:
+        remaining_terms = {episode_date_term(recording) for recording in remaining_dates}
+        return (term, "", False) if confirmed or remaining_terms == {term} else ("unknown", "", True)
+
+    terms = {episode_date_term(recording) for recording in dates}
     if len(terms) == 1:
-        return terms.pop(), B2_RECORDING_NOTE, False
-    if terms:
-        term = batch2_term(raw["term"])
-        confirmed = check_accepted(check) and "-" in term and batch2_term(check.get("term")) == term
-        return (term, "", False) if confirmed else ("unknown", "", True)
-    return batch2_term(check.get("term") or raw["term"]), "", False
+        dated_term = terms.pop()
+        return dated_term, B2_RECORDING_NOTE if dated_term != term else "", False
+    return (term, "", False) if confirmed else ("unknown", "", True)
 
 
 def batch2_kocw_instructors(candidates, evidence):
@@ -1467,12 +1511,16 @@ def batch2_summary(digest, rows, videos, fills):
         "1차 보류 후보 24건은 이번에 재검토하지 않아 보류 상태를 유지합니다.", "",
         "두 후보가 같은 영상이나 재생 페이지를 가리키고 어떤 개설 건의 영상인지 확인할 수 없으면 "
         "두 후보를 모두 보류했습니다. 회차 제목의 녹화 날짜가 한 학기에 모이면 그 학기를 적용했습니다. "
-        "날짜가 서로 다른 학기에 걸치면 독립 검토에서 확인한 기존 학기를 적용하거나 후보를 보류했습니다.", "",
+        "후보 카드나 재생목록에 계절학기가 표시되고 녹화 날짜가 해당 기간에 들면 계절학기를 적용했습니다. "
+        "계절학기 표기가 없는 6월·12월 녹화는 독립 검토에서 확인했거나 나머지 날짜와 일치하는 기존 학기를 "
+        "유지했고, 그 밖의 경우 보류했습니다. 날짜가 서로 다른 학기에 걸친 경우에는 독립 검토에서 확인한 "
+        "기존 학기를 적용하거나 후보를 보류했습니다.", "",
         "## 강의자 확인", "",
         f"강의자 이름을 확인하지 못했지만 나머지 수용 기준을 충족한 {unnamed.total()}건"
         f"({unnamed_schools})을 ‘강의자 미상’으로 공개했습니다. 같은 대학·과목·녹화 학기의 기록 "
         "또는 같은 영상·재생목록이 있으면 보류했습니다.", "",
-        f"대학·과목·녹화 학기가 모두 일치하는 KOCW 강의 정보로 {kocw_filled}건의 강의자를 확인했습니다.", "",
+        f"강의자 {kocw_filled}건은 대학·과목·녹화 학기가 모두 일치하는 KOCW 강의 정보에서 가져왔습니다. "
+        f"해당 항목에는 ‘{B2_KOCW_INSTRUCTOR_NOTE}’이라고 표시했습니다.", "",
         f"별도 추가 조사에서 {len(fills)}건 중 {len(found)}건의 강의자를 확인했고 "
         f"{len(fills) - len(found)}건은 확인하지 못했습니다. 강의자를 확인한 후보 가운데 "
         f"{len(admitted & found.keys())}건을 공개했으며, "
