@@ -33,6 +33,7 @@ ICONS = {"playback_verified": "▶", "media_reachable": "🔗"}
 HOSTS = {"youtube": "YouTube", "university_host": "대학 서버·OCW"}
 ACCESS = {"no_login": "로그인 없이 무료", "free_signup": "무료 가입"}
 README_MARKER = "<!-- video-tier-counts -->"
+VIEW_NOTE_LENGTH = 40
 
 # Order matters for overlapping subjects, such as programming in a business course.
 FIELDS = (
@@ -121,6 +122,12 @@ def escape(label):
     return re.sub(r"([\\\[\]*_`<>|])", r"\\\1", str(label))
 
 
+def display_note(note):
+    if len(note) > VIEW_NOTE_LENGTH:
+        note = note[:VIEW_NOTE_LENGTH - 1].rstrip() + "…"
+    return escape(note)
+
+
 def anchor(ref):
     return f'<a id="{ref.lower()}"></a>'
 
@@ -152,8 +159,8 @@ def primary_entry(row):
     if course_url and course_url not in {row.get("playlist_url"), *(link["url"] for link in episodes)}:
         links.append(f'[수업 영상 목록]({course_url})')
     parts = [*heads, " / ".join(links)]
-    if note := row.get("notes"):
-        parts.append(escape(note))
+    if note := (row.get("notes") or row.get("note")):
+        parts.append(display_note(note))
     return f'- {anchor(row["id"])}' + " · ".join(parts)
 
 
@@ -164,7 +171,7 @@ def secondary_entry(row):
     if reason := video["reason"]:
         parts.append(REASON_LABELS[reason])
     if note := video["note"]:
-        parts.append(escape(note))
+        parts.append(display_note(note))
     if video["links"]:
         parts.append(" / ".join(link_markdown(link) for link in video["links"]))
     parts.append(f'[과목 자료](study/{row["school"].lower()}.md#{row["id"].lower()})')

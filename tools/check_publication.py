@@ -18,12 +18,14 @@ sys.dont_write_bytecode = True
 
 from build_video_catalog import (README_MARKER, STATUSES, check_views, generate, load_catalog,
                                  readme_counts)
-from ingest_video_research import (BASE, EXPORT, EXPORT_KEYS, MANIFEST, MD_LINK, REASONS, ROOT,
-                                   SCHOOLS, SUMMARY, TEXT_LIMITS, canonical_set, canonical_urls,
-                                   complete_chain, domain, git_show, inbox_from_env, ingest, json_text,
-                                   load_inputs, signed_url, youtube_identity)
+from ingest_video_research import (BASE, EXPORT, EXPORT_B2, EXPORT_KEYS, MANIFEST, MANIFEST_B2,
+                                   MD_LINK, NOTICE_URL, REASONS, REGISTRY, RELEASE, RELEASE_CHANGES,
+                                   REMOVALS, ROOT, SCHOOLS, SUMMARY, SUMMARY_B2, TEXT_LIMITS,
+                                   allocate_batch2_ids, batch2_card, batch2_urls, canonical_set,
+                                   canonical_urls, complete_chain, domain, git_show, inbox_b2_from_env,
+                                   inbox_from_env, json_text, load_batch2, load_inputs, release_registry,
+                                   replay_batches, signed_url, youtube_identity)
 
-NOTICE_URL = "https://www.kocw.net/home/notice/noticeView.do?nt=1&noticeId=15032"
 MATERIAL_PATHS = {f"data/{school.lower()}.json" for school in SCHOOLS}
 PROSE_PATHS = {"README.md", "CONTRIBUTING.md", "reference/methodology.md", "catalog/watch.md", SUMMARY}
 EDITABLE = MATERIAL_PATHS | (PROSE_PATHS - {SUMMARY})
@@ -37,6 +39,7 @@ NEW_PATHS = VIDEO_PATHS | {f"catalog/videos/{school.lower()}.md" for school in S
     ".github/workflows/link-check.yml",
     "tools/check_links.py",
     "tests/test_check_links.py",
+    SUMMARY_B2, EXPORT_B2, REGISTRY, REMOVALS, RELEASE_CHANGES,
 }
 URL = re.compile(r"https?://[^\s<>\"'\x60\[\]{}]+", re.I)
 EXPLICIT_ANCHOR = re.compile(r'<a\s+(?:id|name)="([^"]+)">', re.I)
@@ -47,6 +50,20 @@ TOKEN = re.compile(
 FILESYSTEM = re.compile(
     r'(?<!\w)[A-Za-z]:[\\/]|/mnt/[a-z]/|/(?:home|Users)/[^/\s"\x27]+/', re.I
 )
+EMAIL = re.compile(r"(?<![\w.+-])[A-Z0-9.!#$%&*+/=?^_`{|}~-]+@"
+                   r"((?:[A-Z0-9-]+\.)+[A-Z]{2,})\b", re.I)
+PHONE = re.compile(r"(?<![\w+])(?:0\d{1,2}[-. )]\d{3,4}[-. ]\d{4}"
+                   r"|\+82[- ]?\d{1,2}[- ]\d{3,4}[- ]\d{4})(?!\w)")
+EXAMPLE_DOMAINS = {"example.org", "example.com", "example.net"}
+
+
+def content_path(path):
+    return (path in {"README.md", "CONTRIBUTING.md"}
+            or path.startswith(("data/", "catalog/", "reference/")))
+
+
+def g8_path(path):
+    return content_path(path) or path.startswith(".github/ISSUE_TEMPLATE/")
 
 
 def git(root, *args):
@@ -104,6 +121,19 @@ def changed_text(root, base, skip_untracked=()):
         yield from (root / path).read_text().splitlines()
 
 
+def added_content(root, base, paths):
+    files = sorted(path for path in paths if content_path(path))
+    if not files:
+        return
+    for parent, revision in commit_pairs(root, base):
+        yield from added_lines(git(root, "diff", "--no-renames", "--text", "--unified=0",
+                                   parent, revision, "--", *files).decode(errors="replace"))
+    yield from added_lines(git(root, "diff", "--no-renames", "--text", "--unified=0",
+                               "HEAD", "--", *files).decode(errors="replace"))
+    for file in sorted(untracked(root) & set(files)):
+        yield from (root / file).read_text().splitlines()
+
+
 def commit_metadata(root, base):
     raw = git(root, "log", "--no-show-signature", "--no-notes", "-z",
               "--format=%an%x00%ae%x00%cn%x00%ce%x00%B", f"{base}..HEAD")
@@ -149,6 +179,17 @@ def check_leaks(lines, deny, allow):
             raise ValueError(f"G9: private content in publication changes (scan line {line_number})")
 
 
+def contact_info(line):
+    return (any(match[1].casefold() not in EXAMPLE_DOMAINS for match in EMAIL.finditer(line))
+            or bool(PHONE.search(URL.sub("", line))))
+
+
+def check_contacts(lines):
+    count = sum(map(contact_info, lines))
+    if count:
+        raise ValueError(f"G13: contact information on {count} published line(s)")
+
+
 def document_urls(content):
     return {match[0].rstrip(").,;") for match in URL.finditer(content)}
 
@@ -179,8 +220,54 @@ def check_conservation(before, after, resolutions):
             raise ValueError(f"G2: unresolved relative link: {target}")
 
 
-def check_doc_links(root, base, baseline_paths, generated):
-    files = {"README.md", *PROSE_PATHS, *generated}
+def document_targets(content):
+    return document_urls(content) | markdown_links(content) | anchors(content)
+
+
+def view_rows(content):
+    return {ref.upper(): document_targets(line) for line in content.splitlines()
+            for ref in EXPLICIT_ANCHOR.findall(line)}
+
+
+def check_removals(before, after, ledger, attachments=()):
+    """Compare each view, allowing a materials row to appear in both primary views."""
+    secondary = "catalog/materials-only.md"
+    primary = "catalog/videos.md"
+    old_rows = view_rows(before.get(secondary, ""))
+    new_rows = view_rows(after.get(primary, ""))
+    moved = set()
+    for ref in attachments:
+        school = ref.split("-", 1)[0].lower()
+        school_rows = view_rows(after.get(f"catalog/videos/{school}.md", ""))
+        moved.update(old_rows.get(ref, set()) & new_rows.get(ref, set()) & school_rows.get(ref, set()))
+    losses = {(file, target) for file, content in before.items()
+              for target in document_targets(content) - document_targets(after.get(file, ""))
+              if file != secondary or target not in moved}
+    if losses != ledger:
+        if losses - ledger:
+            file, _ = min(losses - ledger)
+            raise ValueError(f"G2: baseline links or anchors were lost in {file} without a removal entry")
+        raise ValueError("G2: removal ledger includes a retained or unmatched target")
+
+
+def removal_entries(rows, revision):
+    if not isinstance(rows, list):
+        raise ValueError("G2: invalid removal ledger")
+    entries = set()
+    for row in rows:
+        if (set(row) != {"baseline", "file", "target_or_anchor", "reason"}
+                or not all(isinstance(value, str) and value.strip() for value in row.values())
+                or row["baseline"] not in {BASE, RELEASE}):
+            raise ValueError("G2: invalid removal ledger entry")
+        key = row["baseline"], row["file"], row["target_or_anchor"]
+        if key in entries:
+            raise ValueError("G2: duplicate removal ledger entry")
+        entries.add(key)
+    return {(file, target) for baseline, file, target in entries if baseline == revision}
+
+
+def check_doc_links(root, base, baseline_paths, generated, removals):
+    files = {"README.md", *PROSE_PATHS, SUMMARY_B2, *generated}
     files.update(path for path in baseline_paths if path.startswith("catalog/") and path.endswith(".md"))
     anchor_cache = {}
 
@@ -197,13 +284,21 @@ def check_doc_links(root, base, baseline_paths, generated):
             anchor_cache[destination] = anchors(destination.read_text())
         return unquote(split.fragment) in anchor_cache[destination]
 
+    before, after = {}, {}
     for relative in sorted(files):
         path = root / relative
-        after = path.read_text()
-        before = (git_show(root, base, relative).decode()
-                  if relative in baseline_paths and (relative == "README.md" or
-                                                     relative.startswith("catalog/")) else "")
-        check_conservation(before, after, lambda link: resolves(path, link))
+        after[relative] = path.read_text()
+        if relative in baseline_paths and (relative == "README.md" or relative.startswith("catalog/")):
+            before[relative] = git_show(root, base, relative).decode()
+        check_conservation("", after[relative], lambda link: resolves(path, link))
+    check_removals(before, after, removal_entries(removals, BASE))
+
+
+def check_release_removals(root, release, views, ledger, attachments):
+    files = {"README.md", *views}
+    before = {path: git_show(root, release, path).decode() for path in sorted(files)}
+    after = views | {"README.md": (root / "README.md").read_text()}
+    check_removals(before, after, removal_entries(ledger, RELEASE), attachments)
 
 
 def walk_strings(value, path=()):
@@ -224,9 +319,10 @@ class PublishedURL:
     file: str
     path: tuple = ()
     chain_required: bool = False
+    batch: int | None = None
 
 
-def enumerate_published_urls(materials, videos, views, added_prose, export):
+def enumerate_published_urls(materials, videos, views, added_prose, export, batch2=None, batch2_refs=()):
     """Enumerate the reader views, data objects and added prose from E1/F1/G1."""
     for rows, tree, kind in ((materials, "data", "lecture_video"), (videos, "data/videos", None)):
         for index, item in enumerate(rows):
@@ -235,16 +331,21 @@ def enumerate_published_urls(materials, videos, views, added_prose, export):
             prefix = (index, kind) if kind else (index,)
             for path, value in walk_strings(data, prefix):
                 for url in sorted(document_urls(value)):
-                    yield PublishedURL(url, file, path, chain_required=True)
+                    source = item.get("source_ref")
+                    if kind and path[2:3] == ("links",) and isinstance(path[3], int):
+                        source = data["links"][path[3]]["source_ref"]
+                    batch = 2 if source in batch2_refs else 1 if source else None
+                    yield PublishedURL(url, file, path, chain_required=True, batch=batch)
     for file, content in views.items():
         for url in sorted(document_urls(content)):
             yield PublishedURL(url, file, chain_required=True)
     for file, content in added_prose.items():
         for url in sorted(document_urls(content)):
             yield PublishedURL(url, file)
-    for path, value in walk_strings(export):
-        for url in sorted(document_urls(value)):
-            yield PublishedURL(url, EXPORT, path)
+    for filename, document in ((EXPORT, export), (EXPORT_B2, batch2)):
+        for path, value in walk_strings(document):
+            for url in sorted(document_urls(value)):
+                yield PublishedURL(url, filename, path)
 
 
 def export_url_path(path):
@@ -256,18 +357,22 @@ def kocw_url(url):
     return domain(unquote(urlsplit(url).hostname or "").casefold().rstrip("."), "kocw.net")
 
 
-def check_g8(publications, chains):
+def check_g8(publications, chains, chains_b2=None):
+    by_batch = {1: chains, 2: chains_b2 or {}}
     for entry in publications:
         url = entry.url
-        exemption = ((entry.file == EXPORT and export_url_path(entry.path))
-                     or (entry.file == SUMMARY and url == NOTICE_URL))
+        exemption = ((entry.file in {EXPORT, EXPORT_B2} and export_url_path(entry.path))
+                     or (entry.file in {SUMMARY, SUMMARY_B2} and url == NOTICE_URL))
         if kocw_url(url) and not exemption:
             raise ValueError(f"G8: KOCW URL in {entry.file}")
         if entry.chain_required:
-            chain = chains.get(url)
-            if not complete_chain(url, chain):
+            batches = (entry.batch,) if entry.batch is not None else by_batch
+            observed = [by_batch[batch].get(url) for batch in batches]
+            complete = [record for record in observed if complete_chain(url, record)]
+            if not complete:
                 raise ValueError(f"G8: Missing or incomplete redirect chain in {entry.file}")
-            if any(kocw_url(hop["url"]) for hop in chain["redirect_chain"]):
+            if not any(all(not kocw_url(hop["url"]) for hop in record["redirect_chain"])
+                       and not record.get("any_kocw_hop", False) for record in complete):
                 raise ValueError(f"G8: KOCW redirect hop in {entry.file}")
 
 
@@ -395,22 +500,161 @@ def check_reconciliation(materials, videos, export, candidates, dispositions, ev
     validate_fields([export, videos, list(by_id.values())])
 
 
-def check_g11(publications, materials, videos, evidence, candidates):
+def effective_reconciliation(materials, videos, historical, current, candidates, candidates_b2,
+                             dispositions, evidence, registry):
+    if (set(historical) != {"manifest_sha256", "records"} or historical["manifest_sha256"] != MANIFEST
+            or set(current) != {"manifest_sha256", "records", "overrides"}
+            or current["manifest_sha256"] != MANIFEST_B2):
+        raise ValueError("G10: Invalid research export headers")
+    old = {row["ref"]: row for row in historical["records"]}
+    new = {row["ref"]: row for row in current["records"]}
+    if (len(old) != len(historical["records"]) or len(new) != len(current["records"])
+            or old.keys() & new.keys() or new.keys() != candidates_b2.keys()
+            or old.keys() != candidates.keys() | dispositions.keys()):
+        raise ValueError("G10: Duplicate or unmatched research reference across exports")
+
+    expected = {row["source_ref"]: row for row in registry["retired"]}
+    retired = set()
+    seen = set()
+    for row in current["overrides"]:
+        if set(row) != {"ref", "retired_id", "outcome"}:
+            raise ValueError("G10: Invalid override schema")
+        ref, identifier = row["ref"], row["retired_id"]
+        previous, entry = old.get(ref, {}), expected.get(ref, {})
+        if (ref in seen or identifier in retired or previous.get("outcome") != "admitted_new"
+                or previous.get("destination_id") != identifier or entry.get("id") != identifier
+                or row["outcome"] != entry.get("reason")):
+            raise ValueError("G10: Duplicate, conflicting or unmatched retirement override")
+        seen.add(ref)
+        retired.add(identifier)
+        old[ref] = previous | {"outcome": "excluded", "reason": row["outcome"], "destination_id": None}
+    if seen != expected.keys():
+        raise ValueError("G10: Missing retirement override")
+
+    attachments = {}
+    for ref, row in new.items():
+        if row["outcome"] != "attached_existing":
+            if set(row) != EXPORT_KEYS:
+                raise ValueError("G10: Invalid batch-2 research row")
+            continue
+        target = row["destination_id"]
+        if set(row) != EXPORT_KEYS | {"effective_disposition"} or target not in dispositions or target in attachments:
+            raise ValueError("G10: Invalid or conflicting effective attachment")
+        video = row["effective_disposition"]
+        if (set(video) != {"status", "reason", "recording_term", "links", "instructor", "offering_key", "note"}
+                or video["reason"] != "admitted" or video["status"] != "public_video"
+                or video["recording_term"] != row["recording_term"]
+                or not any(link["source_ref"] == ref and link["evidence_level"] == row["evidence_level"]
+                           for link in video["links"])
+                or any(link["url"] not in row["urls"] for link in video["links"] if link["source_ref"] == ref)):
+            raise ValueError("G10: Attachment lacks an effective disposition")
+        attachments[target] = video
+        old[target] = old[target] | {
+            "outcome": video["status"], "reason": video["reason"],
+            "recording_term": video["recording_term"], "evidence_level": row["evidence_level"],
+        }
+    effective = historical | {"records": [*old.values(), *(
+        {key: value for key, value in row.items() if key != "effective_disposition"} for row in new.values()
+    )]}
+    check_reconciliation(materials, videos, effective, candidates | candidates_b2, dispositions, evidence)
+    validate_fields(current)
+    return attachments, retired
+
+
+def check_registry(recorded, expected, videos, current):
+    if json.dumps(recorded, sort_keys=True) != json.dumps(expected, sort_keys=True):
+        raise ValueError("ID registry differs from the batch-1 release")
+    candidates = {row["ref"]: row["school"] for row in current["records"] if row["outcome"] == "admitted_new"}
+    expected_ids = allocate_batch2_ids(candidates, expected)
+    known = expected["source_ref_to_id"] | expected_ids
+    retired = {row["id"] for row in expected["retired"]}
+    if any(known.get(row["source_ref"]) != row["id"] or row["id"] in retired for row in videos):
+        raise ValueError("ID registry assignment mismatch or retired ID reuse")
+
+
+ATTACHMENT_FIELDS = {"status", "reason", "links", "recording_term", "instructor", "offering_key", "note"}
+
+
+def check_release_stability(old_materials, old_videos, materials, videos, attachments, retired, ledger):
+    if not isinstance(ledger, list):
+        raise ValueError("G12: invalid release change ledger")
+    entries = {}
+    for row in ledger:
+        if (set(row) != {"id", "field", "before", "after", "reason"}
+                or not all(isinstance(row[key], str) and row[key].strip() for key in ("id", "field", "reason"))):
+            raise ValueError("G12: invalid release change entry")
+        key = row["id"], row["field"]
+        if key in entries:
+            raise ValueError("G12: duplicate release change entry")
+        entries[key] = (row["before"], row["after"])
+
+    def compare(ref, prefix, before, after, attachment=None):
+        missing = object()
+        for field in sorted(before.keys() | after.keys()):
+            old, new = before.get(field, missing), after.get(field, missing)
+            if old is not missing and new is not missing and json_text(old) == json_text(new):
+                continue
+            if attachment is not None and field in ATTACHMENT_FIELDS:
+                if field not in after or field not in attachment or json_text(new) != json_text(attachment[field]):
+                    raise ValueError(f"G12: attachment differs from effective disposition for {ref}")
+                if field == "links" and json_text(new[:len(old)]) != json_text(old):
+                    raise ValueError(f"G12: attachment changed a released link for {ref}")
+                if field != "status" or (old in {"no_public_video_found", "not_checked"} and new == "public_video"):
+                    continue
+            values = [None if value is missing else value for value in (old, new)]
+            entry = entries.pop((ref, prefix + field), None)
+            if entry is None or json_text(list(entry)) != json_text(values):
+                raise ValueError(f"G12: unlisted release change for {ref} in {prefix}{field}")
+
+    by_id = {row["id"]: row["lecture_video"] for row in materials}
+    for row in old_materials:
+        ref = row["id"]
+        if ref not in by_id:
+            raise ValueError(f"G12: released materials ID disappeared: {ref}")
+        compare(ref, "lecture_video.", row["lecture_video"], by_id[ref], attachments.get(ref))
+
+    by_id = {row["id"]: row for row in videos}
+    old_ids = {row["id"] for row in old_videos}
+    if retired - old_ids or retired & by_id.keys() or old_ids - by_id.keys() != retired:
+        raise ValueError("G12: released video IDs were removed or retired without a matching override")
+    for row in old_videos:
+        ref = row["id"]
+        if ref not in retired:
+            compare(ref, "", row, by_id[ref])
+    if entries:
+        raise ValueError("G12: release change ledger includes an unchanged or unmatched field")
+
+
+def check_g11(publications, materials, videos, evidence, candidates, evidence_b2=None, candidates_b2=None):
+    candidates_b2 = candidates_b2 or {}
+    scopes = {
+        ref: set(canonical_set(batch2_urls(ref, batch2_card(ref, raw), evidence_b2.resolutions.get(ref, {}),
+                                           evidence_b2.checks.get(ref, {}))))
+        for ref, raw in candidates_b2.items()
+    }
+
+    def source_evidence(source):
+        return evidence_b2 if source in candidates_b2 else evidence
+
     allowed = set()
     for row in [*(item["lecture_video"] for item in materials), *videos]:
         links = row.get("episodes", row.get("links", []))
         verified = set()
         for link in links:
             url, source = link["url"], link["source_ref"]
+            proof = source_evidence(source)
             if link["evidence_level"] == "playback_verified":
-                passed = evidence.played(url) and (
-                    source not in candidates or evidence.playback.get(url, {}).get("id") == source
-                )
+                if source in candidates_b2:
+                    passed = url in scopes[source] and proof.played_for(source, url)
+                elif source in candidates:
+                    passed = proof.played_for(source, url)
+                else:
+                    passed = proof.played(url)
             elif link["evidence_level"] == "media_reachable":
-                passed = url in {player for _, player in evidence.media(evidence.hosts[source])}
+                passed = url in {player for _, player in proof.media(proof.hosts.get(source, []))}
             elif link["evidence_level"] == "chain_ok":
                 passed = (youtube_identity(url) is not None and youtube_identity(url)[0] == "playlist"
-                          and evidence.live(url)
+                          and proof.live(url) and (source not in scopes or url in scopes[source])
                           and any(other["evidence_level"] == "playback_verified"
                                   and other["relation"] == "own_course"
                                   and other["source_ref"] == source for other in links))
@@ -423,7 +667,9 @@ def check_g11(publications, materials, videos, evidence, candidates):
         playlist = row.get("playlist_url")
         if playlist:
             identity = youtube_identity(playlist)
-            if (not identity or identity[0] != "playlist" or not evidence.live(playlist)
+            source = row["source_ref"]
+            if (not identity or identity[0] != "playlist" or not source_evidence(source).live(playlist)
+                    or (source in scopes and playlist not in scopes[source])
                     or not any(link["evidence_level"] == "playback_verified" for link in links)):
                 raise ValueError("G11: Playlist lacks exact chain and episode evidence")
             verified.add(playlist)
@@ -431,10 +677,11 @@ def check_g11(publications, materials, videos, evidence, candidates):
         course_url = row.get("course_url")
         if course_url and course_url not in verified:
             source = row["source_ref"]
+            proof = source_evidence(source)
             if row["host"] == "university_host":
-                passed = course_url in {view for view, _ in evidence.media(evidence.hosts[source])}
+                passed = course_url in {view for view, _ in proof.media(proof.hosts.get(source, []))}
             else:
-                passed = evidence.youtube_listing(source, course_url) and bool(links)
+                passed = proof.youtube_listing(source, course_url) and bool(links)
             if not passed:
                 raise ValueError("G11: Course viewing page lacks exact evidence")
             verified.add(course_url)
@@ -456,7 +703,22 @@ def check_replay(root, outputs, digest, summary):
         raise ValueError("G6: Additional video data outside the frozen replay")
 
 
-def run(root, base, inbox, environment):
+def scan_prose(root, paths):
+    paths = {path for path in paths if g8_path(path)} | PROSE_PATHS | {SUMMARY_B2, REGISTRY, REMOVALS, RELEASE_CHANGES}
+    for path in sorted(paths - {EXPORT, EXPORT_B2}):
+        source = root / path
+        if source.is_file():
+            content = source.read_text()
+            if path in {SUMMARY, SUMMARY_B2} and content.count(NOTICE_URL) > 1:
+                raise ValueError(f"G8: repeated KOCW notice in {path}")
+            yield path, content
+
+
+def release_rows(root, release, paths):
+    return [row for path in sorted(paths) for row in json.loads(git_show(root, release, path))]
+
+
+def run(root, base, inbox, environment, inbox_b2=None, release=None):
     deny, allow = private_terms(environment)
     baseline = git_paths(root, "ls-tree", "-r", "--name-only", base)
     paths = changed_paths(root, base)
@@ -464,45 +726,64 @@ def run(root, base, inbox, environment):
     if any((root / path).is_symlink() for path in paths):
         raise ValueError("A8: Publication paths must be regular files")
     check_leaks(chain(commit_metadata(root, base), changed_text(root, base)), deny, allow)
+    check_contacts(added_content(root, base, paths))
 
-    digest, candidates, dispositions, evidence, _ = load_inputs(inbox, root, base)
+    first = load_inputs(inbox, root, base)
+    second = load_batch2(inbox_b2 if inbox_b2 is not None else inbox_b2_from_env())
+    digest, candidates, dispositions, evidence, _ = first
+    _, candidates_b2, evidence_b2, _ = second
     materials, videos = load_catalog(root)
     views = generate(materials, videos)
     check_views(root, views)
     for path in MATERIAL_PATHS:
         check_preservation(git_show(root, base, path), (root / path).read_bytes())
-    check_doc_links(root, base, baseline, views)
+    removals = json.loads((root / REMOVALS).read_bytes())
+    check_doc_links(root, base, baseline, views, removals)
     watch_path = "catalog/watch.md"
     check_watch(materials, git_show(root, base, watch_path).decode(),
                 (root / watch_path).read_text(), evidence.watch)
     check_counts((root / "README.md").read_text(), materials, videos, views)
+    registry = release_registry(root)
     export = json.loads((root / EXPORT).read_bytes())
-    check_reconciliation(materials, videos, export, candidates, dispositions, evidence)
-    prose = {
-        path: "\n".join(added_lines(git(root, "diff", "--unified=0", base, "--", path).decode()))
-        if path in baseline else (root / path).read_text()
-        for path in sorted(PROSE_PATHS)
-    }
-    publications = list(enumerate_published_urls(materials, videos, views, prose, export))
-    check_g8(publications, evidence.chains)
-    check_g11(publications, materials, videos, evidence, candidates)
-    check_replay(root, ingest(inbox, root, base=base), digest, (root / SUMMARY).read_text())
+    export_b2 = json.loads((root / EXPORT_B2).read_bytes())
+    attachments, retired = effective_reconciliation(
+        materials, videos, export, export_b2, candidates, candidates_b2, dispositions, evidence, registry,
+    )
+    check_registry(json.loads((root / REGISTRY).read_bytes()), registry, videos, export_b2)
+    prose = dict(scan_prose(root, paths))
+    publications = list(enumerate_published_urls(materials, videos, views, prose, export, export_b2, candidates_b2))
+    check_g8(publications, evidence.chains, evidence_b2.chains)
+    check_g11(publications, materials, videos, evidence, candidates, evidence_b2, candidates_b2)
+    if release is not None:
+        if git(root, "rev-parse", release) != git(root, "rev-parse", RELEASE):
+            raise ValueError("G12: --release must identify the batch-1 release")
+        git(root, "merge-base", "--is-ancestor", release, "HEAD")
+        released = git_paths(root, "ls-tree", "-r", "--name-only", release)
+        check_release_stability(
+            release_rows(root, release, MATERIAL_PATHS), release_rows(root, release, VIDEO_PATHS & released),
+            materials, videos, attachments, retired, json.loads((root / RELEASE_CHANGES).read_bytes()),
+        )
+        check_release_removals(root, release, views, removals, attachments)
+    check_replay(root, replay_batches(root, base, first, second), digest, (root / SUMMARY).read_text())
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base", default=BASE)
+    parser.add_argument("--release")
     parser.add_argument("--inbox", type=Path, default=inbox_from_env())
+    parser.add_argument("--inbox-b2", type=Path, default=inbox_b2_from_env())
     args = parser.parse_args()
     try:
-        run(ROOT, args.base, args.inbox, os.environ)
+        run(ROOT, args.base, args.inbox, os.environ, args.inbox_b2, args.release)
     except ListUnavailable as error:
         print(error, file=sys.stderr)
         return 2
     except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
         print(error, file=sys.stderr)
         return 1
-    print("A8 and G1–G11 passed.")
+    print("Cumulative and release publication checks passed." if args.release
+          else "Cumulative publication checks passed.")
     return 0
 
 

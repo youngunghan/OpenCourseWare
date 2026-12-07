@@ -1,0 +1,242 @@
+[
+  {
+    "id": "KAIST-V001",
+    "school": "KAIST",
+    "department": "전산학부 (School of Computing)",
+    "course": "CS431 Concurrent Programming (recordings titled CS492C, 2020 Fall)",
+    "instructor": "Jeehoon Kang (강지훈)",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PL5aMzERQ_OZ9j40DJNlsem2qAGoFbfwb4",
+    "playlist_url": "https://www.youtube.com/playlist?list=PL5aMzERQ_OZ9j40DJNlsem2qAGoFbfwb4",
+    "episodes": [
+      {
+        "label": "[KAIST CS492C, 2020 Fall] Introduction",
+        "url": "https://www.youtube.com/watch?v=P_N2XRygDAk",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-305"
+      },
+      {
+        "label": "[KAIST CS492C, 2020 Fall] Greetings",
+        "url": "https://www.youtube.com/watch?v=tmyeWw6VgtY",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-305"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PL5aMzERQ_OZ9j40DJNlsem2qAGoFbfwb4",
+      "https://www.youtube.com/watch?v=P_N2XRygDAk",
+      "https://www.youtube.com/watch?v=tmyeWw6VgtY"
+    ],
+    "notes": "2020년 가을 당시 과목 코드는 CS492C입니다. 다른 과목의 설정 안내 영상은 제외했습니다.",
+    "reason": "admitted",
+    "source_ref": "b2b-305",
+    "offering_key": [
+      "KAIST",
+      "cs431",
+      "2020-2",
+      "jeehoonkang"
+    ]
+  },
+  {
+    "id": "KAIST-V002",
+    "school": "KAIST",
+    "department": "전산학부 (School of Computing)",
+    "course": "CS380 Introduction to Computer Graphics",
+    "instructor": "Sung-eui Yoon (윤성의)",
+    "year": 2020,
+    "semester": 1,
+    "term": "2020-1",
+    "recording_term_evidence": "강의자 과목 페이지의 2020년 봄 학기",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLIyyVH0_VBOWI-_oZuKKAIe5pVyudozWX",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLIyyVH0_VBOWI-_oZuKKAIe5pVyudozWX",
+    "episodes": [
+      {
+        "label": "CS380, 1. Introduction to Computer Graphics",
+        "url": "https://www.youtube.com/watch?v=qTmS3jna0iQ",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-325"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLIyyVH0_VBOWI-_oZuKKAIe5pVyudozWX",
+      "https://www.youtube.com/watch?v=qTmS3jna0iQ"
+    ],
+    "notes": "재생목록에서 반복된 회차를 제외하면 서로 다른 영상은 15개입니다.",
+    "reason": "admitted",
+    "source_ref": "b2b-325",
+    "offering_key": [
+      "KAIST",
+      "cs380",
+      "2020-1",
+      "sungeuiyoon"
+    ]
+  },
+  {
+    "id": "KAIST-V003",
+    "school": "KAIST",
+    "department": "전기및전자공학부 (School of Electrical Engineering)",
+    "course": "Signal Integrity (class lectures)",
+    "instructor": "Joungho Kim (김정호) (inferred from TERA lab channel)",
+    "year": 2022,
+    "semester": 1,
+    "term": "2022-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/watch?v=7pYQN6MW2Ns",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "[Signal Integrity Class] Lecture 1. Class Overview",
+        "url": "https://www.youtube.com/watch?v=7pYQN6MW2Ns",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-334"
+      },
+      {
+        "label": "[Signal Integrity Class] Lecture 2. Why is interconnection design so important",
+        "url": "https://www.youtube.com/watch?v=WXGiGgiGKuA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-334"
+      },
+      {
+        "label": "[Signal Integrity Class] Lecture 3. Basics of Transmission Line Theory",
+        "url": "https://www.youtube.com/watch?v=xgCecGkdN3k",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2022-1",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-334"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/watch?v=7pYQN6MW2Ns",
+      "https://www.youtube.com/watch?v=WXGiGgiGKuA",
+      "https://www.youtube.com/watch?v=xgCecGkdN3k"
+    ],
+    "notes": "강의 22회 중 확인한 회차를 연결합니다. 학생 프로젝트 발표는 제외했습니다.",
+    "reason": "admitted",
+    "source_ref": "b2b-334",
+    "offering_key": [
+      "KAIST",
+      "signalintegrityclasslectures",
+      "2022-1",
+      "jounghokim"
+    ]
+  },
+  {
+    "id": "KAIST-V004",
+    "school": "KAIST",
+    "department": "전기및전자공학부 (School of Electrical Engineering)",
+    "course": "EE847 생성형 인공지능 및 엔지니어링 응용 (Generative AI and Engineering Applications; Chat GPT-X and Generative Models for EM Systems Design)",
+    "instructor": "Joungho Kim (김정호)",
+    "year": 2023,
+    "semester": 2,
+    "term": "2023-2",
+    "recording_term_evidence": "2023년 가을 강의계획서",
+    "kind": "course_recording",
+    "host": "youtube",
+    "access": "no_login",
+    "course_url": "https://www.youtube.com/playlist?list=PLv7izQ1itK4XwMgUJMJtGOe5jTtnBPe5e",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLv7izQ1itK4XwMgUJMJtGOe5jTtnBPe5e",
+    "episodes": [
+      {
+        "label": "[생성형 인공지능 및 엔지니어링 응용] 강의 1. 머신러닝 소개",
+        "url": "https://www.youtube.com/watch?v=jIjf-Wz4_vU",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-335"
+      },
+      {
+        "label": "[Generative AI & Engineering Application] Lec 2. Back Propagation and Training Process",
+        "url": "https://www.youtube.com/watch?v=sdO1ZvUwrNA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-335"
+      },
+      {
+        "label": "[Generative AI & Engineering Application] Lec 3. Back Propagation and Cost Function",
+        "url": "https://www.youtube.com/watch?v=CNYClU8MQLA",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2023-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2b-335"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "https://www.youtube.com/playlist?list=PLv7izQ1itK4XwMgUJMJtGOe5jTtnBPe5e",
+      "https://www.youtube.com/watch?v=jIjf-Wz4_vU",
+      "https://www.youtube.com/watch?v=sdO1ZvUwrNA",
+      "https://www.youtube.com/watch?v=CNYClU8MQLA"
+    ],
+    "notes": "2023년 가을 강의계획서에서 정규 학점 과목임을 확인했습니다.",
+    "reason": "admitted",
+    "source_ref": "b2b-335",
+    "offering_key": [
+      "KAIST",
+      "ee847",
+      "2023-2",
+      "jounghokim"
+    ]
+  }
+]

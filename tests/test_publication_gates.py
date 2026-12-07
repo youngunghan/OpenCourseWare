@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 import check_publication as gate
 import ingest_video_research as ingest
-from test_video_catalog import INBOX, episode, material
+from test_video_catalog import INBOX, INBOX_B2, episode, material
 
 
 def chain(*urls, terminal=200):
@@ -270,6 +270,150 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "G11"):
             gate.check_g11(urls, [row], [], evidence, {})
 
+    def test_g2_release_traced_movement_and_removal_ledger(self):
+        source, primary, school = ("catalog/materials-only.md", "catalog/videos.md", "catalog/videos/snu.md")
+        ref = "SNU-C001"
+        url = "https://example.org/lecture"
+        anchor = ref.lower()
+        entry = f'<a id="{anchor}"></a>[강의]({url})'
+        before = {source: entry, primary: "", school: ""}
+        moved = {source: "", primary: entry, school: entry}
+        gate.check_removals(before, moved, set(), {ref})
+        for wrong in (moved, moved | {school: ""}, moved | {primary: entry.replace(anchor, "snu-c002")}):
+            with self.subTest(wrong=wrong), self.assertRaisesRegex(ValueError, "G2"):
+                gate.check_removals(before, wrong, set(), {"SNU-C009"} if wrong == moved else {ref})
+        removed = dict.fromkeys(before, "")
+        ledger = {(source, url), (source, anchor)}
+        gate.check_removals(before, removed, ledger)
+        with self.assertRaisesRegex(ValueError, "without a removal entry"):
+            gate.check_removals(before, removed, set(), {ref})
+        with self.assertRaisesRegex(ValueError, "retained or unmatched"):
+            gate.check_removals(before, before, ledger)
+
+    def test_g8_batch2_scope_and_exact_exemptions(self):
+        url = closed_service_url()
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            issue = ".github/ISSUE_TEMPLATE/runtime.yml"
+            code = "tools/runtime.py"
+            unchanged = "reference/runtime-baseline.md"
+            for path in (issue, code, unchanged, ingest.SUMMARY_B2, ingest.REGISTRY):
+                (root / path).parent.mkdir(exist_ok=True, parents=True)
+                (root / path).write_text(url if path in (code, unchanged) else "")
+            (root / ingest.SUMMARY_B2).write_text(gate.NOTICE_URL)
+            clean = {"records": [{"urls": [url]}]}
+
+            def scan(export):
+                prose = dict(gate.scan_prose(root, {issue, code}))
+                gate.check_g8(gate.enumerate_published_urls([], [], {}, prose, {}, export), {})
+
+            scan(clean)
+            with self.assertRaisesRegex(ValueError, "G8"):
+                scan({"records": [{"course": url}]})
+            for path in (issue, ingest.REGISTRY):
+                (root / path).write_text(url)
+                with self.assertRaisesRegex(ValueError, "G8"):
+                    scan(clean)
+                (root / path).write_text("")
+            (root / ingest.SUMMARY_B2).write_text((gate.NOTICE_URL + "\n") * 2)
+            with self.assertRaisesRegex(ValueError, "repeated KOCW notice"):
+                scan(clean)
+
+    def test_g10_effective_reconciliation_checks_retirement_overrides(self):
+        ref, attached = "SNU-C001", "b2-fixture"
+        original = ingest.export_record(ref, "SNU", "컴퓨터과학", "not_checked",
+                                        "held_crosscheck_unknown", "unknown", [], [])
+        link = episode(attached)
+        current = material(ref, [link])
+        current["lecture_video"]["reason"] = "admitted"
+        receipt = ingest.export_record(attached, "SNU", "컴퓨터과학", "attached_existing",
+                                       "attached_existing", "2026-1", [link], [], ref)
+        receipt["effective_disposition"] = current["lecture_video"]
+        retired = ingest.RETIREMENT
+        former = ingest.export_record(retired["source_ref"], "HANYANG", "과목", "admitted_new",
+                                      "admitted", "2015-summer", [], [], retired["id"])
+        override = {"ref": former["ref"], "retired_id": retired["id"], "outcome": retired["reason"]}
+        historical = {"manifest_sha256": ingest.MANIFEST, "records": [original, former]}
+        batch2 = {"manifest_sha256": ingest.MANIFEST_B2, "records": [receipt], "overrides": [override]}
+
+        def reconcile(document):
+            return gate.effective_reconciliation(
+                [current], [], historical, document, {former["ref"]: {"school": "HANYANG"}},
+                {attached: {"school": "SNU"}}, {ref: {"video_urls": []}},
+                ingest.Evidence({}, {}, {}, {}, {}, {}), {"retired": [retired]},
+            )
+
+        self.assertEqual(reconcile(batch2), ({ref: current["lecture_video"]}, {retired["id"]}))
+        for bad in ([], [override, override], [override | {"retired_id": "HANYANG-V004"}],
+                    [override | {"ref": "missing"}], [override | {"outcome": "excluded_mooc"}]):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "G10"):
+                reconcile(batch2 | {"overrides": bad})
+
+    def test_registry_rejects_modified_history_and_reuse(self):
+        expected = ingest.release_registry(ingest.ROOT)
+        candidate = {"ref": "b2-fixture", "school": "HANYANG", "outcome": "admitted_new"}
+        export = {"records": [candidate]}
+        video = {"source_ref": candidate["ref"], "id": "HANYANG-V014"}
+        gate.check_registry(expected, expected, [video], export)
+        changed = expected | {"highest_issued": expected["highest_issued"] | {"HANYANG": 12}}
+        with self.assertRaisesRegex(ValueError, "differs from"):
+            gate.check_registry(changed, expected, [video], export)
+        with self.assertRaisesRegex(ValueError, "assignment mismatch"):
+            gate.check_registry(expected, expected, [video | {"id": "HANYANG-V003"}], export)
+
+    def test_g12_release_attachments_and_precise_ledger(self):
+        ref = "SNU-C001"
+        old_link, new_link = episode(ref), episode("b2-example", "https://www.youtube.com/watch?v=" + "Q" * 11)
+        prior = material(ref, [old_link], status="not_checked")
+        before = prior["lecture_video"] | {"reason": "held_crosscheck_unknown", "note": "미확인",
+                                          "instructor": None, "recording_term": "unknown"}
+        after = before | {"status": "public_video", "links": [old_link, new_link], "reason": "admitted",
+                          "recording_term": "2026-2", "instructor": "다른 강의자", "note": "확인",
+                          "offering_key": ["SNU", "컴퓨터과학", "2026-2", "다른강의자"]}
+        original, current = prior | {"lecture_video": before}, prior | {"lecture_video": after}
+        retired = {"id": "HANYANG-V003"}
+        kept = {"id": "KOREA-V037", "department": "기존 학과"}
+        renamed = kept | {"department": "수정 학과"}
+        changes = [{"id": kept["id"], "field": "department", "before": kept["department"],
+                    "after": renamed["department"], "reason": "독립 검토"}]
+        trace = {ref: after}
+
+        def verify(updated=current, traced=trace, remaining=(renamed,), ledger=changes, old=original):
+            gate.check_release_stability([old], [retired, kept], [updated], list(remaining),
+                                         traced, {retired["id"]}, ledger)
+
+        verify()
+        with self.assertRaisesRegex(ValueError, "unlisted release change"):
+            verify(traced={})
+        changed_links = after | {"links": [old_link | {"label": "수정"}, new_link]}
+        with self.assertRaisesRegex(ValueError, "changed a released link"):
+            verify(current | {"lecture_video": changed_links}, {ref: changed_links})
+        with self.assertRaisesRegex(ValueError, "differs from effective disposition"):
+            verify(current | {"lecture_video": after | {"instructor": "근거와 다른 강의자"}})
+        with self.assertRaisesRegex(ValueError, "released video IDs"):
+            verify(remaining=())
+        held = original | {"lecture_video": before | {"status": "held"}}
+        with self.assertRaisesRegex(ValueError, "release change.*status"):
+            verify(old=held)
+        verify(old=held, ledger=[*changes, {"id": ref, "field": "lecture_video.status",
+                                           "before": "held", "after": "public_video", "reason": "검토"}])
+
+    def test_g13_contact_patterns_and_current_tree(self):
+        example = "editor" + "@" + "example.org"
+        email = "editor" + "@" + "fixture.invalid"
+        landline = "02" + "-123" + "-4567"
+        mobile = "010" + ".1234" + ".5678"
+        international = "+82" + " 2" + " 1234" + " 5678"
+        gate.check_contacts([example, f"https://example.org/{mobile}", "12345678901234567890", "2026-12-07",
+                             "100" + landline, mobile + "123"])
+        for contact in (email, landline, mobile, international):
+            with self.subTest(contact=contact), self.assertRaisesRegex(ValueError, "G13"):
+                gate.check_contacts([contact])
+        paths = gate.git_paths(ingest.ROOT, "ls-files") | gate.untracked(ingest.ROOT)
+        lines = (line for file in paths if gate.content_path(file) and (ingest.ROOT / file).is_file()
+                 for line in (ingest.ROOT / file).read_text().splitlines())
+        gate.check_contacts(lines)
+
 
 class PublicationCliTests(unittest.TestCase):
     @classmethod
@@ -367,6 +511,27 @@ class PublicationCliTests(unittest.TestCase):
     def test_cli_build_check_rejects_drift(self):
         self.append_line("catalog/videos.md", "보기 변경")
         self.assert_gate_failure(self.command("build_video_catalog", "--check"), "G7")
+
+    def test_cli_g9_rejects_commit_message_without_file_changes(self):
+        self.assertEqual(self.publication().returncode, 0)
+        clean = gate.git(self.root, "rev-parse", "HEAD").decode().strip()
+        self.addCleanup(gate.git, self.root, "update-ref", "HEAD", clean)
+        temp_commit(self.root, "Test metadata\n\n" + "gh" + "p_" + "Q" * 36)
+        self.assert_gate_failure(self.publication(), "G9")
+
+    def test_cli_release_and_contact_scope(self):
+        clean = gate.git(self.root, "rev-parse", "HEAD").decode().strip()
+        self.addCleanup(gate.git, self.root, "update-ref", "HEAD", clean)
+        temp_commit(self.root, "Publication release snapshot", parent=ingest.RELEASE)
+        options = ("--base", ingest.BASE, "--release", ingest.RELEASE, "--inbox-b2", str(INBOX_B2))
+        result = self.command("check_publication", *options)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        email = "contact" + "@" + "fixture.invalid"
+        self.append_line("tools/build_video_catalog.py", f"# {email}")
+        excluded = self.command("check_publication", *options)
+        self.assertEqual(excluded.returncode, 0, excluded.stderr)
+        self.append_line("README.md", email)
+        self.assert_gate_failure(self.command("check_publication", *options), "G13")
 
 
 if __name__ == "__main__":

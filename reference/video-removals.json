@@ -1,0 +1,110 @@
+[
+  {
+    "baseline": "209c996",
+    "file": "README.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=rNg_qtaMFyQ",
+    "reason": "보류된 세종대 예시를 공개 강의 영상으로 교체했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "README.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=rNg_qtaMFyQ",
+    "reason": "보류된 세종대 예시를 공개 강의 영상으로 교체했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos.md",
+    "target_or_anchor": "hanyang-v003",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos.md",
+    "target_or_anchor": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvlvky5GoI6hWHFJYgNotPfN",
+    "reason": "세종대 창의융합노마드 재생목록의 중복 부분집합을 정리했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos.md",
+    "target_or_anchor": "https://www.youtube.com/playlist?list=PLSN_PltQeOyhVHpyZusAtOietiPT0wYF7",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=4R5HIdbwZYA",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=MAQyv98u9SQ",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=ScX2GklClQA",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=YYVU5u1wmvc",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=yib-s2rHHyQ",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos/hanyang.md",
+    "target_or_anchor": "hanyang-v003",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos/hanyang.md",
+    "target_or_anchor": "https://www.youtube.com/playlist?list=PLSN_PltQeOyhVHpyZusAtOietiPT0wYF7",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos/hanyang.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=4R5HIdbwZYA",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos/hanyang.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=MAQyv98u9SQ",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos/hanyang.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=ScX2GklClQA",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos/hanyang.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=YYVU5u1wmvc",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos/hanyang.md",
+    "target_or_anchor": "https://www.youtube.com/watch?v=yib-s2rHHyQ",
+    "reason": "사용자 결정으로 HANYANG-V003을 제외했습니다."
+  },
+  {
+    "baseline": "2392b5d",
+    "file": "catalog/videos/sejong.md",
+    "target_or_anchor": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvlvky5GoI6hWHFJYgNotPfN",
+    "reason": "세종대 창의융합노마드 재생목록의 중복 부분집합을 정리했습니다."
+  }
+]

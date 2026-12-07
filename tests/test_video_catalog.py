@@ -17,6 +17,7 @@ import ingest_video_research as ingest
 
 ROOT = ingest.ROOT
 INBOX = ingest.inbox_from_env().resolve()
+INBOX_B2 = ingest.inbox_b2_from_env().resolve()
 
 
 def episode(ref, url=None):
@@ -232,14 +233,26 @@ class VideoCatalogTests(unittest.TestCase):
             self.assertEqual(outcomes[ref]["reason"], reason)
         self.assertEqual(outcomes["b-065"]["recording_term"], "unknown")
         self.assertNotIn("EE847", outcomes["b-065"]["course"])
-        self.assertIn("여름 계절학기", by_source["b-007"]["notes"])
+        self.assertNotIn("b-007", by_source)
+        self.assertNotIn("HANYANG-V003", {row["id"] for row in videos})
+        self.assertEqual(outcomes["b-007"]["destination_id"], "HANYANG-V003")
+        batch2 = json.loads((ROOT / ingest.EXPORT_B2).read_bytes())
+        self.assertIn({"ref": "b-007", "retired_id": "HANYANG-V003",
+                       "outcome": "excluded_owner_decision"}, batch2["overrides"])
         self.assertIn("21-1", by_source["b-167"]["notes"])
         self.assertIn("2021-2", by_source["b-167"]["notes"])
         self.assertIn("채널 이름이 바뀌었습니다", by_source["a-118"]["notes"])
         self.assertEqual(by_source["a-118"]["school"], "KOREA")
-        self.assertEqual({link["label"] for link in by_id["SEJONG-SJ016"]["links"]
+        released_sejong = json.loads(ingest.git_show(ROOT, ingest.RELEASE, "data/sejong.json"))
+        historical_sj016 = next(row["lecture_video"] for row in released_sejong if row["id"] == "SEJONG-SJ016")
+        self.assertEqual({link["label"] for link in historical_sj016["links"]
                           if link["evidence_level"] == "chain_ok"},
                          {"창의SW융합노마드 (2021)", "난생처음 인공지능 (2021)"})
+        self.assertEqual({link["label"] for link in by_id["SEJONG-SJ016"]["links"]
+                          if link["evidence_level"] == "chain_ok"},
+                         {"창의융합노마드 (2021-2) — 과목소개 + 모듈A 난생처음 인공지능 입문"})
+        self.assertEqual(by_id["SEJONG-SJ016"]["recording_term"], "2021-2")
+        self.assertEqual(by_source["a-118"]["department"], "산업경영공학과 (일반대학원)")
         for row in materials:
             if row["provider"] in {"학생 공개 보관본", "학생 구현", "SNU Intelligent Motion Lab"}:
                 self.assertIsNone(row["lecture_video"]["instructor"])
@@ -257,6 +270,94 @@ class VideoCatalogTests(unittest.TestCase):
         self.assertEqual(outcomes["b-174"]["reason"], "excluded_mooc")
         for number in (8, 9, 10, 11):
             self.assertEqual(by_id[f"POSTECH-P{number:03d}"]["reason"], "held_host_unverified")
+
+    def test_batch2_independent_replays_and_manifest(self):
+        with TemporaryDirectory() as temp:
+            directory = Path(temp)
+            left, right = directory / "left", directory / "right"
+            outputs = ingest.ingest(INBOX, output=left, inbox_b2=INBOX_B2)
+            ingest.ingest(INBOX, output=right, inbox_b2=INBOX_B2)
+            for relative in outputs:
+                self.assertEqual((left / relative).read_bytes(), (right / relative).read_bytes())
+            self.assertEqual((left / ingest.EXPORT).read_bytes(),
+                             ingest.git_show(ROOT, ingest.RELEASE, ingest.EXPORT))
+            with self.assertRaisesRegex(ValueError, "OCW_INBOX_B2"):
+                ingest.ingest(INBOX, inbox_b2=directory / "missing")
+            for path in INBOX_B2.iterdir():
+                if path.name in ingest.INPUTS_B2 or path.name == "inputs.sha256":
+                    (directory / path.name).write_bytes(path.read_bytes())
+            sample = directory / "sample.json"
+            sample.write_bytes(sample.read_bytes() + b" ")
+            with self.assertRaisesRegex(ValueError, "checksum mismatch: sample.json"):
+                ingest.ingest(INBOX, inbox_b2=directory)
+
+    def test_batch2_acceptance_and_fixed_episode_scope(self):
+        outputs = ingest.ingest(INBOX, inbox_b2=INBOX_B2)
+        rows = {row["ref"]: row for row in json.loads(outputs[ingest.EXPORT_B2])["records"]}
+        _, candidates, evidence, _ = ingest.load_batch2(INBOX_B2)
+        first_kocw = min(ref for ref, row in evidence.resolutions.items() if row["class"] == "kocw_only")
+        for ref, reason in {
+            first_kocw: "excluded_kocw_only",
+            "b2b-010": "held_playback_unconfirmed",
+            "b2b-169": "held_host_unverified",
+            "b2b-304": "held_school_sample_gate",
+            "b2b-315": "excluded_crosscheck_reject",
+            "b2c-003": "held_crosscheck_unknown",
+            "b2c-013": "held_identity_ambiguous",
+            "b2c-027": "excluded_not_regular_course",
+        }.items():
+            with self.subTest(ref=ref):
+                self.assertEqual(rows[ref]["reason"], reason)
+        published = {row["source_ref"]: row for path, payload in outputs.items()
+                     if path.startswith("data/videos/") for row in json.loads(payload)}
+        for ref in published.keys() & candidates.keys():
+            for link in published[ref]["episodes"]:
+                if link["host"] == "youtube":
+                    self.assertEqual(evidence.scoped_playback[ref, link["url"]]["result"], "played")
+        self.assertNotIn("TTVuUIhdn_g", str(published["b2b-305"]["episodes"]))
+        self.assertIsNone(published["b2b-334"]["playlist_url"])
+        self.assertEqual(published["b2a-005"]["course_url"], ingest.SOCIAL_PSYCHOLOGY_PAGE)
+        self.assertEqual(published["b2a-032"]["term"], "2013-2")
+        self.assertEqual(published["b2b-198"]["term"], "2010-winter")
+        self.assertEqual(published["b2c-023"]["term"], "2017-summer")
+        for ref in ("b2b-262", "b2b-291", "b2c-025", "b2c-043"):
+            self.assertEqual(published[ref]["host"], "university_host")
+            self.assertTrue(all(link["evidence_level"] == "media_reachable" for link in published[ref]["episodes"]))
+
+    def test_playback_observations_are_scoped_and_conflicts_fail(self):
+        video = "P" * 11
+        watch = "https://www.youtube.com/watch?v=" + video
+        short = "https://youtu.be/" + video
+        played = {"id": "test-one", "url": watch, "result": "played"}
+        unconfirmed = {"id": "test-two", "url": short, "result": "unconfirmed"}
+        index = ingest.playback_index([played, unconfirmed])
+        self.assertEqual(index["test-one", watch]["result"], "played")
+        self.assertEqual(index["test-two", watch]["result"], "unconfirmed")
+        with self.assertRaisesRegex(ValueError, "Conflicting frozen observations"):
+            ingest.playback_index([played, unconfirmed | {"id": "test-one"}])
+
+    def test_batch2_registry_assigns_after_released_high_water_mark(self):
+        registry = ingest.release_registry(ROOT)
+        ids = ingest.allocate_batch2_ids({"0-before-batch-1": "HANYANG", "z-last": "HANYANG"}, registry)
+        self.assertEqual(ids, {"0-before-batch-1": "HANYANG-V014", "z-last": "HANYANG-V015"})
+        source = next(ref for ref, identifier in registry["source_ref_to_id"].items()
+                      if identifier == "HANYANG-V013")
+        self.assertEqual(ingest.allocate_batch2_ids({source: "HANYANG"}, registry)[source], "HANYANG-V013")
+        with self.assertRaisesRegex(ValueError, "retired"):
+            ingest.allocate_batch2_ids({"b-007": "HANYANG"}, registry)
+
+    def test_generated_notes_are_shortened_without_mutating_data(self):
+        original = "강" * (build.VIEW_NOTE_LENGTH + 20)
+        common = material("SNU-C001", [episode("SNU-C001")])
+        primary = common | {"notes": original, "episodes": common["lecture_video"]["links"]}
+        secondary = deepcopy(common)
+        secondary["lecture_video"]["note"] = original
+        expected = original[:build.VIEW_NOTE_LENGTH - 1] + "…"
+        for entry in (build.primary_entry(primary), build.secondary_entry(secondary)):
+            self.assertIn(expected, entry)
+            self.assertNotIn(original, entry)
+        self.assertEqual(primary["notes"], original)
+        self.assertEqual(secondary["lecture_video"]["note"], original)
 
 
 if __name__ == "__main__":

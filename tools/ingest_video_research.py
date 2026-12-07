@@ -2,12 +2,13 @@
 """Replay the frozen video research against the original materials catalog."""
 
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 import hashlib
 import json
 import os
 from pathlib import Path
+import random
 import re
 import subprocess
 import sys
@@ -15,6 +16,7 @@ from urllib.parse import parse_qsl, quote, unquote, urlencode, urljoin, urlsplit
 
 
 BASE = "209c996"
+RELEASE = "2392b5d"
 ROOT = Path(__file__).resolve().parents[1]
 SCHOOLS = {
     "SNU": "서울대", "KAIST": "KAIST", "POSTECH": "POSTECH", "YONSEI": "연세대",
@@ -24,7 +26,14 @@ SCHOOLS = {
 DATE = "2026-12-07"
 EXPORT = f"reference/video-research-{DATE}.json"
 SUMMARY = f"reference/video-research-{DATE}.md"
+EXPORT_B2 = "reference/video-research-batch-2.json"
+SUMMARY_B2 = "reference/video-research-batch-2.md"
+REGISTRY = "reference/video-id-registry.json"
+REMOVALS = "reference/video-removals.json"
+RELEASE_CHANGES = "reference/video-release-changes.json"
+NOTICE_URL = "https://www.kocw.net/home/notice/noticeView.do?nt=1&noticeId=15032"
 MANIFEST = "67741d2aa03791adbdd248a00d42e5674b5cd1699bc39aabb4333e48b0e539d3"
+MANIFEST_B2 = "d82c40814c027ddb7b722a9e54824dd3d24c4e78ae9fa15ea98dc5c72cda8248"
 INPUTS = {
     *(f"L0-plan-v{revision}.md" for revision in range(2, 10)),
     *(f"videos-{group}.json" for group in "abc"),
@@ -32,10 +41,21 @@ INPUTS = {
     "host-check.json", "kocw-notice.txt", "kocw-resolve.json", "playback-merged.json",
     "redraw.json", "ref-survey.md",
 }
+INPUTS_B2 = {
+    *(f"B2-L0-plan-v{revision}.md" for revision in range(1, 8)),
+    *(f"videos-{group}.{extension}" for group in "abc" for extension in ("json", "md")),
+    "BRIEF-common.md", "BRIEF-r2r.md", "BRIEF-r2x.md", "canon-rules-b2.md",
+    "chains.json", "crosscheck-1.json", "crosscheck-2.json", "host-check.json",
+    "kocw-resolve-1.json", "kocw-resolve-2.json", "linkcheck-calibration.json",
+    "playback.json", "sample.json",
+}
+RETIREMENT = {"id": "HANYANG-V003", "source_ref": "b-007",
+              "reason": "excluded_owner_decision", "date": DATE}
 REASONS = {
     "admitted", "attached_existing", "excluded_mooc", "excluded_kocw_only",
     "excluded_not_regular_course", "excluded_wrong_school", "excluded_crosscheck_reject",
-    "excluded_login_or_hidden", "held_playback_unconfirmed", "held_host_unverified",
+    "excluded_login_or_hidden", "excluded_owner_decision",
+    "held_playback_unconfirmed", "held_host_unverified",
     "held_identity_ambiguous", "held_crosscheck_unknown", "held_school_sample_gate",
     "held_signed_url",
 }
@@ -109,6 +129,63 @@ REUSE = {"SNU-C042", "SEJONG-SJ003", "SEJONG-SJ006", "SEJONG-SJ007",
          "SEJONG-SJ009", "SEJONG-SJ011"}
 PUBLIC_HOSTS = {"youtube", "university_host"}
 
+# Batch-2 cross-checks use the normalized term field, plus these ref-scoped corrections.
+SOCIAL_PSYCHOLOGY_PAGE = "https://k-class.korea.ac.kr/local/ubonline/open_view.php?id=197"
+B2_CARD_FIXES = {
+    "b2a-002": {"episode_count": 8},
+    "b2a-005": {"platform": "Korea University k-class 열린강좌 (embedded YouTube)",
+                "course_url": SOCIAL_PSYCHOLOGY_PAGE,
+                "playlist_url": "https://www.youtube.com/playlist?list=PLL3t9Nt4HrfueYZ_EaZR1Y6ANTZCI5fXa"},
+    "b2a-030": {"episode_count": 21},
+    "b2a-032": {"term": "2013-2"},
+    "b2a-036": {"term": "2024-2"},
+    "b2b-010": {
+        "playlist_url": "https://www.youtube.com/playlist?list=PLSN_PltQeOygElOprpbhzOu1W_bHO9M7X",
+        "sample_episode_urls": ["https://www.youtube.com/watch?v=" + video
+                                for video in ("vwyBc4JqpoY", "vZM9hNxNxGs", "cT9xwXzHvrE")],
+        "episode_count": 13, "term": "2016-1",
+        "term_evidence": "2016-1 행정학이론1 재생목록과 20160309~20160608 회차 제목",
+    },
+    "b2b-181": {"instructor": "윤태현"},
+    "b2b-182": {"instructor": "신상진"},
+    "b2b-186": {"instructor": "김종"},
+    "b2b-198": {"instructor": "김경자", "term_evidence": "2010년 동계 계절학기 · 2011년 1월 녹화"},
+    "b2b-305": {"episode_count": 26, "instructor": "Jeehoon Kang (강지훈)"},
+    "b2b-314": {"episode_count": 18},
+    "b2b-325": {"episode_count": 15, "term": "2020-1",
+                "term_evidence": "강의자 과목 페이지의 2020년 봄 학기"},
+    "b2b-334": {"episode_count": 22},
+    "b2b-335": {"course": "EE847 생성형 인공지능 및 엔지니어링 응용 "
+                          "(Generative AI and Engineering Applications; "
+                          "Chat GPT-X and Generative Models for EM Systems Design)",
+                "term": "2023-2", "term_evidence": "2023년 가을 강의계획서"},
+}
+B2_EPISODE_FIXES = {"b2b-305": {"TTVuUIhdn_g": "P_N2XRygDAk"}}
+B2_REPLACED_EPISODE_SCOPES = {"b2b-010"}
+B2_SUPPRESS_PLAYLIST = {"b2b-334"}
+B2_OTHER_MOOC_COMPARISONS = {"b2b-336"}
+B2_NOTES = {
+    "b2a-002": "고려대 열린강좌에서 중복을 제외한 8개 녹화를 확인했습니다. "
+               "회차 표시는 실제 영상 제목을 따릅니다.",
+    "b2a-030": "중복을 제외한 21개 녹화입니다. 공개 목록은 3주차부터 시작합니다.",
+    "b2a-032": "KOCW에 표시된 학기는 게시 시점입니다. 녹화 학기는 회차 제목을 따릅니다.",
+    "b2b-305": "2020년 가을 당시 과목 코드는 CS492C입니다. 다른 과목의 설정 안내 영상은 제외했습니다.",
+    "b2b-314": "공개 회차는 18개입니다. 재생목록에서 숨겨진 4개는 제외했습니다.",
+    "b2b-325": "재생목록에서 반복된 회차를 제외하면 서로 다른 영상은 15개입니다.",
+    "b2b-334": "강의 22회 중 확인한 회차를 연결합니다. 학생 프로젝트 발표는 제외했습니다.",
+    "b2b-335": "2023년 가을 강의계획서에서 정규 학점 과목임을 확인했습니다.",
+}
+B2_RESIDUAL_VIDEO_FIELDS = {
+    "KOREA-V037": {"department": "산업경영공학과 (일반대학원)"},
+}
+B2_RESIDUAL_PLAYLISTS = {
+    "SEJONG-SJ016": {
+        "remove": "PL1xKqHsVFgvlvky5GoI6hWHFJYgNotPfN",
+        "keep": "PL1xKqHsVFgvn9926Agmoi8qE86gZxBzEL",
+        "label": "창의융합노마드 (2021-2) — 과목소개 + 모듈A 난생처음 인공지능 입문",
+    },
+}
+
 
 def git_show(root, revision, path):
     return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=root)
@@ -122,22 +199,27 @@ def inbox_from_env():
     return Path(os.environ.get("OCW_INBOX", ROOT.parent / "ocw-inbox-2026-12-07"))
 
 
-def verified_manifest(inbox):
+def inbox_b2_from_env():
+    return Path(os.environ.get("OCW_INBOX_B2", ROOT.parent / "ocw-inbox-batch2"))
+
+
+def verified_manifest(inbox, expected=MANIFEST, members=INPUTS):
+    variable = "OCW_INBOX" if expected == MANIFEST else "OCW_INBOX_B2"
     try:
         manifest = (inbox / "inputs.sha256").read_bytes()
     except FileNotFoundError:
-        raise ValueError("동결 인박스의 inputs.sha256을 찾을 수 없습니다. OCW_INBOX를 확인하세요.") from None
+        raise ValueError(f"Frozen inputs.sha256 is missing. Check {variable}.") from None
     digest = hashlib.sha256(manifest).hexdigest()
-    if digest != MANIFEST:
-        raise ValueError("Frozen inputs.sha256 digest mismatch")
+    if digest != expected:
+        raise ValueError(f"Frozen inputs.sha256 digest mismatch for {variable}")
     entries = {}
     for line in manifest.decode().splitlines():
         checksum, filename = line.split(maxsplit=1)
         filename = filename.removeprefix("*")
-        if filename not in INPUTS or filename in entries:
+        if filename not in members or filename in entries:
             raise ValueError("Unexpected manifest member")
         entries[filename] = checksum
-    if entries.keys() != INPUTS:
+    if entries.keys() != members:
         raise ValueError("Missing manifest member")
     for filename, checksum in entries.items():
         source = inbox / filename
@@ -179,7 +261,7 @@ def canonical_urls(url):
     path = unquote(parts.path)
     kept = VIEW_PARAMS.get((host, path), "").split()
     query = urlencode(([(key, params[key]) for key in kept if key in params]))
-    safe = "/:()'" if host == "ocw.sogang.ac.kr" and parts.port == 1935 else "/"
+    safe = "/:()',&" if host == "ocw.sogang.ac.kr" and parts.port == 1935 else "/"
     return [urlunsplit((parts.scheme, parts.netloc, quote(path, safe=safe), query, ""))]
 
 
@@ -314,8 +396,8 @@ def check_accepted(check):
                     for field in ("school_ok", "regular_course_ok", "access_ok")))
 
 
-def sample_failures(draw, checks, schools):
-    if draw["seed"] != 20261207:
+def sample_failures(draw, checks, schools, seed=20261207):
+    if draw["seed"] != seed:
         raise ValueError("Unexpected sample seed")
     failed = set()
     seen = set()
@@ -422,7 +504,7 @@ def normalize_finders(bundle):
             if item["school"] not in SCHOOLS or item["cand_id"] in candidates:
                 raise ValueError("Unexpected candidate identity")
             candidates[item["cand_id"]] = item
-        for record in document["existing_dispositions"]:
+        for record in document.get("existing_dispositions", []):
             if record["id"] in dispositions:
                 raise ValueError("Duplicate materials ID in finder data")
             dispositions[record["id"]] = record
@@ -458,6 +540,18 @@ def group_index(rows, key):
     return groups
 
 
+def unique_observations(rows, key, verdict=None):
+    index = {}
+    for row in rows:
+        identity = key(row)
+        if identity in index and (row if verdict is None else verdict(row)) != (
+            index[identity] if verdict is None else verdict(index[identity])
+        ):
+            raise ValueError("Conflicting frozen observations within one batch")
+        index.setdefault(identity, row)
+    return index
+
+
 @dataclass
 class Evidence:
     checks: dict
@@ -466,6 +560,8 @@ class Evidence:
     hosts: dict
     chains: dict
     watch: dict
+    batch: int = 1
+    scoped_playback: dict | None = None
 
     def live(self, url):
         chain = self.chains.get(url)
@@ -478,7 +574,25 @@ class Evidence:
             )
         )
 
+    def proof(self, ref, url):
+        if self.scoped_playback is not None:
+            return self.scoped_playback.get((ref, url), {})
+        proof = self.playback.get(url, {})
+        return proof if proof.get("id") == ref else {}
+
+    def played_for(self, ref, url):
+        proof = self.proof(ref, url)
+        return bool(proof and proof.get("result", "played") == "played" and self.live(url))
+
     def youtube_listing(self, ref, url):
+        if self.batch == 2:
+            resolution = self.resolutions.get(ref, {})
+            check = self.checks.get(ref, {})
+            return (course_listing_url(url) and self.live(url) and (
+                (resolution.get("kclass_page_loaded_without_login") is True
+                 and url in canonical_set(resolution["urls"]))
+                or (check_accepted(check) and url in canonical_set(check["evidence_urls"]))
+            ))
         return (course_listing_url(url)
                 and url in canonical_set(self.resolutions.get(ref, {}).get("urls", []))
                 and self.live(url)
@@ -495,29 +609,121 @@ class Evidence:
                     or (result["encrypted"] and result["key_status"] != 200)):
                 continue
             urls = [canonical_urls(result[field]) for field in ("viewing_url", "episode_url", "final_url")]
-            if all(len(options) == 1 and self.live(options[0]) for options in urls):
-                viewing, player, _ = (options[0] for options in urls)
+            if not all(len(options) == 1 for options in urls):
+                continue
+            viewing, player, media = (options[0] for options in urls)
+            # The batch-2 media probe follows the player flow, including Referer where needed.
+            media_chain = self.chains.get(media)
+            media_ok = (complete_chain(media, media_chain) and chain_is_surviving(media_chain)
+                        if self.batch == 2 else self.live(media))
+            if self.live(viewing) and self.live(player) and media_ok:
                 yield viewing, player
+
+
+def playback_index(rows):
+    def key(row):
+        urls = canonical_urls(row["url"])
+        if len(urls) != 1 or (youtube_identity(urls[0]) or ("",))[0] != "video":
+            raise ValueError("Playback record does not identify one canonical watch URL")
+        return row["id"], urls[0]
+
+    return unique_observations(
+        rows, key, lambda row: row["result"],
+    )
+
+
+def evidence_indexes(bundle, batch):
+    chains = bundle["chains.json"]
+    hosts = bundle["host-check.json"]
+    if any(row.get("batch", 1) != batch for row in chains + hosts):
+        raise ValueError("Unexpected batch on redirect or host evidence")
+    chains = unique_observations(
+        chains, lambda row: row["canonical_url"],
+        lambda row: (row["terminal_status"], row["redirect_chain"], row["any_kocw_hop"]),
+    )
+    hosts = unique_observations(
+        hosts, lambda row: (row["ref"], tuple(canonical_urls(row["episode_url"])) or row["episode_url"]),
+        lambda row: tuple(row.get(key) for key in (
+            "result", "viewing_url", "final_url", "viewing_status", "viewing_login_wall",
+            "signed_url", "media_ok", "encrypted", "key_status", "out_of_scope",
+        )),
+    )
+    return chains, group_index(hosts.values(), "ref")
 
 
 def load_inputs(inbox, root, base):
     digest = verified_manifest(inbox)
     bundle = {name: json.loads((inbox / name).read_bytes()) for name in INPUTS if name.endswith(".json")}
     candidates, dispositions = normalize_finders(bundle)
-    checks = {row["ref"]: row for name in ("crosscheck.json", "crosscheck-topup.json")
-              for row in bundle[name]["records"]}
+    checks = unique_observations(
+        (row for name in ("crosscheck.json", "crosscheck-topup.json") for row in bundle[name]["records"]),
+        lambda row: row["ref"],
+    )
     watch = watch_index(*(git_show(root, base, f"catalog/{filename}.md").decode()
                           for filename in ("watch", "watch-evidence")))
-    evidence = Evidence(
-        checks, {row["cand_id"]: row for row in bundle["kocw-resolve.json"]},
-        {row["url"]: row for row in bundle["playback-merged.json"] if row["result"] == "played"},
-        group_index(bundle["host-check.json"], "ref"),
-        {row["canonical_url"]: row for row in bundle["chains.json"]},
-        watch,
-    )
+    playback = playback_index(bundle["playback-merged.json"])
+    chains, hosts = evidence_indexes(bundle, 1)
+    evidence = Evidence(checks, unique_observations(bundle["kocw-resolve.json"], lambda row: row["cand_id"]),
+                        {url: row for (_, url), row in playback.items() if row["result"] == "played"},
+                        hosts, chains, watch, scoped_playback=playback)
     failures = sample_failures(bundle["redraw.json"], checks,
                                {ref: row["school"] for ref, row in candidates.items()})
     return digest, candidates, dispositions, evidence, failures
+
+
+def verify_batch2_sample(sample, candidates, checks, resolutions):
+    schools = {ref: item["school"] for ref, item in candidates.items()}
+    frame = defaultdict(list)
+    for ref, raw in sorted(candidates.items()):
+        resolution = resolutions.get(ref, {})
+        if resolution.get("class", "youtube") in PUBLIC_HOSTS and not mooc(raw, resolution, {}):
+            frame[schools[ref]].append(ref)
+    frames = {normalize_school(school): refs for school, refs in sample["frames"].items()}
+    draws = {normalize_school(school): refs for school, refs in sample["draws"].items()}
+    if frame != frames or frames.keys() != draws.keys():
+        raise ValueError("Batch 2 sample frame does not match the candidate inventory")
+    for school, refs in frames.items():
+        size = max((len(refs) + 3) // 4, min(5, len(refs)))
+        if set(draws[school]) != set(random.Random(20261208).sample(refs, size)):
+            raise ValueError("Batch 2 sample draw does not match the frozen seed")
+    required = {ref for refs in draws.values() for ref in refs}
+    required.update(ref for ref, raw in candidates.items() if raw["match"]["state"] == "unresolved")
+    if required - checks.keys():
+        raise ValueError("Batch 2 sample or unresolved candidate is missing a cross-check")
+    return sample_failures(sample, checks, schools, seed=20261208)
+
+
+def load_batch2(inbox):
+    digest = verified_manifest(inbox, MANIFEST_B2, INPUTS_B2)
+    bundle = {name: json.loads((inbox / name).read_bytes())
+              for name in INPUTS_B2 if name.endswith(".json")}
+    candidates, dispositions = normalize_finders(bundle)
+    if dispositions:
+        raise ValueError("Batch 2 unexpectedly includes baseline dispositions")
+    checks = unique_observations(
+        (row for part in (1, 2) for row in bundle[f"crosscheck-{part}.json"]["records"]),
+        lambda row: row["ref"],
+    )
+    resolutions = unique_observations(
+        (row for part in (1, 2) for row in bundle[f"kocw-resolve-{part}.json"]),
+        lambda row: row["cand_id"],
+    )
+    if (resolutions.keys() - candidates.keys() or any(row["batch"] != 2 for row in resolutions.values())
+            or checks.keys() - (candidates.keys() | B2_RESIDUAL_VIDEO_FIELDS.keys()
+                                | B2_RESIDUAL_PLAYLISTS.keys())):
+        raise ValueError("Batch 2 evidence references the wrong inventory")
+    if {ref for ref, row in checks.items() if row["verdict"] == "accept_with_fix"} != (
+        B2_CARD_FIXES.keys() | B2_RESIDUAL_VIDEO_FIELDS.keys() | B2_RESIDUAL_PLAYLISTS.keys()
+    ):
+        raise ValueError("Batch 2 cross-check fixes do not match the ref-scoped corrections")
+    playback = playback_index(bundle["playback.json"])
+    chains, hosts = evidence_indexes(bundle, 2)
+    if ({ref for ref, _ in playback} - (candidates.keys() | B2_RESIDUAL_PLAYLISTS.keys()
+                                       | B2_RESIDUAL_VIDEO_FIELDS.keys())
+            or hosts.keys() - candidates.keys()):
+        raise ValueError("Batch 2 media evidence references the wrong inventory")
+    failures = verify_batch2_sample(bundle["sample.json"], candidates, checks, resolutions)
+    return digest, candidates, Evidence(checks, resolutions, {}, hosts, chains, {}, 2, playback), failures
 
 
 def record_link(url, label, term, level, ref, relation="own_course", date=DATE, format_note=None):
@@ -574,25 +780,55 @@ def choose_candidate_links(ref, urls, evidence, term, host):
     links = []
     if host == "youtube":
         for url in urls:
-            proof = evidence.playback.get(url)
-            if proof and proof["id"] == ref and episode_allowed(ref, url) and evidence.played(url):
+            proof = evidence.proof(ref, url)
+            if proof and episode_allowed(ref, url) and evidence.played_for(ref, url):
                 links.append(record_link(url, proof["last"]["title"], term, "playback_verified", ref))
     elif host == "university_host":
         for index, (_, player) in enumerate(dict.fromkeys(evidence.media(evidence.hosts[ref])), 1):
             links.append(record_link(player, f"확인 회차 {index}", term, "media_reachable", ref,
-                                     date="2026-12-06"))
+                                     date=DATE if evidence.batch == 2 else "2026-12-06"))
     return links
 
 
+def batch2_card(ref, raw):
+    raw = raw | B2_CARD_FIXES.get(ref, {})
+    if replacements := B2_EPISODE_FIXES.get(ref):
+        episodes = []
+        for url in raw["sample_episode_urls"]:
+            identity = youtube_identity(url)
+            if identity and identity[1] in replacements:
+                url = "https://www.youtube.com/watch?v=" + replacements[identity[1]]
+            episodes.append(url)
+        raw["sample_episode_urls"] = list(dict.fromkeys(episodes))
+    return raw
+
+
+def batch2_urls(ref, raw, resolution, check):
+    original = [raw["course_url"], raw["playlist_url"], *raw["sample_episode_urls"]]
+    if ref in B2_REPLACED_EPISODE_SCOPES:
+        # The resolver's old playlist and episodes do not establish the corrected offering.
+        return original
+    resolved_ids = resolution.get("youtube_ids", []) + resolution.get("youtube_ids_on_kocw", [])
+    urls = [*original, *resolution.get("urls", []), *check.get("evidence_urls", []),
+            *("https://www.youtube.com/watch?v=" + video for video in resolved_ids)]
+    removed = B2_EPISODE_FIXES.get(ref, {})
+    return [url for url in urls if not url or (youtube_identity(url) or (None, None))[1] not in removed]
+
+
 def candidate_record(ref, raw, evidence, failures, items):
+    if evidence.batch == 2:
+        raw = batch2_card(ref, raw)
     school, course = raw["school"], raw["course"]
     check = evidence.checks.get(ref, {})
     resolution = evidence.resolutions.get(ref, {})
     term = corrected_term(ref, raw["term"], check)
+    if evidence.batch == 2 and re.match(r"^\d{4}-(?:여름|겨울|하계|동계)", raw["term"] or ""):
+        term = normalize_term(re.sub(r"^(\d{4})-", r"\1 ", check.get("term") or raw["term"]))
     if ref == "a-063":
         course = "기술창업과 R&D CEO"
-    raw_urls = [raw["course_url"], raw["playlist_url"], *raw["sample_episode_urls"],
-                *resolution.get("urls", []), *check.get("evidence_urls", [])]
+    raw_urls = (batch2_urls(ref, raw, resolution, check) if evidence.batch == 2 else
+                [raw["course_url"], raw["playlist_url"], *raw["sample_episode_urls"],
+                 *resolution.get("urls", []), *check.get("evidence_urls", [])])
     urls = canonical_set(raw_urls)
     host = resolution.get("class")
     if not host:
@@ -602,8 +838,14 @@ def candidate_record(ref, raw, evidence, failures, items):
             host = "university_host"
         else:
             host = "unknown"
-    reason = eligibility_reason(host, mooc(raw, resolution, check), raw["access"], check,
-                                university_listing(raw, urls), school in failures)
+    listing = university_listing(raw, urls)
+    if evidence.batch == 2 and school == "HANYANG":
+        listing |= ("OCW-HYU" in resolution.get("evidence", "") or
+                    host == "university_host" and any(platform_for(url) == "university_server" for url in urls))
+    # This cross-check mentions a different, previously excluded MOOC in its identity comparison.
+    ownership_check = check | {"identity": ""} if ref in B2_OTHER_MOOC_COMPARISONS else check
+    reason = eligibility_reason(host, mooc(raw, resolution, ownership_check), raw["access"], check,
+                                listing, school in failures)
     if ref == "b-064":  # 대부분 학생 발표 회차인 세미나
         reason = "excluded_not_regular_course"
     elif ref == "b-065":  # 영상에서 개설 학기와 과목 코드를 확인할 수 없음
@@ -642,7 +884,8 @@ def candidate_record(ref, raw, evidence, failures, items):
 
     playlist = next((url for url in canonical_set([raw["playlist_url"], raw["course_url"]])
                      if youtube_identity(url) and youtube_identity(url)[0] == "playlist"
-                     and evidence.live(url) and ref not in SUPPRESS_PLAYLIST), None)
+                     and evidence.live(url) and ref not in SUPPRESS_PLAYLIST
+                     and ref not in B2_SUPPRESS_PLAYLIST), None)
     viewing = next((url for url, _ in evidence.media(evidence.hosts[ref])), None)
     course_url = viewing if host == "university_host" else playlist
     if host == "youtube":
@@ -663,12 +906,14 @@ def candidate_record(ref, raw, evidence, failures, items):
         "course": public_text(course, "course"), "instructor": instructor,
         "year": int(year) if year else None,
         "semester": int(semester) if semester in {"1", "2"} else semester, "term": term,
-        "recording_term_evidence": "독립 검토의 녹화 학기 근거" if check else "대학 과목 목록 또는 수업 영상 제목의 학기",
+        "recording_term_evidence": (B2_CARD_FIXES.get(ref, {}).get("term_evidence")
+                                    or ("독립 검토의 녹화 학기 근거" if check
+                                        else "대학 과목 목록 또는 수업 영상 제목의 학기")),
         "kind": "course_recording", "host": host, "access": "no_login",
         "course_url": course_url, "playlist_url": playlist, "episodes": links, "related_ids": related,
         "evidence": list(dict.fromkeys([course_url, *([playlist] if playlist else []),
                                        *(link["url"] for link in links)])),
-        "notes": notes.get(ref, ""), "reason": "attached_existing" if exact else "admitted",
+        "notes": B2_NOTES.get(ref, notes.get(ref, "")), "reason": "attached_existing" if exact else "admitted",
         "source_ref": ref, "offering_key": key,
     }
     campus = branch_campus(raw, check)
@@ -770,8 +1015,44 @@ def mark_reuse(materials, videos):
                 link["shared_reason"] = "다른 수업의 녹화를 참고 자료로 재사용"
 
 
-def ingest(inbox, root=ROOT, output=None, base=BASE):
-    digest, candidates, dispositions, evidence, failures = load_inputs(inbox, root, base)
+def release_registry(root):
+    known = {}
+    highest = dict.fromkeys(SCHOOLS, 0)
+    for school in SCHOOLS:
+        path = f"data/videos/{school.lower()}.json"
+        if not subprocess.check_output(["git", "ls-tree", RELEASE, "--", path], cwd=root):
+            continue
+        for row in json.loads(git_show(root, RELEASE, path)):
+            ref, identifier = row["source_ref"], row["id"]
+            if ref in known or identifier in known.values() or not re.fullmatch(school + r"-V\d{3}", identifier):
+                raise ValueError("Invalid video identity at the batch-1 release")
+            known[ref] = identifier
+            highest[school] = max(highest[school], int(identifier.rsplit("V", 1)[1]))
+    if known.get(RETIREMENT["source_ref"]) != RETIREMENT["id"]:
+        raise ValueError("Retired ID does not match the batch-1 release")
+    return {"source_ref_to_id": dict(sorted(known.items())), "highest_issued": highest,
+            "retired": [RETIREMENT.copy()]}
+
+
+def allocate_batch2_ids(rows, registry):
+    issued = registry["highest_issued"].copy()
+    known = registry["source_ref_to_id"]
+    retired = {row["id"] for row in registry["retired"]}
+    assigned = {}
+    for ref, school in sorted(rows.items()):
+        if ref in known:
+            identifier = known[ref]
+        else:
+            issued[school] += 1
+            identifier = f"{school}-V{issued[school]:03d}"
+        if identifier in retired or not identifier.startswith(school + "-V"):
+            raise ValueError("Video ID is retired or has the wrong school")
+        assigned[ref] = identifier
+    return assigned
+
+
+def replay_batch1(inputs, root, base, registry):
+    digest, candidates, dispositions, evidence, failures = inputs
     baseline = {slug.lower(): json.loads(git_show(root, base, f"data/{slug.lower()}.json"))
                 for slug in SCHOOLS}
     items = {item["id"]: item for records in baseline.values() for item in records}
@@ -816,18 +1097,176 @@ def ingest(inbox, root=ROOT, output=None, base=BASE):
             row.update(outcome="held", reason="held_identity_ambiguous", destination_id=None)
             continue
         else:
-            group = videos[record["school"]]
-            destination = f"{record['school']}-V{len(group) + 1:03d}"
-            group.append({"id": destination, **record})
+            destination = registry["source_ref_to_id"][ref]
+            videos[record["school"]].append({"id": destination, **record})
             row["destination_id"] = destination
         keys.add(key)
 
     mark_reuse(items, [record for group in videos.values() for record in group])
+    historical = {"manifest_sha256": digest, "records": [export[ref] for ref in sorted(export)]}
+    if json_text(historical).encode() != git_show(root, RELEASE, EXPORT):
+        raise ValueError("G6: Batch-1 research export no longer matches the released bytes")
+    return baseline, items, videos, historical
+
+
+def apply_residual_fixes(items, videos, checks):
+    changes = []
+    for row in (row for group in videos.values() for row in group):
+        ref = row["id"]
+        if ref in B2_RESIDUAL_VIDEO_FIELDS and check_accepted(checks[ref]):
+            for field, after in B2_RESIDUAL_VIDEO_FIELDS[ref].items():
+                changes.append({"id": ref, "field": field, "before": row[field], "after": after,
+                                "reason": "독립 검토에서 대학원 학과 표기를 확인했습니다."})
+                row[field] = after
+    for ref, fix in B2_RESIDUAL_PLAYLISTS.items():
+        if not check_accepted(checks[ref]):
+            continue
+        video = items[ref]["lecture_video"]
+        previous = video["links"]
+        urls = {key: "https://www.youtube.com/playlist?list=" + fix[key] for key in ("keep", "remove")}
+        links = [link | {"label": fix["label"]} if link["url"] == urls["keep"] else link
+                 for link in previous if link["url"] != urls["remove"]]
+        changes.append({"id": ref, "field": "lecture_video.links", "before": previous, "after": links,
+                        "reason": "과목 안내의 재생목록 이름을 적용하고 일부 회차가 겹치는 재생목록을 정리했습니다."})
+        video["links"] = links
+    return changes
+
+
+def attachment_disposition(before, record, ref):
+    links = [*before["links"], *record["episodes"]]
+    playlist = record["playlist_url"]
+    if playlist and all(link["url"] != playlist for link in links):
+        links.append(record_link(playlist, "재생목록", record["term"], "chain_ok", ref))
+    return before | {
+        "status": "public_video", "reason": "admitted", "recording_term": record["term"],
+        "instructor": record["instructor"], "offering_key": record["offering_key"], "links": links,
+        "note": record["notes"] or before["note"],
+    }
+
+
+def admit_batch2(items, videos, candidates, evidence, failures, registry):
+    export, pending = [], {}
+    current = [row for group in videos.values() for row in group]
+    keys = {tuple(row["offering_key"]) for row in current}
+    occupied = {link["url"] for row in current for link in row["episodes"]}
+    occupied.update(url for row in current for url in (row["course_url"], row["playlist_url"]) if url)
+    for item in items.values():
+        video = item["lecture_video"]
+        if video["status"] == "public_video":
+            keys.add(tuple(video["offering_key"]))
+        occupied.update(link["url"] for link in video["links"])
+
+    for ref, raw in sorted(candidates.items()):
+        record, row = candidate_record(ref, raw, evidence, failures, items)
+        export.append(row)
+        if record is None:
+            continue
+        key = tuple(record["offering_key"])
+        target = row["destination_id"]
+        urls = set(record["evidence"])
+        if key in keys or occupied & urls:
+            row.update(outcome="held", reason="held_identity_ambiguous", destination_id=None)
+            continue
+        if target:
+            video = items[target]["lecture_video"]
+            row["effective_disposition"] = attachment_disposition(video, record, ref)
+            items[target]["lecture_video"] = row["effective_disposition"]
+        else:
+            pending[ref] = (record, row)
+        keys.add(key)
+        occupied.update(urls)
+
+    ids = allocate_batch2_ids({ref: record["school"] for ref, (record, _) in pending.items()}, registry)
+    for ref, (record, row) in pending.items():
+        identifier = ids[ref]
+        row["destination_id"] = identifier
+        videos[record["school"]].append({"id": identifier, **record})
+    return export
+
+
+B2_REASON_LABELS = {
+    "admitted": "신규 공개 강의 영상 과목",
+    "attached_existing": "기존 자료 항목에 영상 연결",
+    "excluded_mooc": "공개 온라인 강좌용 영상",
+    "excluded_kocw_only": "KOCW 전용 영상",
+    "excluded_not_regular_course": "정규 과목 녹화 근거 부족",
+    "excluded_wrong_school": "대상 대학 소속 미확인",
+    "excluded_crosscheck_reject": "독립 검토에서 제외",
+    "excluded_login_or_hidden": "공개 접근 불가",
+    "held_playback_unconfirmed": "로그인 없이 재생 미확인",
+    "held_host_unverified": "게시 가능한 영상 호스트 미확인",
+    "held_identity_ambiguous": "녹화 학기·개설 건·강의자 근거 부족 또는 중복 가능성",
+    "held_crosscheck_unknown": "독립 검토 근거 부족",
+    "held_school_sample_gate": "학교별 표본에서 오류 기준 초과",
+    "held_signed_url": "만료되지 않는 시청 링크 미확인",
+}
+
+
+def batch2_summary(digest, rows):
+    outcomes = Counter(row["outcome"] for row in rows)
+    reasons = Counter(row["reason"] for row in rows)
+    totals = {"admitted_new": "신규 공개 강의 영상 과목", "attached_existing": "기존 자료 항목에 영상 연결",
+              "held": "보류", "excluded": "제외"}
+    return "\n".join([
+        "# 공개 강의 영상 조사 · 2차", "",
+        "[공개 강의 영상](../catalog/videos.md) · [자료 중심 목록](../catalog/materials-only.md) · "
+        "[후보별 조사 결과](video-research-batch-2.json) · [1차 조사](video-research-2026-12-07.md)", "",
+        "1차 조사에서 남은 후보 목록을 바탕으로 KOCW 대학강의, 고려대 열린강좌, 한양대·서강대 "
+        "OCW, 대학·연구실의 과목 페이지, YouTube 채널과 세종대 공개 수업 자료를 추가로 조사했습니다. "
+        "9개 대학의 정규 학점 과목에 같은 기준을 적용했고 학교별 수집 상한을 두지 않았습니다. "
+        "공개 온라인 강좌용 영상과 KOCW 전용 영상은 제외했습니다.", "",
+        "사용자 결정으로 한양대 2015년 하계 계절학기 HANYANG-V003만 목록에서 내렸습니다. "
+        "폐기한 ID는 다시 발급하지 않습니다. 나머지 계절학기 녹화에는 일반 수용 기준을 적용합니다.", "",
+        f"KOCW는 2026년 12월 30일 24시에 서비스를 종료합니다. [서비스 종료 공지]({NOTICE_URL})", "",
+        "## 후보 집계", "",
+        "| 결과 | 수 |", "| --- | ---: |",
+        *(f"| {label} | {outcomes[outcome]} |" for outcome, label in totals.items()),
+        f"| 합계 | {len(rows)} |", "",
+        "| 사유 | 수 |", "| --- | ---: |",
+        *(f"| {label} | {reasons[reason]} |" for reason, label in B2_REASON_LABELS.items() if reasons[reason]),
+        "", "## 표본 검토와 보류", "",
+        "학교별 후보를 시드 20261208로 표본 추출하고, 개설 건의 동일성이 미확인인 후보도 독립 검토했습니다. "
+        "KAIST 표본 8건 중 2건이 불수용으로 판정되어 오류율 25%가 기준 15%를 넘었습니다. "
+        "KAIST의 미검토 후보 24건은 보류했습니다. KOCW와 다른 호스트가 섞인 후보도 보류했습니다. "
+        "1차 보류 후보 24건은 이번에 재검토하지 않아 보류 상태를 유지합니다.", "",
+        "## 확인 범위", "",
+        "- YouTube는 로그인 없이 짧게 재생한 회차만 게시했습니다. 검사 중 YouTube의 요청 제한으로 "
+        "일부 회차는 재생을 확인하지 못했습니다. 영상 전체의 재생과 다른 지역에서의 재생은 확인 범위 밖입니다.",
+        "- 대학 서버에서 영상 응답을 확인한 표본은 재생을 실행하지 않았습니다. 한양대 hcms의 "
+        "b2b-262·b2b-291 회차는 CDN 요청의 Referer에 회차 페이지 주소를 보냈을 때만 영상 응답이 왔습니다. "
+        "목록에는 공개 회차 페이지를 연결했습니다.",
+        "- 이번 조사에서 찾지 못한 공개 강의 영상이 더 있을 수 있습니다.", "",
+        "## 동결 입력 매니페스트 SHA-256", "",
+        f"- 1차 `{MANIFEST}`",
+        f"- 2차 `{digest}`", "",
+    ])
+
+
+def replay_batches(root, base, first, second):
+    registry = release_registry(root)
+    baseline, items, videos, historical = replay_batch1(first, root, base, registry)
+    digest, candidates, evidence, failures = second
+    if first[1].keys() & candidates.keys():
+        raise ValueError("Candidate reference appears in both batches")
+    videos["HANYANG"] = [row for row in videos["HANYANG"] if row["id"] != RETIREMENT["id"]]
+    changes = apply_residual_fixes(items, videos, evidence.checks)
+    rows = admit_batch2(items, videos, candidates, evidence, failures, registry)
+    current = {"manifest_sha256": digest, "records": rows,
+               "overrides": [{"ref": RETIREMENT["source_ref"], "retired_id": RETIREMENT["id"],
+                              "outcome": RETIREMENT["reason"]}]}
     outputs = {f"data/{slug}.json": json_text(records) for slug, records in baseline.items()}
     outputs.update({f"data/videos/{school.lower()}.json": json_text(records)
                     for school, records in videos.items() if records})
-    outputs[EXPORT] = json_text({"manifest_sha256": digest,
-                                 "records": [export[ref] for ref in sorted(export)]})
+    outputs.update({EXPORT: json_text(historical), EXPORT_B2: json_text(current),
+                    SUMMARY_B2: batch2_summary(digest, rows), REGISTRY: json_text(registry),
+                    RELEASE_CHANGES: json_text(changes)})
+    return outputs
+
+
+def ingest(inbox, root=ROOT, output=None, base=BASE, inbox_b2=None):
+    first = load_inputs(inbox, root, base)
+    second = load_batch2(inbox_b2 if inbox_b2 is not None else inbox_b2_from_env())
+    outputs = replay_batches(root, base, first, second)
     if output is not None:
         for stale in (output / "data/videos").glob("*.json"):
             if stale.relative_to(output).as_posix() not in outputs and stale.stem.upper() in SCHOOLS:
@@ -842,10 +1281,11 @@ def ingest(inbox, root=ROOT, output=None, base=BASE):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("inbox", nargs="?", type=Path, default=inbox_from_env())
+    parser.add_argument("--inbox-b2", type=Path, default=inbox_b2_from_env())
     parser.add_argument("--output-dir", type=Path, default=ROOT)
     args = parser.parse_args()
     try:
-        ingest(args.inbox, output=args.output_dir)
+        ingest(args.inbox, output=args.output_dir, inbox_b2=args.inbox_b2)
     except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
         print(error, file=sys.stderr)
         return 1

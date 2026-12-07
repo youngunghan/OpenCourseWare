@@ -73,3 +73,5 @@ reference/original-coverage.json의 status 값은 stored_partial(허용 범위�
 새 영상 과목은 `data/videos/`에서 학교 접두사와 `-V` 세 자리 ID로 관리합니다. `course_url`은 시청 진입점, `playlist_url`은 재생목록, `episodes`는 확인한 회차입니다. `evidence`에는 시청 주소의 근거를 남깁니다.
 
 분야는 과목명에서 키워드를 먼저 찾고, 해당 키워드가 없으면 학과를 확인합니다. 각 단계에서 컴퓨터·인공지능, 수학·통계, 자연과학·생명, 경영·경제, 인문·사회·교육, 공학·기술 순으로 판정합니다. 어느 쪽에도 해당하지 않으면 기타로 표시합니다. 적용하는 키워드는 [생성기](../tools/build_video_catalog.py)에 있습니다.
+
+영상 ID는 [1차 발급 기록](video-id-registry.json)의 학교별 마지막 번호 다음부터 발급합니다. 폐기한 ID는 다시 사용하지 않습니다. [1차 결과](video-research-2026-12-07.json)는 당시 기록으로 유지하며, 이후 후보의 결과와 기존 항목의 변경은 [2차 결과](video-research-batch-2.json)와 [변경 원장](video-release-changes.json)에 기록합니다.

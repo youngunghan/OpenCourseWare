@@ -2728,5 +2728,3925 @@
       "2011-2",
       "장주욱"
     ]
+  },
+  {
+    "id": "SOGANG-V050",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "역사학입문 (HIS2006)",
+    "instructor": "계승범",
+    "year": 2025,
+    "semester": 1,
+    "term": "2025-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1772&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18911",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-001"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18935",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-001"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18951",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-001"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1772&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18911",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18935",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18951"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-001",
+    "offering_key": [
+      "SOGANG",
+      "his2006",
+      "2025-1",
+      "계승범"
+    ]
+  },
+  {
+    "id": "SOGANG-V051",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "문학으로 바라본 현대사회 (SSC2002)",
+    "instructor": "우찬제",
+    "year": 2025,
+    "semester": 1,
+    "term": "2025-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1736&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18533",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-002"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18559",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-002"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18583",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2025-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-002"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1736&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18533",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18559",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=18583"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-002",
+    "offering_key": [
+      "SOGANG",
+      "ssc2002",
+      "2025-1",
+      "우찬제"
+    ]
+  },
+  {
+    "id": "SOGANG-V052",
+    "school": "SOGANG",
+    "department": "국제인문학부 유럽문화학과(독일문화전공)",
+    "course": "유럽문화와 상호문화소통 (EUR2101)",
+    "instructor": "김형민",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1578&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15997",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-004"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=16013",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-004"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=16312",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-004"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1578&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15997",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=16013",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=16312"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-004",
+    "offering_key": [
+      "SOGANG",
+      "eur2101",
+      "2021-2",
+      "김형민"
+    ]
+  },
+  {
+    "id": "SOGANG-V053",
+    "school": "SOGANG",
+    "department": "국제인문학부 사학과",
+    "course": "근대시민혁명사 (HIS3069)",
+    "instructor": "백인호",
+    "year": 2021,
+    "semester": 2,
+    "term": "2021-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1573&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15979",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-005"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=16009",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-005"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=16384",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-005"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1573&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15979",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=16009",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=16384"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-005",
+    "offering_key": [
+      "SOGANG",
+      "his3069",
+      "2021-2",
+      "백인호"
+    ]
+  },
+  {
+    "id": "SOGANG-V054",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "현대세계와 윤리문제 (ETS2001)",
+    "instructor": "하유진",
+    "year": 2021,
+    "semester": 1,
+    "term": "2021-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1557&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15682",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-006"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15698",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-006"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15714",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-006"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1557&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15682",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15698",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15714"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-006",
+    "offering_key": [
+      "SOGANG",
+      "ets2001",
+      "2021-1",
+      "하유진"
+    ]
+  },
+  {
+    "id": "SOGANG-V055",
+    "school": "SOGANG",
+    "department": "국제인문학부 유럽문화학과(독일문화전공)",
+    "course": "독일어권 문화탐방 (EUR3244)",
+    "instructor": "김형민",
+    "year": 2021,
+    "semester": 1,
+    "term": "2021-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1547&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15156",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-007"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15228",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-007"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15649",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-007"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1547&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15156",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15228",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15649"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-007",
+    "offering_key": [
+      "SOGANG",
+      "eur3244",
+      "2021-1",
+      "김형민"
+    ]
+  },
+  {
+    "id": "SOGANG-V056",
+    "school": "SOGANG",
+    "department": "문과 대학 종교와 전공",
+    "course": "종교와 젠더 (REL3038)",
+    "instructor": "최우혁",
+    "year": 2021,
+    "semester": 1,
+    "term": "2021-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1542&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15140",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-008"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15241",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-008"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15602",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2021-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-008"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1542&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15140",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15241",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15602"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-008",
+    "offering_key": [
+      "SOGANG",
+      "rel3038",
+      "2021-1",
+      "최우혁"
+    ]
+  },
+  {
+    "id": "SOGANG-V057",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "그리스도교 윤리 (HFS2003)",
+    "instructor": "강영옥",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1507&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14170",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-009"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14455",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-009"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14793",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-009"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1507&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14170",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14455",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14793"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-009",
+    "offering_key": [
+      "SOGANG",
+      "hfs2003",
+      "2020-2",
+      "강영옥"
+    ]
+  },
+  {
+    "id": "SOGANG-V058",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "독어학의 신세계 (EUR3216)",
+    "instructor": "김형민",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1502&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14174",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-010"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14365",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-010"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14851",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-010"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1502&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14174",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14365",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14851"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-010",
+    "offering_key": [
+      "SOGANG",
+      "eur3216",
+      "2020-2",
+      "김형민"
+    ]
+  },
+  {
+    "id": "SOGANG-V059",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "독일어 단어 형성의 이해 (EUR3215)",
+    "instructor": "김형민",
+    "year": 2020,
+    "semester": 1,
+    "term": "2020-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1487&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13680",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-011"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13808",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-011"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13926",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-011"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1487&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13680",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13808",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13926"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-011",
+    "offering_key": [
+      "SOGANG",
+      "eur3215",
+      "2020-1",
+      "김형민"
+    ]
+  },
+  {
+    "id": "SOGANG-V060",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "민족주의와제국주의의시대사 (HIS3026)",
+    "instructor": "이종훈",
+    "year": 2018,
+    "semester": 2,
+    "term": "2018-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1332&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11915",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-012"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11935",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-012"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=12286",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-012"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1332&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11915",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11935",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=12286"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-012",
+    "offering_key": [
+      "SOGANG",
+      "his3026",
+      "2018-2",
+      "이종훈"
+    ]
+  },
+  {
+    "id": "SOGANG-V061",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "서양고대사 (HIS3021)",
+    "instructor": "오흥식",
+    "year": 2018,
+    "semester": 2,
+    "term": "2018-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1286&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11775",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-014"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11787",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-014"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11805",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-014"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1286&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11775",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11787",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11805"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-014",
+    "offering_key": [
+      "SOGANG",
+      "his3021",
+      "2018-2",
+      "오흥식"
+    ]
+  },
+  {
+    "id": "SOGANG-V062",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "철학개론 (PHI2001)",
+    "instructor": "김영건",
+    "year": 2018,
+    "semester": "summer",
+    "term": "2018-summer",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1271&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11285",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-summer",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-015"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11297",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-summer",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-015"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11488",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-summer",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-015"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1271&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11285",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11297",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11488"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-015",
+    "offering_key": [
+      "SOGANG",
+      "phi2001",
+      "2018-summer",
+      "김영건"
+    ]
+  },
+  {
+    "id": "SOGANG-V063",
+    "school": "SOGANG",
+    "department": "국제인문학부",
+    "course": "한국문화와역사 (CHS2001)",
+    "instructor": "장준호",
+    "year": 2018,
+    "semester": 1,
+    "term": "2018-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1178&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10901",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-017"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11056",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-017"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11058",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-017"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1178&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10901",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11056",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11058"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-017",
+    "offering_key": [
+      "SOGANG",
+      "chs2001",
+      "2018-1",
+      "장준호"
+    ]
+  },
+  {
+    "id": "SOGANG-V064",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "한국현대사 (HIS3005)",
+    "instructor": "정일영",
+    "year": 2017,
+    "semester": 2,
+    "term": "2017-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1078&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9987",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-018"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10267",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-018"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10352",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-018"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1078&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9987",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10267",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10352"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-018",
+    "offering_key": [
+      "SOGANG",
+      "his3005",
+      "2017-2",
+      "정일영"
+    ]
+  },
+  {
+    "id": "SOGANG-V065",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "국어의 문장구조 (KOR3003)",
+    "instructor": "이정훈",
+    "year": 2017,
+    "semester": 2,
+    "term": "2017-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1073&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9965",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-019"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10091",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-019"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10361",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-019"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1073&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9965",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10091",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10361"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-019",
+    "offering_key": [
+      "SOGANG",
+      "kor3003",
+      "2017-2",
+      "이정훈"
+    ]
+  },
+  {
+    "id": "SOGANG-V066",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "조선시대사 (HIS3003)",
+    "instructor": "계승범",
+    "year": 2017,
+    "semester": 2,
+    "term": "2017-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1068&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9963",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-020"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10136",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-020"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10371",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-020"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1068&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9963",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10136",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10371"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-020",
+    "offering_key": [
+      "SOGANG",
+      "his3003",
+      "2017-2",
+      "계승범"
+    ]
+  },
+  {
+    "id": "SOGANG-V067",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "현대영국희곡 (ENG 3103)",
+    "instructor": "Claire Maria Chambers",
+    "year": 2017,
+    "semester": 2,
+    "term": "2017-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1058&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9975",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-021"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10156",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-021"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10369",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-021"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1058&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9975",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10156",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10369"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-021",
+    "offering_key": [
+      "SOGANG",
+      "eng3103",
+      "2017-2",
+      "clairemariachambers"
+    ]
+  },
+  {
+    "id": "SOGANG-V068",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "모더니즘과포스트모더니즘 (ENG 3204)",
+    "instructor": "Claire Maria Chambers",
+    "year": 2017,
+    "semester": 2,
+    "term": "2017-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1053&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10053",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-022"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10144",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-022"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10367",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-022"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1053&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10053",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10144",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10367"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-022",
+    "offering_key": [
+      "SOGANG",
+      "eng3204",
+      "2017-2",
+      "clairemariachambers"
+    ]
+  },
+  {
+    "id": "SOGANG-V069",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "논리학개론 (PHI2005)",
+    "instructor": "석기용",
+    "year": 2017,
+    "semester": "summer",
+    "term": "2017-summer",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1008&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9957",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-summer",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-023"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9931",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-summer",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-023"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9953",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-summer",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-023"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=1008&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9957",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9931",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9953"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-023",
+    "offering_key": [
+      "SOGANG",
+      "phi2005",
+      "2017-summer",
+      "석기용"
+    ]
+  },
+  {
+    "id": "SOGANG-V070",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "담화분석개론 (ENG3310)",
+    "instructor": "이요안",
+    "year": 2017,
+    "semester": 1,
+    "term": "2017-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=978&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9326",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-024"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9843",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-024"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9617",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-024"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=978&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9326",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9843",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9617"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-024",
+    "offering_key": [
+      "SOGANG",
+      "eng3310",
+      "2017-1",
+      "이요안"
+    ]
+  },
+  {
+    "id": "SOGANG-V071",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "언어와인지 (ENG3309)",
+    "instructor": "조숙환",
+    "year": 2016,
+    "semester": 2,
+    "term": "2016-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=872&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8378",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2016-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-025"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8430",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2016-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-025"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8434",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2016-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-025"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=872&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8378",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8430",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8434"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-025",
+    "offering_key": [
+      "SOGANG",
+      "eng3309",
+      "2016-2",
+      "조숙환"
+    ]
+  },
+  {
+    "id": "SOGANG-V072",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "한국미술의역사와감상 (LAU 4014)",
+    "instructor": "최경화",
+    "year": 2016,
+    "semester": 2,
+    "term": "2016-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=867&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8376",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2016-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-026"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8711",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2016-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-026"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8767",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2016-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-026"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=867&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8376",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8711",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=8767"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-026",
+    "offering_key": [
+      "SOGANG",
+      "lau4014",
+      "2016-2",
+      "최경화"
+    ]
+  },
+  {
+    "id": "SOGANG-V073",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "현대세계와 윤리문제 (ETS2001)",
+    "instructor": "박혜순",
+    "year": 2015,
+    "semester": 2,
+    "term": "2015-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=770&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=7355",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2015-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-028"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=7369",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2015-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-028"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=7381",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2015-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-028"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=770&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=7355",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=7369",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=7381"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-028",
+    "offering_key": [
+      "SOGANG",
+      "ets2001",
+      "2015-2",
+      "박혜순"
+    ]
+  },
+  {
+    "id": "SOGANG-V074",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "오늘의중국,중국인 (CHI2006)",
+    "instructor": "홍지순",
+    "year": 2014,
+    "semester": 2,
+    "term": "2014-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=691&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6456",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-029"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6665",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-029"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6831",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-029"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=691&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6456",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6665",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6831"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-029",
+    "offering_key": [
+      "SOGANG",
+      "chi2006",
+      "2014-2",
+      "홍지순"
+    ]
+  },
+  {
+    "id": "SOGANG-V075",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "조선시대사 (HIS3003)",
+    "instructor": "계승범",
+    "year": 2014,
+    "semester": 2,
+    "term": "2014-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=681&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6386",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-030"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6639",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-030"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6854",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-030"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=681&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6386",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6639",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6854"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-030",
+    "offering_key": [
+      "SOGANG",
+      "his3003",
+      "2014-2",
+      "계승범"
+    ]
+  },
+  {
+    "id": "SOGANG-V076",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "작문과수사학 (ENG 2103)",
+    "instructor": "이요안",
+    "year": 2014,
+    "semester": 2,
+    "term": "2014-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=676&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6378",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-031"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6629",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-031"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6798",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-031"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=676&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6378",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6629",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6798"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-031",
+    "offering_key": [
+      "SOGANG",
+      "eng2103",
+      "2014-2",
+      "이요안"
+    ]
+  },
+  {
+    "id": "SOGANG-V077",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "영국문화사 (ENG2005)",
+    "instructor": "안선재 Brother Anthony",
+    "year": 2014,
+    "semester": 1,
+    "term": "2014-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=616&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5602",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-032"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5964",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-032"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6195",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-032"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=616&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5602",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5964",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6195"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-032",
+    "offering_key": [
+      "SOGANG",
+      "eng2005",
+      "2014-1",
+      "안선재brotheranthony"
+    ]
+  },
+  {
+    "id": "SOGANG-V078",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "일본문화특강1 (JPN2014)",
+    "instructor": "신혜경",
+    "year": 2014,
+    "semester": 1,
+    "term": "2014-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=586&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5621",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-033"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5857",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-033"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6120",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-033"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=586&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5621",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5857",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6120"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-033",
+    "offering_key": [
+      "SOGANG",
+      "jpn2014",
+      "2014-1",
+      "신혜경"
+    ]
+  },
+  {
+    "id": "SOGANG-V079",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "한국사강독Ⅱ (HIS4006)",
+    "instructor": "계승범",
+    "year": 2014,
+    "semester": 1,
+    "term": "2014-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=581&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5628",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-034"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5933",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-034"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6175",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-034"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=581&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5628",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5933",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6175"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-034",
+    "offering_key": [
+      "SOGANG",
+      "his4006",
+      "2014-1",
+      "계승범"
+    ]
+  },
+  {
+    "id": "SOGANG-V080",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "영작문연습 (ENG2107)",
+    "instructor": "Yo-An Lee",
+    "year": 2013,
+    "semester": 1,
+    "term": "2013-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=446&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3188",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-035"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3557",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-035"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4155",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-035"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=446&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3188",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3557",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4155"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-035",
+    "offering_key": [
+      "SOGANG",
+      "eng2107",
+      "2013-1",
+      "yoanlee"
+    ]
+  },
+  {
+    "id": "SOGANG-V081",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "삶과 진리 (SHU4055)",
+    "instructor": "김형효",
+    "year": 2013,
+    "semester": 1,
+    "term": "2013-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=431&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3249",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-036"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3569",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-036"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4124",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-036"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=431&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3249",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3569",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4124"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-036",
+    "offering_key": [
+      "SOGANG",
+      "shu4055",
+      "2013-1",
+      "김형효"
+    ]
+  },
+  {
+    "id": "SOGANG-V082",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "영화를 통해 보는 박물관 현상학 (SHU 4055)",
+    "instructor": "이보아",
+    "year": 2013,
+    "semester": 1,
+    "term": "2013-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=421&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3343",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-037"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4161",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-037"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4149",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-037"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=421&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3343",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4161",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4149"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-037",
+    "offering_key": [
+      "SOGANG",
+      "shu4055",
+      "2013-1",
+      "이보아"
+    ]
+  },
+  {
+    "id": "SOGANG-V083",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "Introduction to Education (교육학 개론) (EDU2001)",
+    "instructor": "이예경",
+    "year": 2012,
+    "semester": 2,
+    "term": "2012-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=313&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2684",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-038"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2675",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-038"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2686",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-038"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=313&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2684",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2675",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2686"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-038",
+    "offering_key": [
+      "SOGANG",
+      "edu2001",
+      "2012-2",
+      "이예경"
+    ]
+  },
+  {
+    "id": "SOGANG-V084",
+    "school": "SOGANG",
+    "department": "서강대학교 영미어문전공",
+    "course": "영어음성학 (ENG3301)",
+    "instructor": "정인기, Inkie Chung",
+    "year": 2012,
+    "semester": 2,
+    "term": "2012-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=298&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1965",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-039"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2777",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-039"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2884",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-039"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=298&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1965",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2777",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2884"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-039",
+    "offering_key": [
+      "SOGANG",
+      "eng3301",
+      "2012-2",
+      "정인기inkiechung"
+    ]
+  },
+  {
+    "id": "SOGANG-V085",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "담화분석개론 (ENG3310)",
+    "instructor": "이요안",
+    "year": 2012,
+    "semester": 2,
+    "term": "2012-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=293&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2420",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-040"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2432",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-040"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2660",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-040"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=293&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2420",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2432",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2660"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-040",
+    "offering_key": [
+      "SOGANG",
+      "eng3310",
+      "2012-2",
+      "이요안"
+    ]
+  },
+  {
+    "id": "SOGANG-V086",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "심리언어학 (ENG3308)",
+    "instructor": "조숙환",
+    "year": 2012,
+    "semester": 2,
+    "term": "2012-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=283&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2949",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-041"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2967",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-041"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2979",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-041"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=283&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2949",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2967",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=2979"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-041",
+    "offering_key": [
+      "SOGANG",
+      "eng3308",
+      "2012-2",
+      "조숙환"
+    ]
+  },
+  {
+    "id": "SOGANG-V087",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "영어음운론 (ENG3304)",
+    "instructor": "정인기, Inkie Chung",
+    "year": 2012,
+    "semester": 1,
+    "term": "2012-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=228&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1404",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-042"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1553",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-042"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1618",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-042"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=228&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1404",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1553",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1618"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-042",
+    "offering_key": [
+      "SOGANG",
+      "eng3304",
+      "2012-1",
+      "정인기inkiechung"
+    ]
+  },
+  {
+    "id": "SOGANG-V088",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "언어와 인지 (ENG3309)",
+    "instructor": "조숙환",
+    "year": 2012,
+    "semester": 1,
+    "term": "2012-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=218&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4072",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-043"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4086",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-043"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4099",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2012-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-043"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=218&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4072",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4086",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4099"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-043",
+    "offering_key": [
+      "SOGANG",
+      "eng3309",
+      "2012-1",
+      "조숙환"
+    ]
+  },
+  {
+    "id": "SOGANG-V089",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "중국철학사Ⅱ",
+    "instructor": "정인재",
+    "year": 2010,
+    "semester": 2,
+    "term": "2010-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=198&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=904",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2010-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-044"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=928",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2010-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-044"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=952",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2010-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-044"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=198&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=904",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=928",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=952"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-044",
+    "offering_key": [
+      "SOGANG",
+      "중국철학사ⅱ",
+      "2010-2",
+      "정인재"
+    ]
+  },
+  {
+    "id": "SOGANG-V090",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "중국철학사Ⅰ",
+    "instructor": "정인재",
+    "year": 2011,
+    "semester": 1,
+    "term": "2011-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=193&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=852",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-045"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=878",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-045"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=902",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-045"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=193&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=852",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=878",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=902"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-045",
+    "offering_key": [
+      "SOGANG",
+      "중국철학사ⅰ",
+      "2011-1",
+      "정인재"
+    ]
+  },
+  {
+    "id": "SOGANG-V091",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "삶과 교육 (SHU4019)",
+    "instructor": "김재웅",
+    "year": 2011,
+    "semester": 2,
+    "term": "2011-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=183&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=696",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-046"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=697",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-046"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=698",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-046"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=183&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=696",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=697",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=698"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-046",
+    "offering_key": [
+      "SOGANG",
+      "shu4019",
+      "2011-2",
+      "김재웅"
+    ]
+  },
+  {
+    "id": "SOGANG-V092",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "제자백가연습 (PHI6107)",
+    "instructor": "정재현",
+    "year": 2011,
+    "semester": 2,
+    "term": "2011-2",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=139&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=413",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-047"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=429",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-047"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=622",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-047"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=139&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=413",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=429",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=622"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-047",
+    "offering_key": [
+      "SOGANG",
+      "phi6107",
+      "2011-2",
+      "정재현"
+    ]
+  },
+  {
+    "id": "SOGANG-V093",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: Humanities",
+    "course": "국어학입문",
+    "instructor": "이정훈",
+    "year": 2011,
+    "semester": 2,
+    "term": "2011-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=119&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=345",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-048"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=491",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-048"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=613",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-048"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=17&cate_03=119&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=345",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=491",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=613"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-048",
+    "offering_key": [
+      "SOGANG",
+      "국어학입문",
+      "2011-2",
+      "이정훈"
+    ]
+  },
+  {
+    "id": "SOGANG-V094",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "신학적 인간학 (HFS2002)",
+    "instructor": "최우혁",
+    "year": 2020,
+    "semester": 2,
+    "term": "2020-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1512&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14381",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-049"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14431",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-049"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14833",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-049"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1512&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14381",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14431",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=14833"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-049",
+    "offering_key": [
+      "SOGANG",
+      "hfs2002",
+      "2020-2",
+      "최우혁"
+    ]
+  },
+  {
+    "id": "SOGANG-V095",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "자연계 글쓰기",
+    "instructor": "권미란",
+    "year": 2020,
+    "semester": 1,
+    "term": "2020-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1482&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13695",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-050"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13749",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-050"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13921",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2020-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-050"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1482&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13695",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13749",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13921"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-050",
+    "offering_key": [
+      "SOGANG",
+      "자연계글쓰기",
+      "2020-1",
+      "권미란"
+    ]
+  },
+  {
+    "id": "SOGANG-V096",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "한국제도사 (HIS3044)",
+    "instructor": "장준호",
+    "year": 2019,
+    "semester": 2,
+    "term": "2019-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1417&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15747",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2019-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-051"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13061",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2019-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-051"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13071",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2019-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-051"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1417&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=15747",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13061",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=13071"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-051",
+    "offering_key": [
+      "SOGANG",
+      "his3044",
+      "2019-2",
+      "장준호"
+    ]
+  },
+  {
+    "id": "SOGANG-V097",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "읽기와 쓰기 (COR1001)",
+    "instructor": "권미란",
+    "year": 2018,
+    "semester": 1,
+    "term": "2018-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1183&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10835",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-053"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10917",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-053"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11065",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2018-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-053"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1183&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10835",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=10917",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=11065"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-053",
+    "offering_key": [
+      "SOGANG",
+      "cor1001",
+      "2018-1",
+      "권미란"
+    ]
+  },
+  {
+    "id": "SOGANG-V098",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "논리와비판적사고 (ETS2002)",
+    "instructor": "김영건",
+    "year": 2017,
+    "semester": "summer",
+    "term": "2017-summer",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1003&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9593",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-summer",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-054"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9611",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-summer",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-054"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9770",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2017-summer",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-054"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=1003&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9593",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9611",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=9770"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-054",
+    "offering_key": [
+      "SOGANG",
+      "ets2002",
+      "2017-summer",
+      "김영건"
+    ]
+  },
+  {
+    "id": "SOGANG-V099",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "필드골프Ⅰ (SPM3104)",
+    "instructor": "최희남",
+    "year": 2014,
+    "semester": 1,
+    "term": "2014-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=596&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5634",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-055"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5888",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-055"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6042",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2014-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-055"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=596&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5634",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5888",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=6042"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-055",
+    "offering_key": [
+      "SOGANG",
+      "spm3104",
+      "2014-1",
+      "최희남"
+    ]
+  },
+  {
+    "id": "SOGANG-V100",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "교육철학 및 교육사 (EDU2002)",
+    "instructor": "한석훈",
+    "year": 2013,
+    "semester": 2,
+    "term": "2013-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=541&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4746",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-056"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4917",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-056"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5063",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-056"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=541&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4746",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4917",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5063"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-056",
+    "offering_key": [
+      "SOGANG",
+      "edu2002",
+      "2013-2",
+      "한석훈"
+    ]
+  },
+  {
+    "id": "SOGANG-V101",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "라켓볼 (SPM3110)",
+    "instructor": "Choi Daihyuk",
+    "year": 2013,
+    "semester": 2,
+    "term": "2013-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=536&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5084",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-057"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5107",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-057"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5117",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-057"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=536&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5084",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5107",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5117"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-057",
+    "offering_key": [
+      "SOGANG",
+      "spm3110",
+      "2013-2",
+      "choidaihyuk"
+    ]
+  },
+  {
+    "id": "SOGANG-V102",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "이탈리아사회와문화 (LCU4029)",
+    "instructor": "Maria Adorno",
+    "year": 2013,
+    "semester": 2,
+    "term": "2013-2",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=526&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4696",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-058"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4927",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-058"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5123",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-2",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-058"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=526&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4696",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4927",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=5123"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-058",
+    "offering_key": [
+      "SOGANG",
+      "lcu4029",
+      "2013-2",
+      "mariaadorno"
+    ]
+  },
+  {
+    "id": "SOGANG-V103",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "인간성장론 (SHU 4055)",
+    "instructor": "정유성",
+    "year": 2013,
+    "semester": 1,
+    "term": "2013-1",
+    "recording_term_evidence": "독립 검토의 녹화 학기 근거",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=451&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3253",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-059"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3579",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-059"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4147",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-059"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=451&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3253",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3579",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=4147"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-059",
+    "offering_key": [
+      "SOGANG",
+      "shu4055",
+      "2013-1",
+      "정유성"
+    ]
+  },
+  {
+    "id": "SOGANG-V104",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "세계대전의 이해 (SHU 4052)",
+    "instructor": "이근욱",
+    "year": 2013,
+    "semester": 1,
+    "term": "2013-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=416&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3260",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-060"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3565",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-060"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3965",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2013-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-060"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=416&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3260",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3565",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=3965"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-060",
+    "offering_key": [
+      "SOGANG",
+      "shu4052",
+      "2013-1",
+      "이근욱"
+    ]
+  },
+  {
+    "id": "SOGANG-V105",
+    "school": "SOGANG",
+    "department": "Sogang OCW category: General Education",
+    "course": "인간과 인성",
+    "instructor": "이재성",
+    "year": 2011,
+    "semester": 1,
+    "term": "2011-1",
+    "recording_term_evidence": "대학 과목 목록 또는 수업 영상 제목의 학기",
+    "kind": "course_recording",
+    "host": "university_host",
+    "access": "no_login",
+    "course_url": "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=28&cate_type=depart",
+    "playlist_url": null,
+    "episodes": [
+      {
+        "label": "확인 회차 1",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=240",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-061"
+      },
+      {
+        "label": "확인 회차 2",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=282",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-061"
+      },
+      {
+        "label": "확인 회차 3",
+        "url": "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1636",
+        "platform": "university_ocw",
+        "host": "university_host",
+        "access": "no_login",
+        "recording_term": "2011-1",
+        "evidence_level": "media_reachable",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "b2c-061"
+      }
+    ],
+    "related_ids": [],
+    "evidence": [
+      "http://ocw.sogang.ac.kr/courses/home?pageType=LECTURE&cate_02=27&cate_03=28&cate_type=depart",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=240",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=282",
+      "http://ocw.sogang.ac.kr/gmedia-video-sogang?cid=1636"
+    ],
+    "notes": "",
+    "reason": "admitted",
+    "source_ref": "b2c-061",
+    "offering_key": [
+      "SOGANG",
+      "인간과인성",
+      "2011-1",
+      "이재성"
+    ]
   }
 ]

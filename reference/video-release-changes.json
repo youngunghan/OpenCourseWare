@@ -1,0 +1,78 @@
+[
+  {
+    "id": "KOREA-V037",
+    "field": "department",
+    "before": "산업경영공학부 (DSBA lab)",
+    "after": "산업경영공학과 (일반대학원)",
+    "reason": "독립 검토에서 대학원 학과 표기를 확인했습니다."
+  },
+  {
+    "id": "SEJONG-SJ016",
+    "field": "lecture_video.links",
+    "before": [
+      {
+        "label": "7강 데이터 분석 이론",
+        "url": "https://www.youtube.com/watch?v=WOufbS6LUoE",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "SEJONG-SJ016"
+      },
+      {
+        "label": "창의SW융합노마드 (2021)",
+        "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvn9926Agmoi8qE86gZxBzEL",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "chain_ok",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "SEJONG-SJ016"
+      },
+      {
+        "label": "난생처음 인공지능 (2021)",
+        "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvlvky5GoI6hWHFJYgNotPfN",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "chain_ok",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "SEJONG-SJ016"
+      }
+    ],
+    "after": [
+      {
+        "label": "7강 데이터 분석 이론",
+        "url": "https://www.youtube.com/watch?v=WOufbS6LUoE",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "playback_verified",
+        "checked_date": "2026-12-06",
+        "relation": "own_course",
+        "source_ref": "SEJONG-SJ016"
+      },
+      {
+        "label": "창의융합노마드 (2021-2) — 과목소개 + 모듈A 난생처음 인공지능 입문",
+        "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvn9926Agmoi8qE86gZxBzEL",
+        "platform": "youtube",
+        "host": "youtube",
+        "access": "no_login",
+        "recording_term": "2021-2",
+        "evidence_level": "chain_ok",
+        "checked_date": "2026-12-07",
+        "relation": "own_course",
+        "source_ref": "SEJONG-SJ016"
+      }
+    ],
+    "reason": "과목 안내의 재생목록 이름을 적용하고 일부 회차가 겹치는 재생목록을 정리했습니다."
+  }
+]

@@ -215,8 +215,8 @@
 - <a id="postech-p031"></a>POSTECH · CSED515 Machine Learning · 공개 영상 미확인 · 과제자료만 · [과목 자료](study/postech.md#postech-p031)
 - <a id="postech-p036"></a>POSTECH · EECE454 Machine Learning — Final-term project · 공개 영상 미확인 · 과제자료만 · [과목 자료](study/postech.md#postech-p036)
 - <a id="postech-p010"></a>POSTECH · IMEN472 Statistical Data Mining · 보류 · 강의자료만 · 게시 가능한 영상 호스트 미확인 · Dropbox 영상은 이번 범위에서 보류했습니다. 녹화 학기 2021 봄 · [과목 자료](study/postech.md#postech-p010)
-- <a id="postech-p009"></a>POSTECH · IMEN891E Bayesian Statistics for Data Analysis · 보류 · 강의자료만 · 게시 가능한 영상 호스트 미확인 · Dropbox 영상은 이번 범위에서 보류했습니다. 녹화 학기 2020 가을 · [과목 자료](study/postech.md#postech-p009)
-- <a id="postech-p011"></a>POSTECH · IMEN891F Statistical Methods with Sparsity · 보류 · 강의자료만 · 게시 가능한 영상 호스트 미확인 · Dropbox 영상은 이번 범위에서 보류했습니다. 녹화 학기 2021 가을 · [과목 자료](study/postech.md#postech-p011)
+- <a id="postech-p009"></a>POSTECH · IMEN891E Bayesian Statistics for Data Analysis · 보류 · 강의자료만 · 게시 가능한 영상 호스트 미확인 · Dropbox 영상은 이번 범위에서 보류했습니다. 녹화 학기 2020… · [과목 자료](study/postech.md#postech-p009)
+- <a id="postech-p011"></a>POSTECH · IMEN891F Statistical Methods with Sparsity · 보류 · 강의자료만 · 게시 가능한 영상 호스트 미확인 · Dropbox 영상은 이번 범위에서 보류했습니다. 녹화 학기 2021… · [과목 자료](study/postech.md#postech-p011)
 - <a id="postech-p014"></a>POSTECH · Lecture Notes on Calculus at POSTECH · 공개 영상 미확인 · 강의자료만 · [과목 자료](study/postech.md#postech-p014)
 - <a id="postech-p012"></a>POSTECH · Undergraduate AI Study — Foundation Models·LLM·Deep Learning·Physical AI · 공개 영상 미확인 · 여러 학기·과목 혼합 · [과목 자료](study/postech.md#postech-p012)
 

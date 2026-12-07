@@ -2,24 +2,24 @@
 
 국내 9개 대학에서 학점을 부여하는 정규 과목 가운데 누구나 로그인 없이 무료로 볼 수 있는 강의 영상을 모았습니다. K-MOOC·KOOC 등 공개 온라인 강좌용으로 제작한 영상과 KOCW에서만 제공되는 영상은 제외했습니다. 분교 수업도 소속 대학에 포함합니다. 이번 검색에서 찾지 못한 공개 강의 영상이 더 있을 수 있습니다.
 
-[공개 강의 영상 140개](catalog/videos.md) · [자료 중심 항목 260개](catalog/materials-only.md) · [영상 조사 기록](reference/video-research-2026-12-07.md)
+[공개 강의 영상 350개](catalog/videos.md) · [자료 중심 항목 260개](catalog/materials-only.md) · [영상 조사 기록 1차](reference/video-research-2026-12-07.md) · [2차](reference/video-research-batch-2.md)
 
 <!-- video-tier-counts -->
 | 학교 | 공개 강의 영상 | 자료 중심 항목 |
 | --- | ---: | ---: |
 | 서울대 | 4 | 120 |
-| KAIST | 7 | 49 |
+| KAIST | 11 | 49 |
 | POSTECH | 15 | 36 |
 | 연세대 | 0 | 3 |
-| 고려대 | 39 | 11 |
-| 서강대 | 49 | 9 |
+| 고려대 | 56 | 11 |
+| 서강대 | 105 | 9 |
 | 성균관대 | 0 | 10 |
-| 한양대 | 13 | 4 |
+| 한양대 | 146 | 4 |
 | 세종대 | 13 | 18 |
-| 합계 | 140 | 260 |
+| 합계 | 350 | 260 |
 <!-- video-tier-counts -->
 
-기존 자료 항목 279개는 ID를 유지했습니다. 그중 19개와 새 영상 과목 121개를 공개 영상 목록에 실었습니다. 새 영상 과목은 시청 링크를 제공하며 원본 보관 통계에는 포함하지 않습니다. 아래의 강의·과제 분류는 자료의 종류를 나타냅니다.
+기존 자료 항목 279개는 ID를 유지했습니다. 그중 19개와 별도 영상 과목 331개를 공개 영상 목록에 실었습니다. 새 영상 과목은 시청 링크를 제공하며 원본 보관 통계에는 포함하지 않습니다. 아래의 강의·과제 분류는 자료의 종류를 나타냅니다.
 
 ## 바로 시작
 
@@ -29,7 +29,7 @@
 | 슬라이드를 읽거나 과제를 푼다 | [9개 대학 과목별 강의자료·과제](catalog/study.md#대학별-전체-자료) |
 | 처음 공부할 과목을 고른다 | [분야별 학습 순서](catalog/study.md#분야별로-시작하기) |
 
-- **YouTube로 한 강 보기** · KAIST 생성모델 입문의 [2강 확률 기초](https://www.youtube.com/watch?v=ebekKZD6mEk) 또는 세종대 기계학습의 [4주차 KNN 분류 이론 및 실습](https://www.youtube.com/watch?v=rNg_qtaMFyQ)
+- **YouTube로 한 강 보기** · KAIST 생성모델 입문의 [2강 확률 기초](https://www.youtube.com/watch?v=ebekKZD6mEk) 또는 세종대 창의융합노마드의 [7강 데이터 분석 이론](https://www.youtube.com/watch?v=WOufbS6LUoE)
 - **PDF로 수업 따라가기** · POSTECH 데이터공학 2025 가을의 [Schedule에서 1~19강 PDF](https://moai.postech.ac.kr/teaching/25f-data-engineering/schedule/)를 열고 [팀 프로젝트 지침](https://moai.postech.ac.kr/teaching/25f-data-engineering/project/)으로 실습하세요. 이 학기는 슬라이드로 공부하는 경로입니다.
 
 과목 표의 **영상**, **강의·실습 자료**, **과제·프로젝트**에서 원하는 자료를 여세요. **전체 링크**에는 다른 회차, 출처, 로그인 없이 접근할 수 있는 범위가 있습니다.
@@ -104,6 +104,8 @@ eTL은 사용자 지시로 제외했습니다. KAIST KLMS·Elice, POSTECH PLMS �
 JSON을 정본으로 삼고 학교별·분류별·학과별·최신순 Markdown 보기를 함께 갱신합니다. 기존 ID를 보존하고 확인일·실제 학기 근거·출처·접근 제한을 기록합니다. 새 공개 자료는 Issue나 브랜치 변경으로 제안할 수 있습니다. 해외 대학은 후속 확장 범위이며 현재 집계에 포함되지 않습니다.
 
 학생 보고서의 이름·학번을 함께 담은 main.tex 원본8개는 공개 보관에서 제외했다. 원본 표지를 편집하지 않았으며 나머지 본문 조각·서지·루트 고지는 부분 보관이다. 문서 컴파일·보고서 완비는 보장하지 않는다. 파일별 제외 목록에 개인정보 사유를 기록했다.
+
+링크 자동 점검은 매주 월요일 오전 4시 23분(한국 시간)에 예약되어 있습니다. 자동 게시가 켜지면 확인된 문제를 봇이 `link-check` 라벨이 붙은 이슈 한 건에 모아 갱신합니다. GitHub는 저장소 활동이 60일 동안 없으면 예약 워크플로를 일시 중지합니다. 끊어졌거나 로그인이 필요한 링크는 [기존 신고 양식](https://github.com/youngunghan/OpenCourseWare/issues/new?template=broken-or-login-link.yml)으로 알려 주세요.
 
 ## 프로젝트 소개
 

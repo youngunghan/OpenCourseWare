@@ -1714,20 +1714,8 @@
           "source_ref": "SEJONG-SJ016"
         },
         {
-          "label": "창의SW융합노마드 (2021)",
+          "label": "창의융합노마드 (2021-2) — 과목소개 + 모듈A 난생처음 인공지능 입문",
           "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvn9926Agmoi8qE86gZxBzEL",
-          "platform": "youtube",
-          "host": "youtube",
-          "access": "no_login",
-          "recording_term": "2021-2",
-          "evidence_level": "chain_ok",
-          "checked_date": "2026-12-07",
-          "relation": "own_course",
-          "source_ref": "SEJONG-SJ016"
-        },
-        {
-          "label": "난생처음 인공지능 (2021)",
-          "url": "https://www.youtube.com/playlist?list=PL1xKqHsVFgvlvky5GoI6hWHFJYgNotPfN",
           "platform": "youtube",
           "host": "youtube",
           "access": "no_login",
