@@ -229,8 +229,6 @@ jobs:
               if issue["number"] != previous["number"] or digest != previous["digest"]:
                   raise ValueError("Issue changed")
               endpoint = f"{repo}/issues/{issue['number']}"
-              if not issue.get("locked"):
-                  lock_issue(endpoint)
               if added or recovered or removed:
                   comment = format_comment(added, recovered, removed, close)
                   # Keep a retry after a failed body update from repeating the comment.
@@ -245,6 +243,8 @@ jobs:
               if close:
                   data.update(state="closed", state_reason="completed")
               api(endpoint, "PATCH", data=data)
+              if not close and not issue.get("locked"):
+                  lock_issue(endpoint)
 
 
           if __name__ == "__main__":

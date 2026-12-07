@@ -641,7 +641,7 @@ class IssueTests(unittest.TestCase):
         transport = Mock()
         partial_result = links.scan([SECOND, THIRD], listed=[PAGE, SECOND], seconds=0, transport=transport)
         self.assertEqual(partial_result["removed"], [PAGE])
-        module["api"] = partial_api = Mock(side_effect=[[issue(body)], [], {}, {}])
+        module["api"] = partial_api = Mock(side_effect=[[issue(body, locked=True)], [], {}, {}])
         module["publish"](partial_result | {"previous_state": "available", "previous": previous(body)},
                           "owner/catalog")
         self.assertEqual(links.parse_issue(partial_api.call_args.kwargs["data"]["body"]), {SECOND: "needs_check"})
@@ -651,7 +651,7 @@ class IssueTests(unittest.TestCase):
         transport.assert_not_called()
         self.assertEqual(result["removed"], [PAGE, SECOND])
         self.assertEqual(result["counts"]["unattempted"], 1)
-        module["api"] = api = Mock(side_effect=[[issue(body)], [], {}, {}])
+        module["api"] = api = Mock(side_effect=[[issue(body, locked=True)], [], {}, {}])
         module["publish"](result | {"previous_state": "available", "previous": previous(body)}, "owner/catalog")
         update = api.call_args.kwargs["data"]
         self.assertEqual(update["state"], "closed")
@@ -704,7 +704,7 @@ class IssueTests(unittest.TestCase):
                                  ["gh", "api", "repos/owner/catalog/issues/11/lock", "--method", "PUT", "--input", "-"])
                 self.assertEqual(json.loads(gh.call_args.kwargs["input"]), {"lock_reason": "off-topic"})
 
-    def test_publisher_locks_existing_unlocked_issue_before_updating(self):
+    def test_publisher_patches_status_before_locking_only_unlocked_issue(self):
         module = publisher()
         body = module["format_body"]({PAGE: "broken"})
         result = {"previous": previous(body), "results": {PAGE: "needs_check"}}
@@ -721,19 +721,37 @@ class IssueTests(unittest.TestCase):
                 commands = [request.args[0][2:5] for request in gh.call_args_list[1:]]
                 expected = [["repos/owner/catalog/issues/7", "--method", "PATCH"]]
                 if not locked:
-                    expected.insert(0, ["repos/owner/catalog/issues/7/lock", "--method", "PUT"])
+                    expected.append(["repos/owner/catalog/issues/7/lock", "--method", "PUT"])
                 self.assertEqual(commands, expected)
+
+    def test_publisher_reports_existing_issue_lock_failure_after_writes(self):
+        module = publisher()
+        body = module["format_body"]({PAGE: "broken"})
+        result = {"previous": previous(body), "results": {SECOND: "needs_check"}}
+        module["api"] = api = Mock(side_effect=[
+            [issue(body, locked=False)], [], {}, {}, subprocess.CalledProcessError(1, ["gh"]),
+        ])
+        with self.assertRaises(SystemExit) as error:
+            module["publish"](result, "owner/catalog")
+        self.assertEqual(error.exception.code, "점검 이슈 대화를 잠그지 못했습니다.")
+        self.assertEqual([request.args for request in api.call_args_list if len(request.args) == 2], [
+            ("repos/owner/catalog/issues/7/comments", "POST"),
+            ("repos/owner/catalog/issues/7", "PATCH"),
+            ("repos/owner/catalog/issues/7/lock", "PUT"),
+        ])
 
     def test_publisher_uses_snapshot_comment_after_reverifying_raw_issue(self):
         module = publisher()
         body = module["format_body"]({PAGE: "broken"}).replace("\n", "\r\n") + " "
         previous_state = previous(body)
         result = {"previous_state": "available", "previous": previous_state, "results": {PAGE: "ok"}}
-        module["api"] = first = Mock(side_effect=[[issue(body, labels=[{"name": "Link-Check"}])], [], {}, OSError])
+        module["api"] = first = Mock(side_effect=[
+            [issue(body, locked=True, labels=[{"name": "Link-Check"}])], [], {}, OSError,
+        ])
         with self.assertRaises(OSError):
             module["publish"](result, "owner/catalog")
         previous_state["comment_markers"] = [first.call_args_list[2].kwargs["data"]["body"].splitlines()[-1]]
-        module["api"] = retry = Mock(side_effect=[[issue(body)], {}])
+        module["api"] = retry = Mock(side_effect=[[issue(body, locked=True)], {}])
         module["publish"](result, "owner/catalog")
         self.assertEqual(retry.call_count, 2)
         self.assertEqual(retry.call_args.args, ("repos/owner/catalog/issues/7", "PATCH"))
@@ -742,13 +760,16 @@ class IssueTests(unittest.TestCase):
             module["publish"](result, "owner/catalog")
         changed.assert_called_once()
 
-    def test_publisher_closes_after_all_listed_recover_even_when_incomplete(self):
+    def test_publisher_closes_without_locking_after_all_listed_recover(self):
         module = publisher()
         body = module["format_body"]({PAGE: "broken", SECOND: "needs_check"})
-        module["api"] = api = Mock(side_effect=[[issue(body)], [], {}, {}])
+        module["api"] = api = Mock(side_effect=[[issue(body, locked=False)], [], {}, {}, None])
         module["publish"]({"previous": previous(body), "results": {PAGE: "ok", SECOND: "ok"},
                            "outcome": "incomplete"}, "owner/catalog")
-        self.assertEqual(api.call_args.args, ("repos/owner/catalog/issues/7", "PATCH"))
+        self.assertEqual([request.args for request in api.call_args_list if len(request.args) == 2], [
+            ("repos/owner/catalog/issues/7/comments", "POST"),
+            ("repos/owner/catalog/issues/7", "PATCH"),
+        ])
         update = api.call_args.kwargs["data"]
         self.assertEqual(update.get("state"), "closed")
         self.assertEqual(links.parse_issue(update["body"]), {})
@@ -757,20 +778,25 @@ class IssueTests(unittest.TestCase):
         self.assertIn(f"- `{PAGE}`", comment)
         self.assertIn(f"- `{SECOND}`", comment)
 
-    def test_publisher_retains_pending_urls_and_comments_on_added_and_recovered(self):
+    def test_publisher_comments_and_patches_before_locking_existing_issue(self):
         module = publisher()
         body = module["format_body"]({PAGE: "broken", SECOND: "broken", THIRD: "needs_check"})
         new = PAGE + "new"
-        module["api"] = api = Mock(side_effect=[[issue(body)], [], {}, {}])
+        module["api"] = api = Mock(side_effect=[[issue(body, locked=False)], [], {}, {}, None])
         module["publish"]({"previous": previous(body), "results": {
             PAGE: "inconclusive", SECOND: "ok", new: "broken",
         }}, "owner/catalog")
-        update = api.call_args.kwargs["data"]
+        self.assertEqual([request.args for request in api.call_args_list if len(request.args) == 2], [
+            ("repos/owner/catalog/issues/7/comments", "POST"),
+            ("repos/owner/catalog/issues/7", "PATCH"),
+            ("repos/owner/catalog/issues/7/lock", "PUT"),
+        ])
+        update = api.call_args_list[3].kwargs["data"]
         self.assertNotIn("state", update)
         self.assertEqual(links.parse_issue(update["body"]), {
             PAGE: "broken", THIRD: "needs_check", new: "broken",
         })
-        comment = api.call_args_list[-2].kwargs["data"]["body"]
+        comment = api.call_args_list[2].kwargs["data"]["body"]
         self.assertIn(f"새로 확인이 필요한 주소\n\n- `{new}`", comment)
         self.assertIn(f"정상 응답을 확인한 주소\n\n- `{SECOND}`", comment)
         api.reset_mock()
@@ -818,12 +844,12 @@ class IssueTests(unittest.TestCase):
         module = publisher()
         body = module["format_body"]({PAGE: "broken"})
         result = {"previous": previous(body), "results": {PAGE: "ok"}}
-        module["api"] = original = Mock(side_effect=[[issue(body)], [], {}, OSError])
+        module["api"] = original = Mock(side_effect=[[issue(body, locked=True)], [], {}, OSError])
         with self.assertRaises(OSError):
             module["publish"](result, "owner/catalog")
         comment = original.call_args_list[2].kwargs["data"]["body"]
         module["api"] = retry = Mock(side_effect=[
-            [issue(body)], [{"user": {"login": BOT}, "body": comment}], {}, {},
+            [issue(body, locked=True)], [{"user": {"login": BOT}, "body": comment}], {}, {},
         ])
         module["publish"](result, "owner/catalog")
         self.assertEqual(retry.call_count, 3)
